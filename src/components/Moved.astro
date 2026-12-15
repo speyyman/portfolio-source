@@ -1,0 +1,30 @@
+---
+// GitHub Pages cannot redirect on the server, so an old address is a small page that sends the reader on.
+// `anchors` maps an old #id to its new address. The page's own script follows it; tools/check-urls.mjs
+// reads the same map from the meta tag.
+interface Props {
+  to: string
+  anchors?: Record<string, string>
+}
+const { to, anchors = {} } = Astro.props
+const href = new URL(to.split('#')[0]!, Astro.site).href
+const map = JSON.stringify(anchors).replace(/'/g, '&#39;')
+const hasMap = Object.keys(anchors).length > 0
+const script = `const m = ${JSON.stringify(anchors)}; const h = decodeURIComponent(location.hash.slice(1)); location.replace(Object.hasOwn(m, h) ? m[h] : ${JSON.stringify(to)})`
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Moved</title>
+    <link rel="canonical" href={href} />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+    {hasMap && <Fragment set:html={`<meta name="moved-anchors" content='${map}'>`} />}
+    <script is:inline set:html={hasMap ? script : `location.replace(${JSON.stringify(to)})`} />
+  </head>
+  <body>
+    <p>This page has moved to <a href={to}>{href}</a>.</p>
+  </body>
+</html>

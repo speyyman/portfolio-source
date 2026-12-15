@@ -1,0 +1,14 @@
+---
+import Moved from '../../components/Moved.astro'
+import PiecePage from '../../components/PiecePage.astro'
+import { getPieces, pieceBase, pieceHref } from '../../lib/content'
+
+export async function getStaticPaths() {
+  const pieces = (await getPieces()).filter((p) => p.data.kind === 'film')
+  return Promise.all(pieces.map(async (piece) => ({ params: { slug: piece.id }, props: { piece, to: await pieceHref(piece) } })))
+}
+
+const { piece, to } = Astro.props
+---
+
+{to === pieceBase(piece) ? <PiecePage piece={piece} /> : <Moved to={to} />}

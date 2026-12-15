@@ -1,0 +1,72 @@
+{
+ "year": 2025,
+ "rows": [
+  {
+   "coa_iso": "TCD",
+   "country": "Chad",
+   "refugees": 1330950,
+   "asylum_seekers": 3645,
+   "total": 1334595
+  },
+  {
+   "coa_iso": "EGY",
+   "country": "Egypt",
+   "refugees": 37684,
+   "asylum_seekers": 796517,
+   "total": 834201
+  },
+  {
+   "coa_iso": "LBY",
+   "country": "Libya",
+   "refugees": 551727,
+   "asylum_seekers": 87439,
+   "total": 639166
+  },
+  {
+   "coa_iso": "SSD",
+   "country": "South Sudan",
+   "refugees": 571066,
+   "asylum_seekers": 5,
+   "total": 571071
+  },
+  {
+   "coa_iso": "ETH",
+   "country": "Ethiopia",
+   "refugees": 98493,
+   "asylum_seekers": 431,
+   "total": 98924
+  },
+  {
+   "coa_iso": "UGA",
+   "country": "Uganda",
+   "refugees": 92692,
+   "asylum_seekers": 197,
+   "total": 92889
+  },
+  {
+   "coa_iso": "CAF",
+   "country": "Central African Rep.",
+   "refugees": 40204,
+   "asylum_seekers": 119,
+   "total": 40323
+  },
+  {
+   "coa_iso": "FRA",
+   "country": "France",
+   "refugees": 32735,
+   "asylum_seekers": 3301,
+   "total": 36036
+  },
+  {
+   "coa_iso": null,
+   "country": "All other",
+   "refugees": 65186,
+   "asylum_seekers": 48643,
+   "total": 113829
+  }
+ ],
+ "other_countries": 99,
+ "host_countries": 107,
+ "sum_of_rows": 3761034,
+ "origin_total": 3761034
+}

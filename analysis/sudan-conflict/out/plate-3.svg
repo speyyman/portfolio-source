@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 346" width="520" height="346" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Recorded deaths by state since 15 April 2023</title>
+<desc>North Darfur: best 70,106, range 16,211 to 85,247. West Darfur: best 10,782, range 10,769 to 17,431. Khartoum: best 3,273, range 3,164 to 3,690. West Kordofan: best 2,726, range 2,674 to 2,827. North Kordofan: best 2,663, range 2,443 to 2,679. Gezira: best 2,204, range 2,042 to 2,307. South Darfur: best 1,839, range 1,557 to 2,033. Sennar: best 875, range 360 to 907. South Kordofan: best 850, range 825 to 858. White Nile: best 461, range 447 to 696. No state recorded: best 584, range 584 to 584. All other states: best 630, range 498 to 719.</desc>
+<text x="148.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">bar = best, line = low to high</text>
+<text x="140.0" y="44.0" text-anchor="end" font-size="13" style="fill:var(--ink)">North Darfur</text>
+<rect x="148.0" y="32.0" width="254.9" height="14.0" style="fill:var(--rec)"/>
+<line x1="207.0" y1="39.0" x2="458.0" y2="39.0" style="stroke:var(--ink)"/>
+<line x1="207.0" y1="35.0" x2="207.0" y2="43.0" style="stroke:var(--ink)"/>
+<line x1="458.0" y1="35.0" x2="458.0" y2="43.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="44.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">70,106</text>
+<text x="140.0" y="70.0" text-anchor="end" font-size="13" style="fill:var(--ink)">West Darfur</text>
+<rect x="148.0" y="58.0" width="39.2" height="14.0" style="fill:var(--rec)"/>
+<line x1="187.2" y1="65.0" x2="211.4" y2="65.0" style="stroke:var(--ink)"/>
+<line x1="187.2" y1="61.0" x2="187.2" y2="69.0" style="stroke:var(--ink)"/>
+<line x1="211.4" y1="61.0" x2="211.4" y2="69.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="70.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">10,782</text>
+<text x="140.0" y="96.0" text-anchor="end" font-size="13" style="fill:var(--ink)">Khartoum</text>
+<rect x="148.0" y="84.0" width="11.9" height="14.0" style="fill:var(--rec)"/>
+<line x1="159.5" y1="91.0" x2="161.4" y2="91.0" style="stroke:var(--ink)"/>
+<line x1="159.5" y1="87.0" x2="159.5" y2="95.0" style="stroke:var(--ink)"/>
+<line x1="161.4" y1="87.0" x2="161.4" y2="95.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="96.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">3,273</text>
+<text x="140.0" y="122.0" text-anchor="end" font-size="13" style="fill:var(--ink)">West Kordofan</text>
+<rect x="148.0" y="110.0" width="9.9" height="14.0" style="fill:var(--rec)"/>
+<line x1="157.7" y1="117.0" x2="158.3" y2="117.0" style="stroke:var(--ink)"/>
+<line x1="157.7" y1="113.0" x2="157.7" y2="121.0" style="stroke:var(--ink)"/>
+<line x1="158.3" y1="113.0" x2="158.3" y2="121.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="122.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">2,726</text>
+<text x="140.0" y="148.0" text-anchor="end" font-size="13" style="fill:var(--ink)">North Kordofan</text>
+<rect x="148.0" y="136.0" width="9.7" height="14.0" style="fill:var(--rec)"/>
+<line x1="156.9" y1="143.0" x2="157.7" y2="143.0" style="stroke:var(--ink)"/>
+<line x1="156.9" y1="139.0" x2="156.9" y2="147.0" style="stroke:var(--ink)"/>
+<line x1="157.7" y1="139.0" x2="157.7" y2="147.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="148.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">2,663</text>
+<text x="140.0" y="174.0" text-anchor="end" font-size="13" style="fill:var(--ink)">Gezira</text>
+<rect x="148.0" y="162.0" width="8.0" height="14.0" style="fill:var(--rec)"/>
+<line x1="155.4" y1="169.0" x2="156.4" y2="169.0" style="stroke:var(--ink)"/>
+<line x1="155.4" y1="165.0" x2="155.4" y2="173.0" style="stroke:var(--ink)"/>
+<line x1="156.4" y1="165.0" x2="156.4" y2="173.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="174.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">2,204</text>
+<text x="140.0" y="200.0" text-anchor="end" font-size="13" style="fill:var(--ink)">South Darfur</text>
+<rect x="148.0" y="188.0" width="6.7" height="14.0" style="fill:var(--rec)"/>
+<line x1="153.7" y1="195.0" x2="155.4" y2="195.0" style="stroke:var(--ink)"/>
+<line x1="153.7" y1="191.0" x2="153.7" y2="199.0" style="stroke:var(--ink)"/>
+<line x1="155.4" y1="191.0" x2="155.4" y2="199.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="200.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">1,839</text>
+<text x="140.0" y="226.0" text-anchor="end" font-size="13" style="fill:var(--ink)">Sennar</text>
+<rect x="148.0" y="214.0" width="3.2" height="14.0" style="fill:var(--rec)"/>
+<line x1="149.3" y1="221.0" x2="151.3" y2="221.0" style="stroke:var(--ink)"/>
+<line x1="149.3" y1="217.0" x2="149.3" y2="225.0" style="stroke:var(--ink)"/>
+<line x1="151.3" y1="217.0" x2="151.3" y2="225.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="226.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">875</text>
+<text x="140.0" y="252.0" text-anchor="end" font-size="13" style="fill:var(--ink)">South Kordofan</text>
+<rect x="148.0" y="240.0" width="3.1" height="14.0" style="fill:var(--rec)"/>
+<line x1="151.0" y1="247.0" x2="151.1" y2="247.0" style="stroke:var(--ink)"/>
+<line x1="151.0" y1="243.0" x2="151.0" y2="251.0" style="stroke:var(--ink)"/>
+<line x1="151.1" y1="243.0" x2="151.1" y2="251.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="252.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">850</text>
+<text x="140.0" y="278.0" text-anchor="end" font-size="13" style="fill:var(--ink)">White Nile</text>
+<rect x="148.0" y="266.0" width="1.7" height="14.0" style="fill:var(--rec)"/>
+<line x1="149.6" y1="273.0" x2="150.5" y2="273.0" style="stroke:var(--ink)"/>
+<line x1="149.6" y1="269.0" x2="149.6" y2="277.0" style="stroke:var(--ink)"/>
+<line x1="150.5" y1="269.0" x2="150.5" y2="277.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="278.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">461</text>
+<text x="140.0" y="304.0" text-anchor="end" font-size="13" style="fill:var(--ink)">No state recorded</text>
+<rect x="148.0" y="292.0" width="2.1" height="14.0" style="fill:var(--rec)"/>
+<line x1="150.1" y1="299.0" x2="150.1" y2="299.0" style="stroke:var(--ink)"/>
+<line x1="150.1" y1="295.0" x2="150.1" y2="303.0" style="stroke:var(--ink)"/>
+<line x1="150.1" y1="295.0" x2="150.1" y2="303.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="304.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">584</text>
+<text x="140.0" y="330.0" text-anchor="end" font-size="13" style="fill:var(--ink)">All other states</text>
+<rect x="148.0" y="318.0" width="2.3" height="14.0" style="fill:var(--rec)"/>
+<line x1="149.8" y1="325.0" x2="150.6" y2="325.0" style="stroke:var(--ink)"/>
+<line x1="149.8" y1="321.0" x2="149.8" y2="329.0" style="stroke:var(--ink)"/>
+<line x1="150.6" y1="321.0" x2="150.6" y2="329.0" style="stroke:var(--ink)"/>
+<text x="520.0" y="330.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">630</text>
+</svg>

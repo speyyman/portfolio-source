@@ -1,0 +1,78 @@
+{
+ "first": {
+  "flows": 868,
+  "total": 1664129174,
+  "total_million": 1664.1,
+  "groups": {
+   "UN agencies": {
+    "usd": 1086320481,
+    "million": 1086.3,
+    "percent": 65.3
+   },
+   "International NGOs": {
+    "usd": 322211317,
+    "million": 322.2,
+    "percent": 19.4
+   },
+   "Pooled fund": {
+    "usd": 169307354,
+    "million": 169.3,
+    "percent": 10.2
+   },
+   "National NGOs": {
+    "usd": 7624133,
+    "million": 7.6,
+    "percent": 0.5
+   },
+   "Local NGOs": {
+    "usd": 4978274,
+    "million": 5.0,
+    "percent": 0.3
+   },
+   "All others": {
+    "usd": 73687615,
+    "million": 73.7,
+    "percent": 4.4
+   }
+  }
+ },
+ "second": {
+  "flows": 477,
+  "total": 178399529,
+  "total_million": 178.4,
+  "groups": {
+   "UN agencies": {
+    "usd": 5993055,
+    "million": 6.0,
+    "percent": 3.4
+   },
+   "International NGOs": {
+    "usd": 160748889,
+    "million": 160.7,
+    "percent": 90.1
+   },
+   "Pooled fund": {
+    "usd": 0,
+    "million": 0.0,
+    "percent": 0.0
+   },
+   "National NGOs": {
+    "usd": 9757585,
+    "million": 9.8,
+    "percent": 5.5
+   },
+   "Local NGOs": {
+    "usd": 500000,
+    "million": 0.5,
+    "percent": 0.3
+   },
+   "All others": {
+    "usd": 1400000,
+    "million": 1.4,
+    "percent": 0.8
+   }
+  }
+ },
+ "national_and_local_million": 22.9,
+ "national_and_local_percent": 1.4
+}

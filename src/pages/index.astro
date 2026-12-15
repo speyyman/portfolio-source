@@ -1,0 +1,49 @@
+---
+import Cover from '../components/Cover.astro'
+import Layout from '../layouts/Layout.astro'
+import { site } from '../site'
+import { getEntries } from '../data/order'
+import { getPieces, hostOf, longDate, pieceBase, pieceHref } from '../lib/content'
+
+const entries = await getEntries()
+const bands = site.bands.map((b) => ({ ...b, entries: entries.filter((e) => e.entry.data.group === b.title) }))
+// Pages whose group is not one of the four bands still show, after them, until their group is set.
+const known = new Set(site.bands.map((b) => b.title))
+const strays = [...new Set(entries.map((e) => e.entry.data.group).filter((g) => !known.has(g)))].map((title) => ({ id: `group-${title.toLowerCase().replace(/\W+/g, '-')}`, title, line: '', entries: entries.filter((e) => e.entry.data.group === title) }))
+const pieces = await Promise.all(
+  (await getPieces()).map(async (p) => {
+    const href = await pieceHref(p)
+    const host = await hostOf(p)
+    const where = host && href !== pieceBase(p) ? ` · on the ${host.data.navTitle ?? host.data.title} page` : ''
+    return { title: p.data.title, href, note: `${p.data.kind === 'film' ? 'Film' : 'Essay'} · ${longDate(p.data.date)}${where}` }
+  }),
+)
+let n = 0
+---
+
+<Layout
+  description="I work with public data on conflict, displacement, aid and sanctions, and I build small tools."
+  ld={{ '@type': 'WebSite', name: site.name, inLanguage: 'en' }}
+>
+  <h1 class="page-title">{site.name}</h1>
+  <p class="page-line">{site.line}</p>
+  <p class="page-line page-line--small">
+    Start with the <a href="/work/sudan-conflict/">Sudan conflict data</a>, the <a href="/research/solar-two-sites/">two-site solar study</a> and its essay, <a href="/writing/where-the-forecast-failed/">Where the forecast failed</a>.
+    Background and contact are on the <a href="/about/">About</a> page.
+  </p>
+  <div id="index">
+    {
+      [...bands, ...strays].filter((b) => b.entries.length > 0).map((b) => (
+        <section class="wall-band" id={b.id} aria-labelledby={`${b.id}-h`}>
+          <h2 class="band-title" id={`${b.id}-h`}>{b.title}</h2>
+          {b.line && <p class="band-line">{b.line}</p>}
+          <div class="wall">{b.entries.map((e) => <Cover item={e} wall eager={n++ < 4} />)}</div>
+        </section>
+      ))
+    }
+    <section class="wall-band wall-band--writing" id="writing" aria-labelledby="writing-h">
+      <h2 class="band-title" id="writing-h">Writing and films</h2>
+      <ul class="wall-writing">{pieces.map((p) => <li><a href={p.href}><span class="serif">{p.title}</span><span class="meta">{p.note}</span></a></li>)}</ul>
+    </section>
+  </div>
+</Layout>

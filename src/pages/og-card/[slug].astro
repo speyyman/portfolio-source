@@ -1,0 +1,68 @@
+---
+// The 1200x630 share images. These pages exist only when the build runs with OG=1, so
+// tools/og.mjs can photograph them. They never reach the published site.
+import '@fontsource-variable/archivo/wdth.css'
+import '@fontsource/instrument-serif/latin-400.css'
+import '@fontsource/instrument-serif/latin-400-italic.css'
+import '../../styles/theme.css'
+import { coverOf, coverStyle } from '../../data/covers'
+import { getEntries, yearOf } from '../../data/order'
+import { site } from '../../site'
+
+export async function getStaticPaths() {
+  if (process.env.OG !== '1') return []
+  const entries = await getEntries()
+  return [{ params: { slug: 'site' }, props: { entries } }, ...entries.map((e) => ({ params: { slug: e.slug }, props: { entries, item: e } }))]
+}
+
+const { entries, item } = Astro.props
+const c = item && coverOf(item.slug)
+---
+
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Share card</title></head>
+  <body>
+    {
+      item && c ? (
+        <div class="card" style={coverStyle(c)}>
+          <p class="top">{item.entry.data.kind} · {yearOf(item.entry.data.date)}</p>
+          {c.art && <img class:list={['art', `ink-${c.ink}`]} src={`/covers/${c.art}.webp`} alt="" />}
+          <p class:list={['title', `face-${c.face}`]}>{item.name}</p>
+          <p class="by">{site.name}</p>
+        </div>
+      ) : (
+        <div class="card home">
+          <p class="title face-condensed">Selected work</p>
+          <p class="line">{site.line}</p>
+          <div class="strip">
+            {entries.slice(0, 6).map((e) => {
+              const cover = coverOf(e.slug)
+              return <div class:list={['tile', `ink-${cover.ink}`]} style={coverStyle(cover)}>{cover.art && <img src={`/covers/${cover.art}.webp`} alt="" />}</div>
+            })}
+          </div>
+          <p class="by">{site.name}</p>
+        </div>
+      )
+    }
+  </body>
+</html>
+
+<style>
+  body { margin: 0; }
+  p { margin: 0; }
+  .card { position: relative; width: 1200px; height: 630px; overflow: hidden; background: var(--bg-cover); color: var(--ink-cover); }
+  .top, .by { position: absolute; font: 700 26px/1.4 var(--sans); }
+  .top { left: 56px; top: 44px; }
+  .by { right: 56px; bottom: 44px; }
+  .art { position: absolute; right: 56px; top: 96px; width: 520px; height: 390px; object-fit: contain; }
+  .title { position: absolute; left: 56px; bottom: 100px; max-width: 620px; font-size: 100px; line-height: 0.95; }
+  .title.face-wide { font-size: 76px; }
+  .home { background: #0c0c0c; color: #ece7dc; }
+  .home .title { top: 44px; bottom: auto; max-width: none; font-size: 150px; text-transform: uppercase; }
+  .line { position: absolute; left: 56px; top: 200px; max-width: 1100px; font: 400 36px/1.25 var(--serif); }
+  .strip { position: absolute; left: 56px; right: 56px; top: 300px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .tile { height: 210px; padding: 16px; box-sizing: border-box; background: var(--bg-cover); }
+  .tile img { width: 100%; height: 100%; object-fit: contain; }
+  .home .by { left: 56px; right: auto; bottom: 34px; }
+</style>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 576" width="520" height="576" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>SDN list entries per programme tag, 15 largest</title>
+<desc>RUSSIA-EO14024: 6,345. SDGT: 3,416. IFSR: 1,623. SDNTK: 1,347. NPWMD: 1,204. IRAN-EO13902: 1,149. ILLICIT-DRUGS-EO14059: 840. GLOMAG: 739. IRAN: 678. UKRAINE-EO13662: 536. IRAN-EO13846: 509. TCO: 475. IRGC: 289. CYBER2: 260. IRAN-HR: 222. All other tags: 3,820.</desc>
+<text x="0.0" y="13.0" text-anchor="start" style="fill:var(--ink)">RUSSIA-EO14024  (Russia)</text>
+<rect x="0.0" y="19.0" width="440.0" height="9.0" style="fill:var(--rec)"/>
+<text x="448.0" y="28.0" text-anchor="start" style="fill:var(--ink)">6,345</text>
+<text x="0.0" y="49.0" text-anchor="start" style="fill:var(--ink)">SDGT  (Terrorism)</text>
+<rect x="0.0" y="55.0" width="236.9" height="9.0" style="fill:var(--rec)"/>
+<text x="244.9" y="64.0" text-anchor="start" style="fill:var(--ink)">3,416</text>
+<text x="0.0" y="85.0" text-anchor="start" style="fill:var(--ink)">IFSR  (Iran)</text>
+<rect x="0.0" y="91.0" width="112.5" height="9.0" style="fill:var(--rec)"/>
+<text x="120.5" y="100.0" text-anchor="start" style="fill:var(--ink)">1,623</text>
+<text x="0.0" y="121.0" text-anchor="start" style="fill:var(--ink)">SDNTK  (Narcotics)</text>
+<rect x="0.0" y="127.0" width="93.4" height="9.0" style="fill:var(--rec)"/>
+<text x="101.4" y="136.0" text-anchor="start" style="fill:var(--ink)">1,347</text>
+<text x="0.0" y="157.0" text-anchor="start" style="fill:var(--ink)">NPWMD  (Non-Proliferation)</text>
+<rect x="0.0" y="163.0" width="83.5" height="9.0" style="fill:var(--rec)"/>
+<text x="91.5" y="172.0" text-anchor="start" style="fill:var(--ink)">1,204</text>
+<text x="0.0" y="193.0" text-anchor="start" style="fill:var(--ink)">IRAN-EO13902  (Iran)</text>
+<rect x="0.0" y="199.0" width="79.7" height="9.0" style="fill:var(--rec)"/>
+<text x="87.7" y="208.0" text-anchor="start" style="fill:var(--ink)">1,149</text>
+<text x="0.0" y="229.0" text-anchor="start" style="fill:var(--ink)">ILLICIT-DRUGS-EO14059  (Narcotics)</text>
+<rect x="0.0" y="235.0" width="58.3" height="9.0" style="fill:var(--rec)"/>
+<text x="66.3" y="244.0" text-anchor="start" style="fill:var(--ink)">840</text>
+<text x="0.0" y="265.0" text-anchor="start" style="fill:var(--ink)">GLOMAG  (Global Magnitsky)</text>
+<rect x="0.0" y="271.0" width="51.2" height="9.0" style="fill:var(--rec)"/>
+<text x="59.2" y="280.0" text-anchor="start" style="fill:var(--ink)">739</text>
+<text x="0.0" y="301.0" text-anchor="start" style="fill:var(--ink)">IRAN  (Iran)</text>
+<rect x="0.0" y="307.0" width="47.0" height="9.0" style="fill:var(--rec)"/>
+<text x="55.0" y="316.0" text-anchor="start" style="fill:var(--ink)">678</text>
+<text x="0.0" y="337.0" text-anchor="start" style="fill:var(--ink)">UKRAINE-EO13662  (Ukraine/Russia)</text>
+<rect x="0.0" y="343.0" width="37.2" height="9.0" style="fill:var(--rec)"/>
+<text x="45.2" y="352.0" text-anchor="start" style="fill:var(--ink)">536</text>
+<text x="0.0" y="373.0" text-anchor="start" style="fill:var(--ink)">IRAN-EO13846  (Iran)</text>
+<rect x="0.0" y="379.0" width="35.3" height="9.0" style="fill:var(--rec)"/>
+<text x="43.3" y="388.0" text-anchor="start" style="fill:var(--ink)">509</text>
+<text x="0.0" y="409.0" text-anchor="start" style="fill:var(--ink)">TCO  (Criminal Orgs)</text>
+<rect x="0.0" y="415.0" width="32.9" height="9.0" style="fill:var(--rec)"/>
+<text x="40.9" y="424.0" text-anchor="start" style="fill:var(--ink)">475</text>
+<text x="0.0" y="445.0" text-anchor="start" style="fill:var(--ink)">IRGC  (Iran)</text>
+<rect x="0.0" y="451.0" width="20.0" height="9.0" style="fill:var(--rec)"/>
+<text x="28.0" y="460.0" text-anchor="start" style="fill:var(--ink)">289</text>
+<text x="0.0" y="481.0" text-anchor="start" style="fill:var(--ink)">CYBER2  (Cyber)</text>
+<rect x="0.0" y="487.0" width="18.0" height="9.0" style="fill:var(--rec)"/>
+<text x="26.0" y="496.0" text-anchor="start" style="fill:var(--ink)">260</text>
+<text x="0.0" y="517.0" text-anchor="start" style="fill:var(--ink)">IRAN-HR  (Iran)</text>
+<rect x="0.0" y="523.0" width="15.4" height="9.0" style="fill:var(--rec)"/>
+<text x="23.4" y="532.0" text-anchor="start" style="fill:var(--ink)">222</text>
+<text x="0.0" y="553.0" text-anchor="start" style="fill:var(--ink)">All other tags</text>
+<rect x="0.0" y="559.0" width="264.9" height="9.0" style="fill:var(--neu)"/>
+<text x="272.9" y="568.0" text-anchor="start" style="fill:var(--ink)">3,820</text>
+</svg>

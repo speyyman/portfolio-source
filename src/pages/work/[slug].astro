@@ -1,0 +1,20 @@
+---
+import Moved from '../../components/Moved.astro'
+import WorkPage from '../../components/WorkPage.astro'
+import { moved } from '../../data/moved'
+import { getWork, workPath } from '../../lib/content'
+
+export async function getStaticPaths() {
+  const work = await getWork()
+  const pages = work.filter((w) => workPath(w) === `/work/${w.id}/`).map((entry) => ({ params: { slug: entry.id }, props: { entry, stub: undefined } }))
+  // A merged page keeps its address as a stub, as soon as its file is gone.
+  const stubs = Object.entries(moved)
+    .filter(([slug]) => !work.some((w) => w.id === slug))
+    .map(([slug, stub]) => ({ params: { slug }, props: { entry: undefined, stub } }))
+  return [...pages, ...stubs]
+}
+
+const { entry, stub } = Astro.props
+---
+
+{entry ? <WorkPage entry={entry} /> : <Moved to={stub!.to} anchors={stub!.anchors} />}

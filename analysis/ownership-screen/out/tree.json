@@ -1,0 +1,483 @@
+[
+ {
+  "lei": "549300W9JLPW15XIFM52",
+  "name": "Telefonaktiebolaget LM Ericsson",
+  "other_names": [],
+  "previous_names": [],
+  "country": "SE",
+  "relation": "parent",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300MLH00Y3BN4HD49",
+  "name": "Ericsson AB",
+  "other_names": [],
+  "previous_names": [],
+  "country": "SE",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493007D42XKQ51JK239",
+  "name": "ERICSSON AG",
+  "other_names": [],
+  "previous_names": [],
+  "country": "CH",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300GF55MLYLV0I304",
+  "name": "ERICSSON AS",
+  "other_names": [],
+  "previous_names": [],
+  "country": "NO",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300CUGJB7SSKXMM97",
+  "name": "ERICSSON AUSTRALIA PTY LTD",
+  "other_names": [],
+  "previous_names": [],
+  "country": "AU",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493007J8O34TLJ2KR56",
+  "name": "Ericsson Corporation JSC",
+  "other_names": [],
+  "previous_names": [
+   "Ericsson Corporatia AO"
+  ],
+  "country": "RU",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300V891NCMC7TMU69",
+  "name": "Ericsson Credit AB",
+  "other_names": [],
+  "previous_names": [],
+  "country": "SE",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300X6HVUYQHK6FO76",
+  "name": "ERICSSON DANMARK A/S",
+  "other_names": [],
+  "previous_names": [],
+  "country": "DK",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300XTXZ558VEKX565",
+  "name": "ERICSSON EESTI AKTSIASELTS",
+  "other_names": [],
+  "previous_names": [],
+  "country": "EE",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "959800WTGE6VBHYH9J94",
+  "name": "ERICSSON ESPAÑA SA",
+  "other_names": [
+   "ERICSSON ESPANA SA"
+  ],
+  "previous_names": [],
+  "country": "ES",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300RWXDQUCK00PK50",
+  "name": "ERICSSON GMBH",
+  "other_names": [],
+  "previous_names": [],
+  "country": "DE",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300XOIBPTUKAFXM51",
+  "name": "ERICSSON HELLAS S.A.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "GR",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "335800ZPVXICM92TE138",
+  "name": "ERICSSON INDIA PRIVATE LIMITED",
+  "other_names": [],
+  "previous_names": [
+   "ERICSSON INDIA GLOBAL SERVICES PRIVATE LIMITED"
+  ],
+  "country": "IN",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300CNSS98IRPSQG47",
+  "name": "Ericsson Insurance (Försäkring) AB",
+  "other_names": [
+   "Ericsson Insurance (Forsakring) AB"
+  ],
+  "previous_names": [],
+  "country": "SE",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300PQO7CBCHEZ9618",
+  "name": "ERICSSON JAPAN K.K.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "JP",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "54930026WPBIXQD1ES93",
+  "name": "ERICSSON LIETUVA UAB",
+  "other_names": [],
+  "previous_names": [],
+  "country": "LT",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300HR508QY4MH5V25",
+  "name": "Ericsson Limited",
+  "other_names": [],
+  "previous_names": [],
+  "country": "HK",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493004LAN1YS6RRLD04",
+  "name": "ERICSSON LIMITED",
+  "other_names": [],
+  "previous_names": [],
+  "country": "GB",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493007KEH3QXVMUMB92",
+  "name": "ERICSSON MAGYARORSZÁG KOMMUNIKÁCIÓS RENDSZEREK KFT",
+  "other_names": [],
+  "previous_names": [],
+  "country": "HU",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "959800ALG4XQMKA9CG54",
+  "name": "ERICSSON NETWORK SERVICES S.L",
+  "other_names": [],
+  "previous_names": [],
+  "country": "ES",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493000VI7UYYPI3YE54",
+  "name": "ERICSSON SOUTH AFRICA",
+  "other_names": [],
+  "previous_names": [
+   "ERICSSON SOUTH AFRICA PTY LTD"
+  ],
+  "country": "ZA",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300V47CEQJ03B8Q11",
+  "name": "ERICSSON SPOL. S R.O.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "CZ",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300913Z2XVI2Q6X31",
+  "name": "ERICSSON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "other_names": [],
+  "previous_names": [
+   "Ericsson SP.ZO.O"
+  ],
+  "country": "PL",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "5493003L7DECEHX7UN13",
+  "name": "ERICSSON SUB-SAHARAN AFRICA",
+  "other_names": [],
+  "previous_names": [],
+  "country": "ZA",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300E3B7PX4KK47M40",
+  "name": "ERICSSON TELECOMMUNICATIE B.V.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "NL",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300CZ0B7CZKJD2A51",
+  "name": "ERICSSON TELECOMMUNICATIONS BULGARIA EOOD",
+  "other_names": [],
+  "previous_names": [],
+  "country": "BG",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300FYZ3OVOU8DVH38",
+  "name": "ERICSSON TELECOMMUNICATIONS PTE LTD",
+  "other_names": [],
+  "previous_names": [
+   "ERICSSON NETWORK ENGINEERING PTE LTD"
+  ],
+  "country": "SG",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300LIEGIJ699T8D23",
+  "name": "ERICSSON TELECOMMUNICATIONS ROMANIA SRL",
+  "other_names": [],
+  "previous_names": [
+   "Ericsson Telecommunications Romania S.r.l."
+  ],
+  "country": "RO",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300W57UTJBTJA7F38",
+  "name": "ERICSSON TELECOMUNICAZIONI - SOCIETA' PER AZIONI",
+  "other_names": [],
+  "previous_names": [
+   "Ericsson Telecomunicazioni - Società per Azioni"
+  ],
+  "country": "IT",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300LBFB17T3VB6X79",
+  "name": "ERICSSON TELEKOMMUNIKATION GMBH",
+  "other_names": [],
+  "previous_names": [
+   "Ericsson Telekommunikations GmbH"
+  ],
+  "country": "DE",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300OJQNQGU6L6M288",
+  "name": "ERICSSON TELEVISION LIMITED",
+  "other_names": [],
+  "previous_names": [
+   "Tandberg Television Limited"
+  ],
+  "country": "GB",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "9845002E4E3CB3QD9Z10",
+  "name": "ICONECTIV, LLC",
+  "other_names": [],
+  "previous_names": [],
+  "country": "US",
+  "relation": "ultimate",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "54930015PBNIN7YVW133",
+  "name": "L.M. ERICSSON LIMITED",
+  "other_names": [],
+  "previous_names": [],
+  "country": "IE",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300S5B72Y4XZ8HL73",
+  "name": "LM ERICSSON ISRAEL LTD",
+  "other_names": [],
+  "previous_names": [
+   "LM Ericsson Israel Ltd."
+  ],
+  "country": "IL",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300L24UHCE7NUIQ32",
+  "name": "Oy L M Ericsson Ab",
+  "other_names": [],
+  "previous_names": [],
+  "country": "FI",
+  "relation": "direct",
+  "registration": "LAPSED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "549300LX1A4EVOPXL533",
+  "name": "VONAGE AMERICA LLC",
+  "other_names": [],
+  "previous_names": [],
+  "country": "US",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "894500IJM6246WRN1Y26",
+  "name": "Vonage B.V.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "NL",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "98450057EFE9D01O5335",
+  "name": "VONAGE BUSINESS INC.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "US",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "9845004996AB77E6E612",
+  "name": "VONAGE BUSINESS LIMITED",
+  "other_names": [],
+  "previous_names": [
+   "NEWVOICEMEDIA LIMITED",
+   "PREMIER BUSINESS AUDIO LIMITED",
+   "ON HOLD SERVICES LIMITED"
+  ],
+  "country": "GB",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "529900W7N0N4WLN1JY21",
+  "name": "VONAGE HOLDINGS CORP.",
+  "other_names": [],
+  "previous_names": [],
+  "country": "US",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ },
+ {
+  "lei": "984500DECD62C56D1D12",
+  "name": "บริษัท อีริคสัน (ประเทศไทย) จำกัด",
+  "other_names": [
+   "Ericsson (Thailand) Limited"
+  ],
+  "previous_names": [],
+  "country": "TH",
+  "relation": "direct",
+  "registration": "ISSUED",
+  "exact": [],
+  "review": []
+ }
+]

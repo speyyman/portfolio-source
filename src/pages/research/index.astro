@@ -1,0 +1,32 @@
+---
+import Listing from '../../components/Listing.astro'
+import Layout from '../../layouts/Layout.astro'
+import { getWork, workPath } from '../../lib/content'
+import { site } from '../../site'
+
+const work = await getWork()
+const note = (w: (typeof work)[number]) => (w.data.period ? `${w.data.kind} · ${w.data.period.label} ${w.data.period.value}` : w.data.kind)
+const sections = [
+  ...site.bands.filter((b) => b.research).map((b) => ({ id: b.id, title: b.title, line: b.line, group: b.title })),
+  ...site.legacyResearchGroups.map((g) => ({ id: 'research-more', title: g, line: '', group: g })),
+]
+  .map((s) => ({ ...s, items: work.filter((w) => w.data.group === s.group).map((w) => ({ href: workPath(w), title: w.data.navTitle ?? w.data.title, summary: w.data.summary, note: note(w) })) }))
+  .filter((s) => s.items.length > 0)
+---
+
+<Layout title="Research" description="Forecasting and data studies, with code and sources.">
+  <header class="page-head">
+    <h1>Research</h1>
+  </header>
+  {
+    sections.map((s) => (
+      <section aria-labelledby={`${s.id}-research-h`}>
+        <div class="band-head">
+          <h2 id={`${s.id}-research-h`}>{s.title}</h2>
+          {s.line && <p>{s.line}</p>}
+        </div>
+        <Listing items={s.items} />
+      </section>
+    ))
+  }
+</Layout>

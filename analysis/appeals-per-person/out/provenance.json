@@ -1,0 +1,653 @@
+[
+ {
+  "file": "plans.json",
+  "url": "https://api.hpc.tools/v1/public/plan/year/2025",
+  "accessed_utc": "2026-12-15T03:59:54Z",
+  "bytes": 262006,
+  "sha256": "191b890b21010d2ce09b1983383fe6d725e562b499d0264d70416d84a10003da"
+ },
+ {
+  "file": "caseload-1208.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1208?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T03:59:58Z",
+  "bytes": 280686,
+  "sha256": "e49ea5663190c63efbe6db30d06fc0411581ba505c697f4ff655411c4ddc8bcc"
+ },
+ {
+  "file": "funding-1208.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1208&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T03:59:58Z",
+  "bytes": 43384,
+  "sha256": "f3d595f49529830bb32353148db5ebac15bdc55bac99ff8b048734483722eea4"
+ },
+ {
+  "file": "caseload-1211.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1211?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T03:59:58Z",
+  "bytes": 25160,
+  "sha256": "9179a1e7a43f2a870cb28638b4ac2e7d2af00b0a7794b1b15792165bdf332f0c"
+ },
+ {
+  "file": "funding-1211.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1211&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T03:59:58Z",
+  "bytes": 29969,
+  "sha256": "6fd86251be366d6014c0aac669dad0dc148c0e639c9a50f93d2e691a224ab444"
+ },
+ {
+  "file": "caseload-1212.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1212?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:04Z",
+  "bytes": 803781,
+  "sha256": "2b9bd7d822089b4855bbf01078e0353c818f10dff65fea0ae578f26cf82d9141"
+ },
+ {
+  "file": "funding-1212.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1212&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:04Z",
+  "bytes": 65806,
+  "sha256": "70eca21b7031bafd1582939fa7d91efaeb4ce710b106bb4bd11c2a987b55fb0f"
+ },
+ {
+  "file": "caseload-1213.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1213?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:05Z",
+  "bytes": 29595,
+  "sha256": "05b734802ca50b843757ec6d7898b51582663ead00a44f77eee14827f123db94"
+ },
+ {
+  "file": "funding-1213.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1213&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:05Z",
+  "bytes": 50893,
+  "sha256": "fc2e95aca4b151038b73bdb370922f9b91c0952c331d3af4e4eed12967b74bda"
+ },
+ {
+  "file": "caseload-1214.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1214?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:05Z",
+  "bytes": 10507,
+  "sha256": "b95700008957455ca2e35f85888f0afddcae775e9c96685946fbcb2540de4fc0"
+ },
+ {
+  "file": "funding-1214.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1214&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:05Z",
+  "bytes": 13087,
+  "sha256": "9eaef6f865d132493e0c12b5f8dde5663cde4ad9920da5c46cbc34f2c06fc180"
+ },
+ {
+  "file": "caseload-1215.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1215?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:06Z",
+  "bytes": 29359,
+  "sha256": "c5528910044fb62e2ae60737e956e227512fe85fba84a9b626c5e2b2cfb73bc4"
+ },
+ {
+  "file": "funding-1215.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1215&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:06Z",
+  "bytes": 42782,
+  "sha256": "158ee1b42846b0dffb1433aaa4cfb53cb7ad24dc830f289cce10077acf4cc823"
+ },
+ {
+  "file": "caseload-1216.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1216?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:06Z",
+  "bytes": 28282,
+  "sha256": "84baf5b1a5c7027d8b83c9f3c687145ed7def3207294d31b0bb5358544134e28"
+ },
+ {
+  "file": "funding-1216.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1216&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:06Z",
+  "bytes": 41290,
+  "sha256": "88b8b292ef41018e3a364725dbdcd9ff458b81dbbdb957f17c47f6791636274b"
+ },
+ {
+  "file": "caseload-1217.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1217?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:06Z",
+  "bytes": 34776,
+  "sha256": "c7dedc3a93f3d8a25ca090ffb1bd08dbb17124e20776ab8692544f4772d3474b"
+ },
+ {
+  "file": "funding-1217.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1217&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:07Z",
+  "bytes": 115025,
+  "sha256": "74ea04b347021f26d6757754a7feed7fb942ee2506fbce6005e8332a301ce7ec"
+ },
+ {
+  "file": "caseload-1220.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1220?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:14Z",
+  "bytes": 729940,
+  "sha256": "53fa0878fa0d6bb7cc567c76a03c6da1658407afe0ade07ae812c6103e417d9f"
+ },
+ {
+  "file": "funding-1220.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1220&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:14Z",
+  "bytes": 108358,
+  "sha256": "1a4a53e14bf4123df7a4d5c3e2d55c0677feca7b7c12f15de71228c4ae475bcc"
+ },
+ {
+  "file": "caseload-1218.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1218?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:14Z",
+  "bytes": 21073,
+  "sha256": "4072f2431d0587256bc197603cf0dd561fb35af746086b9367dbbe193d0e54c3"
+ },
+ {
+  "file": "funding-1218.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1218&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:14Z",
+  "bytes": 65464,
+  "sha256": "8327e43e3119b78e2247b596cb15bdcb3dec5b6f780dd1c5f2f52b9209c72c44"
+ },
+ {
+  "file": "caseload-1219.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1219?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:15Z",
+  "bytes": 37946,
+  "sha256": "281bb6bc340e432a6b15cc4f86923569fa27c5a7f85c207288e7c338054a2a96"
+ },
+ {
+  "file": "funding-1219.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1219&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:15Z",
+  "bytes": 74532,
+  "sha256": "0f806f838a8565fe94f90270c08e47d91733d80d5416b0c96272f295ad6763ea"
+ },
+ {
+  "file": "caseload-1221.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1221?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:18Z",
+  "bytes": 430138,
+  "sha256": "ce759da70c9ab0066784abfeb785e447da7f0dcc42a814b93af5c9fdf73670b5"
+ },
+ {
+  "file": "funding-1221.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1221&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:19Z",
+  "bytes": 87010,
+  "sha256": "9bf299257b94e378a11425a345d848ca24e72e48d9769a9e6a0078052adc4bd9"
+ },
+ {
+  "file": "caseload-1222.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1222?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:22Z",
+  "bytes": 677983,
+  "sha256": "9ce51f0296e61de7fd6a7e871115c9d9b04a22c8ed1cec65a729392e4e9d8996"
+ },
+ {
+  "file": "funding-1222.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1222&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:22Z",
+  "bytes": 64707,
+  "sha256": "58fac82f7316fa8c3c4dcddff7641b211ecf00a544de0decfa2640daef70bf72"
+ },
+ {
+  "file": "caseload-1223.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1223?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:24Z",
+  "bytes": 357889,
+  "sha256": "2c2158e2e6327c2eec5ebf6f774e478c9fd82f820614ff8b683a7f41077d8e8f"
+ },
+ {
+  "file": "funding-1223.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1223&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:24Z",
+  "bytes": 113037,
+  "sha256": "b00d52018e0d361377807aa30efdaf4382e52726efb84135132a0a8092a77199"
+ },
+ {
+  "file": "caseload-1256.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1256?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:28Z",
+  "bytes": 806333,
+  "sha256": "7fb8e7f41c0a74774301ae1a68f365df9faff87320f34c15f5f076a510febbb8"
+ },
+ {
+  "file": "funding-1256.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1256&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:28Z",
+  "bytes": 57952,
+  "sha256": "840186ad326ac1615aac4aa8fb934bfcd5e10d4926a3867a37f31ceaab308570"
+ },
+ {
+  "file": "caseload-1257.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1257?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:31Z",
+  "bytes": 391221,
+  "sha256": "5b76136de14dc291a156abc76bd0823f87fe8f64360226c007e275cb0b15f663"
+ },
+ {
+  "file": "funding-1257.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1257&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:32Z",
+  "bytes": 55061,
+  "sha256": "7f2b241ba4f860a9aa30f6f6f15f95ee7fdc48b2f4c3943db77b840c4c682a7d"
+ },
+ {
+  "file": "caseload-1259.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1259?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:33Z",
+  "bytes": 444343,
+  "sha256": "73523d913b717f9dd47c7eb56554ce9622a8cbc9c74ad36ed7f714a3d367d289"
+ },
+ {
+  "file": "funding-1259.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1259&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:34Z",
+  "bytes": 64962,
+  "sha256": "63ec52a3e16fb69a0fcfb3fa37ac3fa9d8582e175e1c06998b6ab55e6614b30c"
+ },
+ {
+  "file": "caseload-1260.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1260?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:36Z",
+  "bytes": 451945,
+  "sha256": "99353a222863cfc663ff7f716a93213b021dd54d8415d1864fbe966c121f9053"
+ },
+ {
+  "file": "funding-1260.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1260&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:36Z",
+  "bytes": 57474,
+  "sha256": "3c8b167a81c16764a3f17ba0c3d75bee4b1ff38c61f65c29edc3aed035008c44"
+ },
+ {
+  "file": "caseload-1261.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1261?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:40Z",
+  "bytes": 481149,
+  "sha256": "a5f8aa1fe366297e4701543890648509bd6ccdc5f85c6170babc9856b724767d"
+ },
+ {
+  "file": "funding-1261.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1261&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:40Z",
+  "bytes": 83920,
+  "sha256": "103e1bbe6ef1f0593398b3e95da7d0b739d1cfaec5b33d15240f8a860d4004e6"
+ },
+ {
+  "file": "caseload-1262.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1262?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:42Z",
+  "bytes": 419763,
+  "sha256": "9fa51c38c77ebec03a30055a4ad9b5fe8b7eb8d79225951cce1b7cc21163efee"
+ },
+ {
+  "file": "funding-1262.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1262&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:42Z",
+  "bytes": 118451,
+  "sha256": "65aa66af20e4bb90a21e68808451c94777a0cc504e2973415ef185bd96e183eb"
+ },
+ {
+  "file": "caseload-1263.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1263?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:46Z",
+  "bytes": 494955,
+  "sha256": "769dedbe2e11e08b3cfe908e159247d38bd924e76cbf971e8ff04c1c6585826a"
+ },
+ {
+  "file": "funding-1263.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1263&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:47Z",
+  "bytes": 104356,
+  "sha256": "cb118f8b32dc4c042e21ddcc88f4becc235ae0fd93fa1cd8e426f647d7be9f16"
+ },
+ {
+  "file": "caseload-1264.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1264?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:50Z",
+  "bytes": 527128,
+  "sha256": "961686690103e054d028432888d72f11f5bc152b2b144007cf74d5ba83f6b583"
+ },
+ {
+  "file": "funding-1264.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1264&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:51Z",
+  "bytes": 48704,
+  "sha256": "3d0e4f5ee8d57f304f4a5ee871d6be4b02587f6223fd1cd7d5fa794ad4899b29"
+ },
+ {
+  "file": "caseload-1266.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1266?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:00:55Z",
+  "bytes": 468282,
+  "sha256": "c774ea72e967b926140fce65d62eac5b1d18ee4c16aca119033b846077ed6b49"
+ },
+ {
+  "file": "funding-1266.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1266&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:00:55Z",
+  "bytes": 43640,
+  "sha256": "9ac149c89ffee00a592a7036584b89dcf59a283b8682f7e86e628aeb099615aa"
+ },
+ {
+  "file": "caseload-1267.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1267?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:02Z",
+  "bytes": 486721,
+  "sha256": "d10c3c1c6200343a0737f1e556defaa7b3d3b5318a0cfb363735b6ef27ce6300"
+ },
+ {
+  "file": "funding-1267.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1267&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:02Z",
+  "bytes": 45504,
+  "sha256": "b50bb259e692bdccc8d6e466e33f1e719c03ad9370d67694c021fd2f6e88be2b"
+ },
+ {
+  "file": "caseload-1268.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1268?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:03Z",
+  "bytes": 138227,
+  "sha256": "def74420dce7c78b99345383e93581c0d1a0eed3bd57b714c95e74c41d77f90a"
+ },
+ {
+  "file": "funding-1268.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1268&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:03Z",
+  "bytes": 18070,
+  "sha256": "10514516606b7ece478483d5cd0b5db6b91baa6e8e07e58dcf02747636e1974c"
+ },
+ {
+  "file": "caseload-1269.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1269?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:04Z",
+  "bytes": 143955,
+  "sha256": "e65783f3383ed3fa0f3e946b964ab5f9edfaaf742776e9342571794510da94d0"
+ },
+ {
+  "file": "funding-1269.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1269&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:04Z",
+  "bytes": 18828,
+  "sha256": "56ec362737d5b642b4062cbe3dfd5cb988421b95e93c7ed692827264e55dcc05"
+ },
+ {
+  "file": "caseload-1270.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1270?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:05Z",
+  "bytes": 191244,
+  "sha256": "13bd86289b27ad256a006ee6498eaf6882c1c755d063d56f70ec626044c5c42c"
+ },
+ {
+  "file": "funding-1270.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1270&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:05Z",
+  "bytes": 16392,
+  "sha256": "4e0fb8e3991fa91885f7664c5f27cc31996188d6f6848679b7a070bc33772c59"
+ },
+ {
+  "file": "caseload-1271.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1271?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:07Z",
+  "bytes": 327954,
+  "sha256": "f05f7319ff5291dc601e38d2816833ce7d94c1ff54e4e2fdb39b66b5851050cd"
+ },
+ {
+  "file": "funding-1271.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1271&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:07Z",
+  "bytes": 142192,
+  "sha256": "3f7c4e829c15cb3bbfdf20ffa7ceca2d2b0b86cae9beb0a8be9e3244bd489d3c"
+ },
+ {
+  "file": "caseload-1273.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1273?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:07Z",
+  "bytes": 39768,
+  "sha256": "3cb010d2b4e641ef54d6d683ba4481d7f485898bf64971a6ae503b5cfad3e153"
+ },
+ {
+  "file": "funding-1273.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1273&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:08Z",
+  "bytes": 187360,
+  "sha256": "1cf6554ffaf00227cd4e46ffdec685ce2de5b7b28ebe8a2e7dcd651075df6329"
+ },
+ {
+  "file": "caseload-1274.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1274?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:13Z",
+  "bytes": 654315,
+  "sha256": "e7a189216087a0f2f47a2ab958f6d2d8c40fcbdb9ef367e243c393b11f0ac6e7"
+ },
+ {
+  "file": "funding-1274.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1274&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:13Z",
+  "bytes": 77718,
+  "sha256": "ea3a53b7887c2f88a1768ca7c8279a55145cea0ebba7716247d933e4a5974721"
+ },
+ {
+  "file": "caseload-1275.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1275?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:15Z",
+  "bytes": 312984,
+  "sha256": "9e31f54fdf892e16ecad6d8df653e733cb0dcf42616b60d30800bbeaa66a51c0"
+ },
+ {
+  "file": "funding-1275.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1275&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:15Z",
+  "bytes": 21796,
+  "sha256": "284c332a30ef19632b74df0d66422463371e943dfeb31dd92e094f73b7b3fb5d"
+ },
+ {
+  "file": "caseload-1276.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1276?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:19Z",
+  "bytes": 871280,
+  "sha256": "bd1da4d1d06e9f16a7473414a9521933869d56166972c50c451261c6f93e7e8a"
+ },
+ {
+  "file": "funding-1276.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1276&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:19Z",
+  "bytes": 159497,
+  "sha256": "81bf46633aa697f8d1805b084db1fb1d2aa3cec3d79d9c407d175da39e9fb2f1"
+ },
+ {
+  "file": "caseload-1278.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1278?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:20Z",
+  "bytes": 70551,
+  "sha256": "4fd0d38b688f87c22d096bae1dfe5fd9f334e64a1b3c7768751cb7963df70fa2"
+ },
+ {
+  "file": "funding-1278.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1278&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:20Z",
+  "bytes": 14341,
+  "sha256": "06e1e6fbee802bbde2c016d3dd380a3f46d49d4fb94cb9322ab648f11b742064"
+ },
+ {
+  "file": "caseload-1277.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1277?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:24Z",
+  "bytes": 601740,
+  "sha256": "1b6dff3ab1660bd6b4cf257a775ab9f2b928b5032eb8b7ff146dc1846fc0988a"
+ },
+ {
+  "file": "funding-1277.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1277&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:24Z",
+  "bytes": 53231,
+  "sha256": "9ec5d6bf446f68e27153870cc805dc06842cb49b369833feb1231133e6f26e8c"
+ },
+ {
+  "file": "caseload-1280.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1280?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:24Z",
+  "bytes": 93350,
+  "sha256": "e8aa611eea95ad09ca1c9a2d33f5cc2e592e5b6ffa67941b53e0fb1d4408d2a6"
+ },
+ {
+  "file": "funding-1280.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1280&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:24Z",
+  "bytes": 19575,
+  "sha256": "fbec0d658fe66e179713b9b17e96b14e13f6adcb69d2162826fd331d85ca1dfc"
+ },
+ {
+  "file": "caseload-1281.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1281?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:25Z",
+  "bytes": 92847,
+  "sha256": "d5e6042631a02a7179b78c5989e32ae09f477a7f11eacc9b31952319b78856e7"
+ },
+ {
+  "file": "funding-1281.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1281&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:25Z",
+  "bytes": 14706,
+  "sha256": "fc02f5fda5e4f4f1f4936fb06e0b111f788dd6d2bd173a8c5521f41c4be735fe"
+ },
+ {
+  "file": "caseload-1283.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1283?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:25Z",
+  "bytes": 27577,
+  "sha256": "f2459e86094c304b3274448a28127bd96b68c6a3a19f554f3f98e05c912ab7da"
+ },
+ {
+  "file": "funding-1283.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1283&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:25Z",
+  "bytes": 9474,
+  "sha256": "f11b882ad904f671ca3ff53d9c737e525a5552611f1eb2a882955e7caafaba5c"
+ },
+ {
+  "file": "caseload-1284.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1284?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:27Z",
+  "bytes": 29988,
+  "sha256": "f78141c5922baef7cbb8ef1c3eaf06d651ef7b1c41457120dc9a2a745bfb0eef"
+ },
+ {
+  "file": "funding-1284.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1284&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:27Z",
+  "bytes": 13212,
+  "sha256": "2ea5b095d2950ebb3687cb39194971678b29fd79639c3555d1d91f1c0da0ded1"
+ },
+ {
+  "file": "caseload-1285.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1285?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:28Z",
+  "bytes": 15984,
+  "sha256": "0a8557b8bf59cfb03b65abb456a28c11549de149d9e93003d4a378cfda4a3407"
+ },
+ {
+  "file": "funding-1285.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1285&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:28Z",
+  "bytes": 7613,
+  "sha256": "cd7b330c55c6489fcfb0bdaba8c8919bac556e9fc2503efd65f632007265789b"
+ },
+ {
+  "file": "caseload-1286.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1286?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:28Z",
+  "bytes": 37522,
+  "sha256": "4fb376e5c2364447b9f10b64c99100af953164f70499a6ccbd10905316d2da34"
+ },
+ {
+  "file": "funding-1286.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1286&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:28Z",
+  "bytes": 100644,
+  "sha256": "78224aa4338be2e649df862fad1bce0e6ab41b2853af9956b00a5d6e324d6df3"
+ },
+ {
+  "file": "caseload-1325.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1325?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:28Z",
+  "bytes": 32482,
+  "sha256": "6931d3485adaeab9e1e1205d9e3851bc665a59834441253a47c889c36e6534de"
+ },
+ {
+  "file": "funding-1325.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1325&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:29Z",
+  "bytes": 21976,
+  "sha256": "b30696a27ed3cb3be762a1a4afc33f8728f14acb508b6a754be5428c42fc1f3c"
+ },
+ {
+  "file": "caseload-1364.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1364?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:29Z",
+  "bytes": 174681,
+  "sha256": "9a50a256b2dfa44abc7a12659e75786a7f012dd69e44fa337ffd1510b0a9a597"
+ },
+ {
+  "file": "funding-1364.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1364&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:30Z",
+  "bytes": 15022,
+  "sha256": "594ccfed5b8ce40eff6141589f25a13ae9a9d95ae1fd3694b3a9b3252a90a81f"
+ },
+ {
+  "file": "caseload-1399.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1399?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:31Z",
+  "bytes": 253222,
+  "sha256": "4aeb42e03e51e4d30025b1105baad915cff86c0d7af3cab1624a469b7038f996"
+ },
+ {
+  "file": "funding-1399.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1399&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:31Z",
+  "bytes": 33643,
+  "sha256": "5eb224d7773fee6dd6618407eb187390cb375dee678ce700c8ded579dee22b6c"
+ },
+ {
+  "file": "caseload-1431.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1431?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:34Z",
+  "bytes": 311618,
+  "sha256": "176bca0d7f0b8a23eb10f791e7e50c7a0fd13cdcc2f8886141a79461707f2546"
+ },
+ {
+  "file": "funding-1431.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1431&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:34Z",
+  "bytes": 39494,
+  "sha256": "8daf3a066b5ca23a459afb55a782bee346bd49b6a01d39d05b387454f2ba0f6e"
+ },
+ {
+  "file": "caseload-1465.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1465?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:34Z",
+  "bytes": 27276,
+  "sha256": "26cd38643dd7a5f287f80a0ad5c55eff6bc950b196664bdbf382db97485ca517"
+ },
+ {
+  "file": "funding-1465.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1465&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:34Z",
+  "bytes": 18158,
+  "sha256": "60fa2507bcfffce2925f7e6f4b2c40ec63791dfab25f92c1cb5a225b9dab0888"
+ },
+ {
+  "file": "caseload-1602.json",
+  "url": "https://api.hpc.tools/v2/public/plan/1602?content=entities&disaggregation=false",
+  "accessed_utc": "2026-12-15T04:01:35Z",
+  "bytes": 23446,
+  "sha256": "e450b5b4676ad6510e246423751f141a8d04e142723c129471ed2c6fdccd200a"
+ },
+ {
+  "file": "funding-1602.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1602&groupby=organization&limit=1",
+  "accessed_utc": "2026-12-15T04:01:35Z",
+  "bytes": 11644,
+  "sha256": "b331a3709487991a241b11488ec336a43365a5c127bf5130f0c372c3cb7e29ba"
+ }
+]

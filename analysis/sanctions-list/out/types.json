@@ -1,0 +1,26 @@
+[
+ {
+  "type": "entity",
+  "label": "Entities",
+  "entries": 10146,
+  "percent": 51.7
+ },
+ {
+  "type": "individual",
+  "label": "Individuals",
+  "entries": 7583,
+  "percent": 38.6
+ },
+ {
+  "type": "vessel",
+  "label": "Vessels",
+  "entries": 1564,
+  "percent": 8.0
+ },
+ {
+  "type": "aircraft",
+  "label": "Aircraft",
+  "entries": 342,
+  "percent": 1.7
+ }
+]

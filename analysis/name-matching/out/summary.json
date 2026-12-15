@@ -1,0 +1,44 @@
+{
+ "organisations": 1702,
+ "organisations_with_cyrillic": 476,
+ "cyrillic_names": 668,
+ "latin_names": 4721,
+ "steps": [
+  {
+   "step": "Spell it out letter by letter",
+   "found": 219,
+   "found_percent": 32.8,
+   "other": 10,
+   "other_percent": 1.5
+  },
+  {
+   "step": "Also drop Russian legal forms",
+   "found": 268,
+   "found_percent": 40.1,
+   "other": 10,
+   "other_percent": 1.5
+  },
+  {
+   "step": "Also allow words in any order",
+   "found": 270,
+   "found_percent": 40.4,
+   "other": 10,
+   "other_percent": 1.5
+  },
+  {
+   "step": "Also allow close spellings",
+   "found": 381,
+   "found_percent": 57.0,
+   "other": 28,
+   "other_percent": 4.2
+  }
+ ],
+ "close_ratio": 0.85,
+ "word_overlap": 0.8,
+ "close_ratio_percent": 85,
+ "word_overlap_percent": 80,
+ "names_missed": 287,
+ "missed_percent": 43.0,
+ "organisations_never_found": 190,
+ "organisations_never_found_percent": 39.9
+}

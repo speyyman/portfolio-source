@@ -1,0 +1,31 @@
+{
+ "leis_on_list": 178,
+ "register_records": 177,
+ "tested": 177,
+ "legal_name_script": {
+  "latin": {
+   "companies": 63,
+   "exact": 54,
+   "missed": 8
+  },
+  "other": {
+   "companies": 114,
+   "exact": 0,
+   "missed": 114
+  }
+ },
+ "legal_name": {
+  "exact": 54,
+  "review": 1,
+  "missed": 122,
+  "exact_percent": 31,
+  "found_percent": 31
+ },
+ "all_names": {
+  "exact": 161,
+  "review": 1,
+  "missed": 15,
+  "exact_percent": 91,
+  "found_percent": 92
+ }
+}

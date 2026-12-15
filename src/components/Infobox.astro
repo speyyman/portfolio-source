@@ -1,0 +1,55 @@
+---
+import { longDate } from '../lib/content'
+import { analysisUrl } from '../site'
+import type { Entry } from '../data/order'
+
+interface Props {
+  item: Entry
+}
+const { item } = Astro.props
+const d = item.entry.data
+const has = (k: string) => d.facts.some((f) => f.k.toLowerCase() === k.toLowerCase())
+type Row = [string, string]
+// Each date carries its own label, and only "First published" is a publication date.
+const dates: Row[] = d.period
+  ? [
+      [d.period.label, d.period.value],
+      ['First published', longDate(d.date)],
+      ...(d.updated ? ([['Updated', d.updated]] as Row[]) : []),
+      ...(d.downloaded ? ([['Data downloaded', longDate(d.downloaded)]] as Row[]) : []),
+    ]
+  : [
+      ['Date', d.date],
+      ...(d.updated ? ([['Updated', d.updated]] as Row[]) : []),
+      ...(d.downloaded ? ([['Data downloaded', longDate(d.downloaded)]] as Row[]) : []),
+    ]
+const rows: Row[] = [
+  ...dates,
+  ...(d.state && !has('Status') ? ([['Status', d.state]] as Row[]) : []),
+  ...d.facts.map((f) => [f.k, f.v] as Row),
+]
+const actions = [...(d.tool ? [d.tool] : []), ...d.links]
+const code = d.code ?? []
+---
+
+<aside class="about-entry">
+  <dl>
+    {rows.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+    {d.sources.length > 0 && <div><dt>Sources</dt><dd>{d.sources.map((s) => <span class="line">{s}</span>)}</dd></div>}
+    {d.licence && <div><dt>Licence</dt><dd>{d.licence}</dd></div>}
+    {
+      code.length > 0 && (
+        <div>
+          <dt>Code</dt>
+          <dd>
+            {code.map((name) => {
+              const href = analysisUrl(name)
+              return <span class="line">{href ? <a href={href}>analysis/{name}/</a> : `analysis/${name}/`}</span>
+            })}
+          </dd>
+        </div>
+      )
+    }
+  </dl>
+  {actions.length > 0 && <p class="actions">{actions.map((a) => <a class="button" href={a.href}><span>{a.label}</span><span aria-hidden="true">→</span></a>)}</p>}
+</aside>

@@ -1,0 +1,446 @@
+{
+ "top": [
+  {
+   "tag": "RUSSIA-EO14024",
+   "program": "Russia",
+   "entries": 6345
+  },
+  {
+   "tag": "SDGT",
+   "program": "Terrorism",
+   "entries": 3416
+  },
+  {
+   "tag": "IFSR",
+   "program": "Iran",
+   "entries": 1623
+  },
+  {
+   "tag": "SDNTK",
+   "program": "Narcotics",
+   "entries": 1347
+  },
+  {
+   "tag": "NPWMD",
+   "program": "Non-Proliferation",
+   "entries": 1204
+  },
+  {
+   "tag": "IRAN-EO13902",
+   "program": "Iran",
+   "entries": 1149
+  },
+  {
+   "tag": "ILLICIT-DRUGS-EO14059",
+   "program": "Narcotics",
+   "entries": 840
+  },
+  {
+   "tag": "GLOMAG",
+   "program": "Global Magnitsky",
+   "entries": 739
+  },
+  {
+   "tag": "IRAN",
+   "program": "Iran",
+   "entries": 678
+  },
+  {
+   "tag": "UKRAINE-EO13662",
+   "program": "Ukraine/Russia",
+   "entries": 536
+  },
+  {
+   "tag": "IRAN-EO13846",
+   "program": "Iran",
+   "entries": 509
+  },
+  {
+   "tag": "TCO",
+   "program": "Criminal Orgs",
+   "entries": 475
+  },
+  {
+   "tag": "IRGC",
+   "program": "Iran",
+   "entries": 289
+  },
+  {
+   "tag": "CYBER2",
+   "program": "Cyber",
+   "entries": 260
+  },
+  {
+   "tag": "IRAN-HR",
+   "program": "Iran",
+   "entries": 222
+  },
+  {
+   "tag": "All other tags",
+   "program": "",
+   "entries": 3820
+  }
+ ],
+ "all": [
+  {
+   "tag": "RUSSIA-EO14024",
+   "program": "Russia",
+   "entries": 6345
+  },
+  {
+   "tag": "SDGT",
+   "program": "Terrorism",
+   "entries": 3416
+  },
+  {
+   "tag": "IFSR",
+   "program": "Iran",
+   "entries": 1623
+  },
+  {
+   "tag": "SDNTK",
+   "program": "Narcotics",
+   "entries": 1347
+  },
+  {
+   "tag": "NPWMD",
+   "program": "Non-Proliferation",
+   "entries": 1204
+  },
+  {
+   "tag": "IRAN-EO13902",
+   "program": "Iran",
+   "entries": 1149
+  },
+  {
+   "tag": "ILLICIT-DRUGS-EO14059",
+   "program": "Narcotics",
+   "entries": 840
+  },
+  {
+   "tag": "GLOMAG",
+   "program": "Global Magnitsky",
+   "entries": 739
+  },
+  {
+   "tag": "IRAN",
+   "program": "Iran",
+   "entries": 678
+  },
+  {
+   "tag": "UKRAINE-EO13662",
+   "program": "Ukraine/Russia",
+   "entries": 536
+  },
+  {
+   "tag": "IRAN-EO13846",
+   "program": "Iran",
+   "entries": 509
+  },
+  {
+   "tag": "TCO",
+   "program": "Criminal Orgs",
+   "entries": 475
+  },
+  {
+   "tag": "IRGC",
+   "program": "Iran",
+   "entries": 289
+  },
+  {
+   "tag": "CYBER2",
+   "program": "Cyber",
+   "entries": 260
+  },
+  {
+   "tag": "IRAN-HR",
+   "program": "Iran",
+   "entries": 222
+  },
+  {
+   "tag": "DPRK4",
+   "program": "North Korea",
+   "entries": 196
+  },
+  {
+   "tag": "UKRAINE-EO13661",
+   "program": "Ukraine/Russia",
+   "entries": 196
+  },
+  {
+   "tag": "BELARUS-EO14038",
+   "program": "Belarus",
+   "entries": 183
+  },
+  {
+   "tag": "VENEZUELA-EO13850",
+   "program": "Venezuela",
+   "entries": 176
+  },
+  {
+   "tag": "PAARSSR-EO13894",
+   "program": "PAARSS",
+   "entries": 174
+  },
+  {
+   "tag": "DPRK3",
+   "program": "North Korea",
+   "entries": 164
+  },
+  {
+   "tag": "VENEZUELA",
+   "program": "Venezuela",
+   "entries": 162
+  },
+  {
+   "tag": "BALKANS",
+   "program": "Balkans",
+   "entries": 157
+  },
+  {
+   "tag": "UKRAINE-EO13660",
+   "program": "Ukraine/Russia",
+   "entries": 154
+  },
+  {
+   "tag": "BURMA-EO14014",
+   "program": "Burma",
+   "entries": 152
+  },
+  {
+   "tag": "DPRK2",
+   "program": "North Korea",
+   "entries": 128
+  },
+  {
+   "tag": "IRAN-EO13876",
+   "program": "Iran",
+   "entries": 115
+  },
+  {
+   "tag": "IRAQ2",
+   "program": "Iraq",
+   "entries": 114
+  },
+  {
+   "tag": "CUBA-EO14404",
+   "program": "Cuba",
+   "entries": 113
+  },
+  {
+   "tag": "ELECTION-EO13848",
+   "program": "Elections",
+   "entries": 111
+  },
+  {
+   "tag": "FTO",
+   "program": "Terrorism",
+   "entries": 105
+  },
+  {
+   "tag": "CYBER4",
+   "program": "Cyber",
+   "entries": 102
+  },
+  {
+   "tag": "UKRAINE-EO13685",
+   "program": "Ukraine/Russia",
+   "entries": 101
+  },
+  {
+   "tag": "DRCONGO",
+   "program": "D.R. Congo",
+   "entries": 100
+  },
+  {
+   "tag": "CAATSA - RUSSIA",
+   "program": "CAATSA",
+   "entries": 81
+  },
+  {
+   "tag": "NICARAGUA",
+   "program": "Nicaragua",
+   "entries": 79
+  },
+  {
+   "tag": "CUBA",
+   "program": "Cuba",
+   "entries": 77
+  },
+  {
+   "tag": "BELARUS",
+   "program": "Belarus",
+   "entries": 71
+  },
+  {
+   "tag": "DPRK",
+   "program": "North Korea",
+   "entries": 69
+  },
+  {
+   "tag": "VENEZUELA-EO13884",
+   "program": "Venezuela",
+   "entries": 67
+  },
+  {
+   "tag": "MAGNIT",
+   "program": "Magnitsky",
+   "entries": 64
+  },
+  {
+   "tag": "IRAN-EO13871",
+   "program": "Iran",
+   "entries": 60
+  },
+  {
+   "tag": "SUDAN-EO14098",
+   "program": "Sudan",
+   "entries": 57
+  },
+  {
+   "tag": "IRAN-CON-ARMS-EO",
+   "program": "Iran",
+   "entries": 52
+  },
+  {
+   "tag": "LIBYA3",
+   "program": "Libya",
+   "entries": 50
+  },
+  {
+   "tag": "IRAN-TRA",
+   "program": "Iran",
+   "entries": 31
+  },
+  {
+   "tag": "CAR",
+   "program": "C. African Republic",
+   "entries": 29
+  },
+  {
+   "tag": "SOMALIA",
+   "program": "Somalia",
+   "entries": 29
+  },
+  {
+   "tag": "PEESA-EO14039",
+   "program": "Russia",
+   "entries": 27
+  },
+  {
+   "tag": "IFCA",
+   "program": "Iran, Non-Proliferation",
+   "entries": 26
+  },
+  {
+   "tag": "BALKANS-EO14033",
+   "program": "Balkans",
+   "entries": 24
+  },
+  {
+   "tag": "SDNT",
+   "program": "Narcotics",
+   "entries": 24
+  },
+  {
+   "tag": "SOUTH SUDAN",
+   "program": "South Sudan",
+   "entries": 24
+  },
+  {
+   "tag": "CAATSA - IRAN",
+   "program": "CAATSA",
+   "entries": 21
+  },
+  {
+   "tag": "HOSTAGES-EO14078",
+   "program": "Hostages",
+   "entries": 18
+  },
+  {
+   "tag": "ICC-EO14203",
+   "program": "ICC",
+   "entries": 18
+  },
+  {
+   "tag": "LIBYA2",
+   "program": "Libya",
+   "entries": 18
+  },
+  {
+   "tag": "HRIT-IR",
+   "program": "Iran",
+   "entries": 16
+  },
+  {
+   "tag": "LEBANON",
+   "program": "Lebanon",
+   "entries": 16
+  },
+  {
+   "tag": "IRAQ3",
+   "program": "Iraq",
+   "entries": 13
+  },
+  {
+   "tag": "YEMEN",
+   "program": "Yemen",
+   "entries": 10
+  },
+  {
+   "tag": "CYBER3",
+   "program": "Cyber",
+   "entries": 9
+  },
+  {
+   "tag": "NICARAGUA-NHRAA",
+   "program": "Nicaragua",
+   "entries": 8
+  },
+  {
+   "tag": "RUSSIA-EO14065",
+   "program": "Ukraine/Russia",
+   "entries": 8
+  },
+  {
+   "tag": "DARFUR",
+   "program": "Sudan",
+   "entries": 5
+  },
+  {
+   "tag": "MALI-EO13882",
+   "program": "Mali",
+   "entries": 4
+  },
+  {
+   "tag": "NS-PLC",
+   "program": "Terrorism",
+   "entries": 3
+  },
+  {
+   "tag": "PAIPA",
+   "program": "Cyber",
+   "entries": 3
+  },
+  {
+   "tag": "DPRK-NKSPEA",
+   "program": "North Korea",
+   "entries": 2
+  },
+  {
+   "tag": "SSIDES",
+   "program": "Ukraine/Russia",
+   "entries": 2
+  },
+  {
+   "tag": "HRIT-SY",
+   "program": "PAARSS",
+   "entries": 1
+  },
+  {
+   "tag": "UHRPA",
+   "program": "Global Magnitsky",
+   "entries": 1
+  }
+ ]
+}

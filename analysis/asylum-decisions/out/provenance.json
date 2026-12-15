@@ -1,0 +1,23 @@
+[
+ {
+  "file": "SDN-1.json",
+  "url": "https://api.unhcr.org/population/v1/asylum-decisions/?limit=1000&page=1&yearFrom=2015&yearTo=2025&coo=SDN&coa_all=true&cf_type=ISO",
+  "accessed_utc": "2026-12-15T03:55:43Z",
+  "bytes": 268145,
+  "sha256": "0733d9780ce0439432b17cf68cb4750407648cbdbed4a7b5af0f87f23acf4a5a"
+ },
+ {
+  "file": "AFG-1.json",
+  "url": "https://api.unhcr.org/population/v1/asylum-decisions/?limit=1000&page=1&yearFrom=2015&yearTo=2025&coo=AFG&coa_all=true&cf_type=ISO",
+  "accessed_utc": "2026-12-15T03:55:43Z",
+  "bytes": 281121,
+  "sha256": "bdceee6d8fdeac49115830c4ed4bdab448bb9b59e99249974e99dc710f794b66"
+ },
+ {
+  "file": "AFG-2.json",
+  "url": "https://api.unhcr.org/population/v1/asylum-decisions/?limit=1000&page=2&yearFrom=2015&yearTo=2025&coo=AFG&coa_all=true&cf_type=ISO",
+  "accessed_utc": "2026-12-15T03:55:45Z",
+  "bytes": 37577,
+  "sha256": "a01b81f5823256b31088cff89c3c14dc8c1b98726ef2ac9f942c99d668ce604f"
+ }
+]

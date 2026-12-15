@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro'
+import { render } from 'astro:content'
+import { getWork, workPath, type Piece } from '../lib/content'
+import Contents from './Contents.astro'
+import Film from './Film.astro'
+import PieceBody from './PieceBody.astro'
+
+interface Props {
+  piece: Piece
+}
+const { piece } = Astro.props
+const d = piece.data
+const v = d.video
+const { headings } = await render(piece)
+const host = (await getWork()).find((w) => w.id === d.project)
+const ld = v
+  ? { '@type': 'VideoObject', name: d.title, description: d.description, uploadDate: d.date, thumbnailUrl: new URL(v.poster, Astro.site).href, contentUrl: new URL(v.mp4, Astro.site).href }
+  : { '@type': 'Article', headline: d.title, datePublished: d.date }
+---
+
+<Layout title={d.title} description={d.description} type={v ? 'video.other' : 'article'} ld={ld} image={host && `/og/${host.id}.png`}>
+  <article class="column-page">
+    <header class="page-head">
+      <h1>{d.title}</h1>
+      <p class="lede">{d.lede}</p>
+    </header>
+    <div class="column">
+      {host && <p class="meta">Part of <a href={workPath(host)}>{host.data.navTitle ?? host.data.title}</a></p>}
+      <Contents headings={headings} body={piece.body} depth={3} />
+      {v && <Film video={v} title={d.title} n={1} />}
+      <PieceBody piece={piece} />
+    </div>
+  </article>
+</Layout>

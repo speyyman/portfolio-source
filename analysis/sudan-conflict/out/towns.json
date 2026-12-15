@@ -1,0 +1,25 @@
+{
+ "source": "UCDP GED 26.1 where_coordinates, where_prec 1",
+ "towns": {
+  "El Fasher": {
+   "place_in_ucdp": "Al Fashir town",
+   "events_at_exact_precision": 264,
+   "lon": 25.35,
+   "lat": 13.633333
+  },
+  "Khartoum": {
+   "place_in_ucdp": "Khartoum city",
+   "events_at_exact_precision": 108,
+   "lon": 32.534167,
+   "lat": 15.588056
+  },
+  "El Geneina": {
+   "place_in_ucdp": "El Geneina town",
+   "events_at_exact_precision": 33,
+   "lon": 22.44725,
+   "lat": 13.45262
+  }
+ },
+ "events_since_war_start": 1801,
+ "events_outside_outline": 3
+}

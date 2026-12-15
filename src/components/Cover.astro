@@ -1,0 +1,26 @@
+---
+import { coverOf, coverStyle } from '../data/covers'
+import { yearOf, type Entry } from '../data/order'
+
+interface Props {
+  item: Entry
+  /** Use the wide layout where the cover has one (the home page). */
+  wall?: boolean
+  eager?: boolean
+}
+const { item, wall, eager } = Astro.props
+const d = item.entry.data
+const c = coverOf(item.slug)
+// The right-hand label is the page's own period ("Covers 1989–2025"), or the year where it has none.
+const when = d.period ? `${d.period.label} ${d.period.short}` : (d.date.match(/\d{4}\s*–\s*\d{4}/)?.[0].replace(/\s/g, '') ?? yearOf(d.date))
+const kind = d.state ? `${d.kind}, ${d.state.toLowerCase()}` : d.kind
+---
+
+<a class:list={['cover', `ink-${c.ink}`, { 'cover--wide': wall && c.wide }]} style={coverStyle(c)} href={item.href}>
+  <span class="cover-meta"><span>{kind}</span><span>{when}</span></span>
+  <span class="cover-art">{c.art && <img src={`/covers/${c.art}.webp`} alt="" width="800" height="600" loading={eager ? 'eager' : 'lazy'} />}</span>
+  <span class="cover-foot">
+    <span class:list={['cover-title', `face-${c.face}`]}>{item.name}</span>
+    {c.blurb && <span class="cover-blurb">{c.blurb}</span>}
+  </span>
+</a>

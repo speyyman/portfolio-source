@@ -1,0 +1,91 @@
+{
+ "release": "UCDP GED 26.1",
+ "rows_sudan": 5283,
+ "rows_south_sudan": 1054,
+ "first_year": 1989,
+ "last_year": 2025,
+ "all_years": {
+  "events": 5283,
+  "best": 195546,
+  "low": 138482,
+  "high": 310056
+ },
+ "since_war_start": {
+  "from": "2023-04-15",
+  "events": 1801,
+  "best": 96993,
+  "low": 41574,
+  "high": 119978
+ },
+ "highest_year_before_2023": {
+  "year": 2004,
+  "best": 9712,
+  "low": 9547,
+  "high": 36073
+ },
+ "rows_with_best_outside_low_high": 12,
+ "two_largest_records": {
+  "events": [
+   {
+    "date_start": "2025-10-25",
+    "date_end": "2025-12-15",
+    "state": "North Darfur",
+    "district": "El Fasher",
+    "type": "One-sided",
+    "best": 32505,
+    "low": 0,
+    "high": 47505,
+    "date_prec": 5,
+    "event_clarity": 2
+   },
+   {
+    "date_start": "2025-10-25",
+    "date_end": "2025-10-27",
+    "state": "North Darfur",
+    "district": "El Fasher",
+    "type": "One-sided",
+    "best": 24173,
+    "low": 3173,
+    "high": 24173,
+    "date_prec": 2,
+    "event_clarity": 2
+   }
+  ],
+  "best": 56678,
+  "low": 3173,
+  "high": 71678,
+  "share_of_best_percent": 58.4,
+  "other_records": {
+   "events": 1799,
+   "best": 40315,
+   "low": 38401,
+   "high": 48300
+  }
+ },
+ "preliminary_2026": {
+  "year": 2026,
+  "status": "preliminary",
+  "first_date": "2026-01-01",
+  "last_month": "2026-10",
+  "events": 520,
+  "best": 4959,
+  "low": 4796,
+  "high": 5785,
+  "code_status": {
+   "Check": 7,
+   "Check deaths": 5,
+   "Clear": 486,
+   "Check geography": 16,
+   "Check dyad": 3,
+   "Check vague or biased source": 2,
+   "Check type of violence": 1
+  }
+ },
+ "definitions": {
+  "deaths_per_year_threshold": 25,
+  "coarse_where_prec": 4,
+  "coarse_date_prec": 3,
+  "deaths_per_square": 1000,
+  "states_listed": 10
+ }
+}

@@ -1,0 +1,30 @@
+---
+// "On this page" for long pages. Short pages get nothing.
+import type { MarkdownHeading } from 'astro'
+
+interface Props {
+  headings: MarkdownHeading[]
+  /** The page's source text, to judge its length. */
+  body?: string
+  /** The heading level that divides this page. */
+  depth?: number
+}
+const { headings, body = '', depth = 2 } = Astro.props
+const top = headings.filter((h) => h.depth === depth || h.depth === depth + 1)
+const show = top.length >= 5 && body.split(/\s+/).length > 900
+---
+
+{
+  show && (
+    <nav class="contents" aria-label="On this page">
+      <p>On this page</p>
+      <ul>
+        {top.map((h) => (
+          <li class:list={{ sub: h.depth > depth }}>
+            <a href={`#${h.slug}`}>{h.text}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}

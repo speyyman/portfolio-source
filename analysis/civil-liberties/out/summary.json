@@ -1,0 +1,45 @@
+{
+ "first_year": 2015,
+ "last_year": 2025,
+ "range_percent": 68,
+ "index_min": 0,
+ "index_max": 1,
+ "countries": 179,
+ "fell": 42,
+ "unclear": 125,
+ "rose": 12,
+ "lower_at_all": 126,
+ "higher_at_all": 51,
+ "unchanged": 2,
+ "median_change": -0.025,
+ "largest_fall": {
+  "code": "NIC",
+  "country": "Nicaragua",
+  "start": 0.676,
+  "start_low": 0.63,
+  "start_high": 0.722,
+  "end": 0.077,
+  "end_low": 0.043,
+  "end_high": 0.1,
+  "change": -0.599,
+  "class": "fell"
+ },
+ "largest_rise": {
+  "code": "GMB",
+  "country": "The Gambia",
+  "start": 0.327,
+  "start_low": 0.28,
+  "start_high": 0.385,
+  "end": 0.88,
+  "end_low": 0.848,
+  "end_high": 0.912,
+  "change": 0.553,
+  "class": "rose"
+ },
+ "top_fallers_listed": 12,
+ "cut": {
+  "threshold": 0.1,
+  "fell": 36,
+  "rose": 12
+ }
+}

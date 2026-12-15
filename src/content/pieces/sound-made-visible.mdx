@@ -1,0 +1,74 @@
+---
+title: "Sound, made visible"
+lede: "Sand on a steel plate, shaken at one frequency at a time. At most frequencies nothing happens. At a few, the sand runs to the lines that stay still."
+description: "Chladni figures computed from plate physics: a steel square and disc driven at any frequency, sand that finds the still lines, and the same mathematics in drums and in electrons. A short film and live figures."
+kind: "film"
+project: "sound-made-visible"
+date: "2026-10-24"
+meta: [{"k":"Visual essay","v":"24 October 2026"},{"k":"Film","v":"1 min 29 s, silent"}]
+video: {"webm":"/media/sound-made-visible/sound-made-visible-1920x1080.webm","mp4":"/media/sound-made-visible/sound-made-visible-1920x1080.mp4","vertical":"/media/sound-made-visible/sound-made-visible-1080x1920.mp4","poster":"/media/sound-made-visible/sound-made-visible-1920x1080-poster.webp","captions":"/media/sound-made-visible/sound-made-visible.en.vtt","width":1920,"height":1080,"duration":89}
+---
+
+import ChladniFigure from '../../components/ChladniFigure.tsx'
+
+### Sand on a plate
+
+Take a thin metal plate, hold it at one point, scatter sand on it and make it ring. The sand jumps, slides and settles into lines: a cross, a pair of curves, a ring, a star. Change the note and the lines change. Ernst Chladni published figures like these in 1787, and they still carry his name.
+
+In the film above I make them with a computer instead of a violin bow. The plate is a 24 cm square of steel, 1 mm thick, then a disc of the same steel. It is shaken at one point, one frequency at a time, and grains of sand react to how hard the plate moves under them. Nothing in the program draws a line. The lines are simply where the sand ends up.
+
+### Still lines
+
+A plate does not vibrate the same way at every frequency. At most frequencies a steady shake barely moves it. At a few, its resonances, it moves a great deal, and it moves in a fixed shape called a mode. Some parts go up while others go down, and between them run lines that do not move at all: the nodal lines.
+
+Sand on a moving part is thrown into the air and lands somewhere slightly different. Sand near a nodal line is not thrown, but it still creeps slowly towards the line. Grains wander out of the moving parts and stop on the still ones, and after a few seconds the nodal lines are drawn in sand. Michael Faraday studied this in 1831 and found that it depends on the grain. Sand goes to the nodal lines, but very fine powder gathers where the plate moves most, carried there by currents in the air the plate stirs up. With most of the air pumped out of a jar around a vibrating membrane, his powder went to the still parts too.
+
+The figure below is the same simulation as the film. Drag the frequency, or step from one resonance to the next. Between resonances the plate hardly moves, and the sand keeps the last figure it made.
+
+<ChladniFigure client:visible n={2} spec={{"shape":"square","alt":"A square steel plate driven at 82.7 hertz, with sand gathered along both diagonals.","caption":"A 24 cm square of 1 mm steel, free at every edge, shaken near one edge (the drive point is not marked here). The square plate’s resonances below 1,600 Hz are computed by the Ritz method; the sand is 14,000 grains."}} />
+
+### Where you shake it matters
+
+A mode can only be excited if the plate moves at the point where it is driven. Shake a plate exactly on one of a mode’s nodal lines and that resonance never appears, however long you wait. A plate shaken at its centre can never show the plate’s lowest mode on its own, because its two nodal lines cross at the centre.
+
+So a real set of Chladni figures depends on more than the plate: where it is held, where it is bowed, how stiff the clamp is. The plates here are free at every edge and shaken near one edge. A plate bolted at its centre rings at different frequencies, and these simulations do not include a bolt.
+
+### A plate nobody could solve
+
+The square plate with free edges is the one Chladni used, and it is harder than it looks. Rayleigh wrote in 1894 that the problem of a rectangular plate with free edges “is one of great difficulty, and has for the most part resisted attack”. There is no formula for its modes. In 1909 Walther Ritz used it to introduce a way of solving problems like this. You write the shape as a sum of simple functions, then choose the mix that makes the ratio of bending energy to motion energy as small as possible. Leissa’s survey of plate vibration calls it his famous method.
+
+My code solves the square by that method, with polynomials, in your browser. Its first six frequency parameters agree with Yoshihiro Narita’s 2022 tables to five significant figures. On this steel plate the lowest resonance is at 56.8 Hz, and there are 38 below 1,600 Hz.
+
+The figures most often shown for this plate come from a shortcut: add two waves of the form cos mπx cos nπy, one turned 90 degrees. The shortcut is old. Rayleigh, in 1894, credits Charles Wheatstone with first using it to explain Chladni’s figures, and adds that its results apply properly to a stretched membrane, not to a plate. Rayleigh calls Wheatstone’s results only very roughly applicable to a plate, and Arthur Leissa’s 1969 survey for NASA prints the formula as an approximation, in its account of M. D. Waller’s measurements. The figures here use the plate, not the shortcut.
+
+### The disc
+
+A disc is kinder. Its modes have an exact form, built from Bessel functions, a standard family of curves that describe waves on round surfaces, and each one is named by two counts: how many straight nodal lines cross the centre (diameters) and how many rings there are (circles). The lowest has two diameters and no circle; the next has no diameter and one circle, at 0.68 of the radius.
+
+<ChladniFigure client:visible n={3} spec={{"shape":"disc","alt":"A steel disc driven at 346 hertz, with sand on one diameter and one ring.","caption":"A disc of the same steel, 24 cm across. Its modes are exact Bessel-function solutions, checked against Leissa’s 1969 tables of frequencies and nodal-ring radii. The figure opens on one diameter and one circle."}} />
+
+### What this does not show
+
+The sand is a simple statistical model. Grains are thrown a random distance that grows with the plate’s acceleration, and they stop where the plate barely moves. It leaves out bouncing, friction, the air and grains falling off the edge. So it shows where sand ends up, and you shouldn't read it as how a single grain gets there.
+
+The plate is ideal: thin, uniform, free at every edge and lightly damped. I chose the damping value and did not measure it. The frequencies in hertz depend on handbook values for steel and on the thickness. The frequency parameters, and the shapes of the lines, don't.
+
+You can drive the plate yourself, with more controls, an optional tone, and the disc, in the standalone tool. The code, its tests against the published tables, and the script that renders the film are open.
+
+[Open the plate](https://speyyman.github.io/chladni/) · [Source and tests](https://github.com/speyyman/chladni)
+
+### Sources
+
+A. W. Leissa, Vibration of Plates, NASA SP-160, 1969, ntrs.nasa.gov/citations/19700009156: Chladni’s 1787 work and Ritz’s solution (section 4.3.15), the membrane approximation after Waller (eq. 4.70), and the circular-plate tables 2.5 and 2.7.
+
+W. Ritz, “Theorie der Transversalschwingungen einer quadratischen Platte mit freien Rändern”, Annalen der Physik 333 (1909) 737–786, doi:10.1002/andp.19093330403.
+
+Y. Narita, “Natural frequencies of isotropic rectangular plates in improved accuracy”, EPI International Journal of Engineering 5 (2022) 26–36, doi:10.25042/epi-ije.022022.05.
+
+M. D. Waller, “Vibrations of free square plates: part I. Normal vibrating modes”, Proceedings of the Physical Society 51 (1939) 831–844, doi:10.1088/0959-5309/51/5/312.
+
+M. Faraday, “On a peculiar class of acoustical figures; and on certain forms assumed by groups of particles upon vibrating elastic surfaces”, Philosophical Transactions of the Royal Society 121 (1831) 299–340, doi:10.1098/rstl.1831.0018, paragraphs 1–36 (§6 for heaps of lycopodium powder creeping towards the still lines).
+
+Lord Rayleigh, The Theory of Sound, vol. 1, 2nd ed., Macmillan, 1894: §226 on the free rectangular plate, §227 on Wheatstone’s figures.
+
+Every number on this page comes from the chladni library the figures run ([scripts/sound-numbers.ts](https://github.com/speyyman/portfolio-source/blob/main/scripts/sound-numbers.ts)).

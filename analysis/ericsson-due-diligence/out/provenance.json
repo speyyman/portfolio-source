@@ -1,0 +1,37 @@
+[
+ {
+  "file": "companyfacts.json",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000717826.json",
+  "accessed_utc": "2026-12-14T10:35:35Z",
+  "bytes": 853507,
+  "sha256": "59bc854dfe44c8e1767dae799cef7bd581eb9db3514f48d9ebc2140dc6d22456"
+ },
+ {
+  "file": "submissions.json",
+  "url": "https://data.sec.gov/submissions/CIK0000717826.json",
+  "accessed_utc": "2026-12-14T10:35:35Z",
+  "bytes": 130349,
+  "sha256": "20fd7875774e2ae864a91cd4e6fbad37ef1df02307b6c89e99ecd84935596bc3"
+ },
+ {
+  "file": "doj-releases.json",
+  "url": "https://www.justice.gov/api/v1/press_releases.json?pagesize=50&parameters%5Btitle%5D=Ericsson",
+  "accessed_utc": "2026-12-14T10:35:37Z",
+  "bytes": 51817,
+  "sha256": "9afcab15f4ff5f50116805e12e9a1a6614b793a0cf0694c325803120be553712"
+ },
+ {
+  "file": "doj-legalpolicies.html",
+  "url": "https://www.justice.gov/legalpolicies",
+  "accessed_utc": "2026-12-14T10:35:37Z",
+  "bytes": 70065,
+  "sha256": "a6ac7968f7a036c384cf257d711ec43b564fb3de0e5d6009fbb2a71bcb613983"
+ },
+ {
+  "file": "20f-2025-exhibit.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/717826/000119312526104149/d948057dex151.htm",
+  "accessed_utc": "2026-12-15T01:36:24Z",
+  "bytes": 9799009,
+  "sha256": "dcf6064b694f527af8a68cf661e44894dbf3afd8920c01408bc031691ef15817"
+ }
+]

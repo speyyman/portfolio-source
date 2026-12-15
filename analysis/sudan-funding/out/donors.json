@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "donor": "United States of America, Government of",
+   "funded": 394645246,
+   "funded_musd": 394.6,
+   "percent": 23.7
+  },
+  {
+   "donor": "European Commission's Humanitarian Aid and Civil Protection Department",
+   "funded": 195093529,
+   "funded_musd": 195.1,
+   "percent": 11.7
+  },
+  {
+   "donor": "United Kingdom, Government of",
+   "funded": 141078936,
+   "funded_musd": 141.1,
+   "percent": 8.5
+  },
+  {
+   "donor": "African Development Bank",
+   "funded": 97532000,
+   "funded_musd": 97.5,
+   "percent": 5.9
+  },
+  {
+   "donor": "World Bank",
+   "funded": 84979200,
+   "funded_musd": 85.0,
+   "percent": 5.1
+  },
+  {
+   "donor": "Germany, Government of",
+   "funded": 62604344,
+   "funded_musd": 62.6,
+   "percent": 3.8
+  },
+  {
+   "donor": "Canada, Government of",
+   "funded": 55560641,
+   "funded_musd": 55.6,
+   "percent": 3.3
+  },
+  {
+   "donor": "Central Emergency Response Fund",
+   "funded": 46999964,
+   "funded_musd": 47.0,
+   "percent": 2.8
+  }
+ ],
+ "donor_count": 109,
+ "total": 1664129174,
+ "top_funded": 1078493860,
+ "top_percent": 64.8,
+ "top_count": 8,
+ "first_three_percent": 43.9
+}

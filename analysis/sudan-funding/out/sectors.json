@@ -1,0 +1,115 @@
+{
+ "rows": [
+  {
+   "sector": "Food Security and Livelihoods",
+   "required": 1536551646,
+   "funded": 763609487,
+   "required_musd": 1536.6,
+   "funded_musd": 763.6,
+   "percent": 49.7
+  },
+  {
+   "sector": "Refugee Response",
+   "required": 633000000,
+   "funded": 56345118,
+   "required_musd": 633.0,
+   "funded_musd": 56.3,
+   "percent": 8.9
+  },
+  {
+   "sector": "Nutrition",
+   "required": 471663701,
+   "funded": 87463198,
+   "required_musd": 471.7,
+   "funded_musd": 87.5,
+   "percent": 18.5
+  },
+  {
+   "sector": "Water, Sanitation and Hygiene",
+   "required": 301005070,
+   "funded": 87509204,
+   "required_musd": 301.0,
+   "funded_musd": 87.5,
+   "percent": 29.1
+  },
+  {
+   "sector": "Protection",
+   "required": 275822205,
+   "funded": 148262673,
+   "required_musd": 275.8,
+   "funded_musd": 148.3,
+   "percent": 53.8
+  },
+  {
+   "sector": "Health",
+   "required": 262340000,
+   "funded": 153828338,
+   "required_musd": 262.3,
+   "funded_musd": 153.8,
+   "percent": 58.6
+  },
+  {
+   "sector": "Emergency Shelter and Non-Food Items",
+   "required": 229433700,
+   "funded": 55411503,
+   "required_musd": 229.4,
+   "funded_musd": 55.4,
+   "percent": 24.2
+  },
+  {
+   "sector": "Multi-Purpose Cash",
+   "required": 201807198,
+   "funded": 70049145,
+   "required_musd": 201.8,
+   "funded_musd": 70.0,
+   "percent": 34.7
+  },
+  {
+   "sector": "Education",
+   "required": 108103536,
+   "funded": 76417837,
+   "required_musd": 108.1,
+   "funded_musd": 76.4,
+   "percent": 70.7
+  },
+  {
+   "sector": "Logistics",
+   "required": 83543717,
+   "funded": 4757798,
+   "required_musd": 83.5,
+   "funded_musd": 4.8,
+   "percent": 5.7
+  },
+  {
+   "sector": "Coordination & Common Services",
+   "required": 29440000,
+   "funded": 16999599,
+   "required_musd": 29.4,
+   "funded_musd": 17.0,
+   "percent": 57.7
+  },
+  {
+   "sector": "Site Management",
+   "required": 15922884,
+   "funded": 520000,
+   "required_musd": 15.9,
+   "funded_musd": 0.5,
+   "percent": 3.3
+  },
+  {
+   "sector": "Emergency Telecommunications",
+   "required": 13884999,
+   "funded": 0,
+   "required_musd": 13.9,
+   "funded_musd": 0.0,
+   "percent": 0.0
+  }
+ ],
+ "total": 1664129174,
+ "to_one_named_sector": 1521173900,
+ "sector_not_specified": 52825231,
+ "shared_between_sectors": 90130043,
+ "total_musd": 1664.1,
+ "sector_not_specified_musd": 52.8,
+ "shared_between_sectors_musd": 90.1
+}

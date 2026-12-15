@@ -1,0 +1,16 @@
+[
+ {
+  "file": "ericsson.json",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000717826.json",
+  "accessed_utc": "2026-12-15T03:54:20Z",
+  "bytes": 853507,
+  "sha256": "59bc854dfe44c8e1767dae799cef7bd581eb9db3514f48d9ebc2140dc6d22456"
+ },
+ {
+  "file": "nokia.json",
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924613.json",
+  "accessed_utc": "2026-12-15T03:54:21Z",
+  "bytes": 950224,
+  "sha256": "22bdf3a1b8f17fd35747f8c58d402e65ff09b4aaacf2830f2aa663d53ce482eb"
+ }
+]

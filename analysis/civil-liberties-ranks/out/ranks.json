@@ -1,0 +1,1434 @@
+[
+ {
+  "country": "Estonia",
+  "value": 0.963,
+  "rank": 1,
+  "best": 1,
+  "worst": 20,
+  "width": 20
+ },
+ {
+  "country": "Sweden",
+  "value": 0.96,
+  "rank": 2,
+  "best": 1,
+  "worst": 21,
+  "width": 21
+ },
+ {
+  "country": "Denmark",
+  "value": 0.959,
+  "rank": 3,
+  "best": 1,
+  "worst": 27,
+  "width": 27
+ },
+ {
+  "country": "Ireland",
+  "value": 0.956,
+  "rank": 4,
+  "best": 1,
+  "worst": 29,
+  "width": 29
+ },
+ {
+  "country": "Belgium",
+  "value": 0.955,
+  "rank": 5,
+  "best": 1,
+  "worst": 29,
+  "width": 29
+ },
+ {
+  "country": "Iceland",
+  "value": 0.95,
+  "rank": 6,
+  "best": 1,
+  "worst": 33,
+  "width": 33
+ },
+ {
+  "country": "Switzerland",
+  "value": 0.95,
+  "rank": 7,
+  "best": 1,
+  "worst": 33,
+  "width": 33
+ },
+ {
+  "country": "Czechia",
+  "value": 0.948,
+  "rank": 8,
+  "best": 1,
+  "worst": 35,
+  "width": 35
+ },
+ {
+  "country": "New Zealand",
+  "value": 0.948,
+  "rank": 9,
+  "best": 1,
+  "worst": 33,
+  "width": 33
+ },
+ {
+  "country": "Finland",
+  "value": 0.947,
+  "rank": 10,
+  "best": 1,
+  "worst": 35,
+  "width": 35
+ },
+ {
+  "country": "Norway",
+  "value": 0.947,
+  "rank": 11,
+  "best": 1,
+  "worst": 35,
+  "width": 35
+ },
+ {
+  "country": "Luxembourg",
+  "value": 0.946,
+  "rank": 12,
+  "best": 1,
+  "worst": 35,
+  "width": 35
+ },
+ {
+  "country": "Spain",
+  "value": 0.942,
+  "rank": 13,
+  "best": 1,
+  "worst": 36,
+  "width": 36
+ },
+ {
+  "country": "Germany",
+  "value": 0.94,
+  "rank": 14,
+  "best": 1,
+  "worst": 38,
+  "width": 38
+ },
+ {
+  "country": "Latvia",
+  "value": 0.94,
+  "rank": 15,
+  "best": 1,
+  "worst": 38,
+  "width": 38
+ },
+ {
+  "country": "Uruguay",
+  "value": 0.932,
+  "rank": 16,
+  "best": 1,
+  "worst": 49,
+  "width": 49
+ },
+ {
+  "country": "Costa Rica",
+  "value": 0.931,
+  "rank": 17,
+  "best": 1,
+  "worst": 51,
+  "width": 51
+ },
+ {
+  "country": "Chile",
+  "value": 0.93,
+  "rank": 18,
+  "best": 1,
+  "worst": 45,
+  "width": 45
+ },
+ {
+  "country": "Taiwan",
+  "value": 0.93,
+  "rank": 19,
+  "best": 1,
+  "worst": 49,
+  "width": 49
+ },
+ {
+  "country": "Japan",
+  "value": 0.925,
+  "rank": 20,
+  "best": 1,
+  "worst": 51,
+  "width": 51
+ },
+ {
+  "country": "Barbados",
+  "value": 0.918,
+  "rank": 21,
+  "best": 3,
+  "worst": 56,
+  "width": 54
+ },
+ {
+  "country": "Poland",
+  "value": 0.918,
+  "rank": 22,
+  "best": 2,
+  "worst": 53,
+  "width": 52
+ },
+ {
+  "country": "France",
+  "value": 0.917,
+  "rank": 23,
+  "best": 3,
+  "worst": 56,
+  "width": 54
+ },
+ {
+  "country": "Malta",
+  "value": 0.915,
+  "rank": 24,
+  "best": 3,
+  "worst": 57,
+  "width": 55
+ },
+ {
+  "country": "Lithuania",
+  "value": 0.913,
+  "rank": 25,
+  "best": 4,
+  "worst": 57,
+  "width": 54
+ },
+ {
+  "country": "Suriname",
+  "value": 0.913,
+  "rank": 26,
+  "best": 3,
+  "worst": 57,
+  "width": 55
+ },
+ {
+  "country": "Ghana",
+  "value": 0.912,
+  "rank": 27,
+  "best": 3,
+  "worst": 58,
+  "width": 56
+ },
+ {
+  "country": "Netherlands",
+  "value": 0.912,
+  "rank": 28,
+  "best": 4,
+  "worst": 59,
+  "width": 56
+ },
+ {
+  "country": "South Korea",
+  "value": 0.912,
+  "rank": 29,
+  "best": 3,
+  "worst": 57,
+  "width": 55
+ },
+ {
+  "country": "Austria",
+  "value": 0.907,
+  "rank": 30,
+  "best": 6,
+  "worst": 61,
+  "width": 56
+ },
+ {
+  "country": "Cape Verde",
+  "value": 0.907,
+  "rank": 31,
+  "best": 6,
+  "worst": 61,
+  "width": 56
+ },
+ {
+  "country": "Australia",
+  "value": 0.906,
+  "rank": 32,
+  "best": 6,
+  "worst": 61,
+  "width": 56
+ },
+ {
+  "country": "Seychelles",
+  "value": 0.904,
+  "rank": 33,
+  "best": 6,
+  "worst": 61,
+  "width": 56
+ },
+ {
+  "country": "Italy",
+  "value": 0.9,
+  "rank": 34,
+  "best": 13,
+  "worst": 63,
+  "width": 51
+ },
+ {
+  "country": "Canada",
+  "value": 0.897,
+  "rank": 35,
+  "best": 9,
+  "worst": 66,
+  "width": 58
+ },
+ {
+  "country": "Cyprus",
+  "value": 0.895,
+  "rank": 36,
+  "best": 9,
+  "worst": 66,
+  "width": 58
+ },
+ {
+  "country": "Sao Tome and Principe",
+  "value": 0.892,
+  "rank": 37,
+  "best": 14,
+  "worst": 67,
+  "width": 54
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "value": 0.888,
+  "rank": 38,
+  "best": 14,
+  "worst": 69,
+  "width": 56
+ },
+ {
+  "country": "Croatia",
+  "value": 0.886,
+  "rank": 39,
+  "best": 16,
+  "worst": 70,
+  "width": 55
+ },
+ {
+  "country": "Namibia",
+  "value": 0.883,
+  "rank": 40,
+  "best": 16,
+  "worst": 76,
+  "width": 61
+ },
+ {
+  "country": "Slovenia",
+  "value": 0.883,
+  "rank": 41,
+  "best": 16,
+  "worst": 71,
+  "width": 56
+ },
+ {
+  "country": "Montenegro",
+  "value": 0.881,
+  "rank": 42,
+  "best": 16,
+  "worst": 76,
+  "width": 61
+ },
+ {
+  "country": "Vanuatu",
+  "value": 0.881,
+  "rank": 43,
+  "best": 16,
+  "worst": 76,
+  "width": 61
+ },
+ {
+  "country": "The Gambia",
+  "value": 0.88,
+  "rank": 44,
+  "best": 17,
+  "worst": 76,
+  "width": 60
+ },
+ {
+  "country": "Greece",
+  "value": 0.878,
+  "rank": 45,
+  "best": 17,
+  "worst": 76,
+  "width": 60
+ },
+ {
+  "country": "Romania",
+  "value": 0.877,
+  "rank": 46,
+  "best": 19,
+  "worst": 78,
+  "width": 60
+ },
+ {
+  "country": "Jamaica",
+  "value": 0.876,
+  "rank": 47,
+  "best": 17,
+  "worst": 76,
+  "width": 60
+ },
+ {
+  "country": "Dominican Republic",
+  "value": 0.874,
+  "rank": 48,
+  "best": 16,
+  "worst": 76,
+  "width": 61
+ },
+ {
+  "country": "Panama",
+  "value": 0.874,
+  "rank": 49,
+  "best": 16,
+  "worst": 76,
+  "width": 61
+ },
+ {
+  "country": "Mauritius",
+  "value": 0.873,
+  "rank": 50,
+  "best": 19,
+  "worst": 79,
+  "width": 61
+ },
+ {
+  "country": "Timor-Leste",
+  "value": 0.873,
+  "rank": 51,
+  "best": 17,
+  "worst": 79,
+  "width": 63
+ },
+ {
+  "country": "Albania",
+  "value": 0.872,
+  "rank": 52,
+  "best": 21,
+  "worst": 79,
+  "width": 59
+ },
+ {
+  "country": "Brazil",
+  "value": 0.871,
+  "rank": 53,
+  "best": 21,
+  "worst": 79,
+  "width": 59
+ },
+ {
+  "country": "Slovakia",
+  "value": 0.857,
+  "rank": 54,
+  "best": 22,
+  "worst": 82,
+  "width": 61
+ },
+ {
+  "country": "Solomon Islands",
+  "value": 0.857,
+  "rank": 55,
+  "best": 22,
+  "worst": 85,
+  "width": 64
+ },
+ {
+  "country": "South Africa",
+  "value": 0.857,
+  "rank": 56,
+  "best": 22,
+  "worst": 85,
+  "width": 64
+ },
+ {
+  "country": "Bulgaria",
+  "value": 0.849,
+  "rank": 57,
+  "best": 28,
+  "worst": 85,
+  "width": 58
+ },
+ {
+  "country": "Guyana",
+  "value": 0.847,
+  "rank": 58,
+  "best": 30,
+  "worst": 87,
+  "width": 58
+ },
+ {
+  "country": "Botswana",
+  "value": 0.845,
+  "rank": 59,
+  "best": 34,
+  "worst": 88,
+  "width": 55
+ },
+ {
+  "country": "United Kingdom",
+  "value": 0.844,
+  "rank": 60,
+  "best": 24,
+  "worst": 85,
+  "width": 62
+ },
+ {
+  "country": "Moldova",
+  "value": 0.842,
+  "rank": 61,
+  "best": 34,
+  "worst": 87,
+  "width": 54
+ },
+ {
+  "country": "Liberia",
+  "value": 0.838,
+  "rank": 62,
+  "best": 30,
+  "worst": 89,
+  "width": 60
+ },
+ {
+  "country": "Benin",
+  "value": 0.836,
+  "rank": 63,
+  "best": 35,
+  "worst": 88,
+  "width": 54
+ },
+ {
+  "country": "Portugal",
+  "value": 0.836,
+  "rank": 64,
+  "best": 29,
+  "worst": 89,
+  "width": 61
+ },
+ {
+  "country": "Lesotho",
+  "value": 0.835,
+  "rank": 65,
+  "best": 35,
+  "worst": 92,
+  "width": 58
+ },
+ {
+  "country": "United States of America",
+  "value": 0.826,
+  "rank": 66,
+  "best": 35,
+  "worst": 92,
+  "width": 58
+ },
+ {
+  "country": "Argentina",
+  "value": 0.821,
+  "rank": 67,
+  "best": 39,
+  "worst": 93,
+  "width": 55
+ },
+ {
+  "country": "Honduras",
+  "value": 0.819,
+  "rank": 68,
+  "best": 40,
+  "worst": 93,
+  "width": 54
+ },
+ {
+  "country": "Sri Lanka",
+  "value": 0.816,
+  "rank": 69,
+  "best": 38,
+  "worst": 93,
+  "width": 56
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "value": 0.814,
+  "rank": 70,
+  "best": 41,
+  "worst": 93,
+  "width": 53
+ },
+ {
+  "country": "Kosovo",
+  "value": 0.814,
+  "rank": 71,
+  "best": 37,
+  "worst": 93,
+  "width": 57
+ },
+ {
+  "country": "Senegal",
+  "value": 0.812,
+  "rank": 72,
+  "best": 38,
+  "worst": 93,
+  "width": 56
+ },
+ {
+  "country": "Malawi",
+  "value": 0.806,
+  "rank": 73,
+  "best": 41,
+  "worst": 95,
+  "width": 55
+ },
+ {
+  "country": "Papua New Guinea",
+  "value": 0.805,
+  "rank": 74,
+  "best": 41,
+  "worst": 95,
+  "width": 55
+ },
+ {
+  "country": "Paraguay",
+  "value": 0.805,
+  "rank": 75,
+  "best": 41,
+  "worst": 95,
+  "width": 55
+ },
+ {
+  "country": "Mongolia",
+  "value": 0.801,
+  "rank": 76,
+  "best": 41,
+  "worst": 95,
+  "width": 55
+ },
+ {
+  "country": "Armenia",
+  "value": 0.8,
+  "rank": 77,
+  "best": 49,
+  "worst": 95,
+  "width": 47
+ },
+ {
+  "country": "Peru",
+  "value": 0.8,
+  "rank": 78,
+  "best": 50,
+  "worst": 95,
+  "width": 46
+ },
+ {
+  "country": "Hungary",
+  "value": 0.793,
+  "rank": 79,
+  "best": 54,
+  "worst": 95,
+  "width": 42
+ },
+ {
+  "country": "Sierra Leone",
+  "value": 0.792,
+  "rank": 80,
+  "best": 49,
+  "worst": 96,
+  "width": 48
+ },
+ {
+  "country": "North Macedonia",
+  "value": 0.789,
+  "rank": 81,
+  "best": 55,
+  "worst": 95,
+  "width": 41
+ },
+ {
+  "country": "Gabon",
+  "value": 0.788,
+  "rank": 82,
+  "best": 54,
+  "worst": 99,
+  "width": 46
+ },
+ {
+  "country": "Israel",
+  "value": 0.787,
+  "rank": 83,
+  "best": 54,
+  "worst": 95,
+  "width": 42
+ },
+ {
+  "country": "Fiji",
+  "value": 0.774,
+  "rank": 84,
+  "best": 55,
+  "worst": 101,
+  "width": 47
+ },
+ {
+  "country": "Zambia",
+  "value": 0.773,
+  "rank": 85,
+  "best": 55,
+  "worst": 100,
+  "width": 46
+ },
+ {
+  "country": "Guatemala",
+  "value": 0.766,
+  "rank": 86,
+  "best": 59,
+  "worst": 102,
+  "width": 44
+ },
+ {
+  "country": "Colombia",
+  "value": 0.765,
+  "rank": 87,
+  "best": 59,
+  "worst": 100,
+  "width": 42
+ },
+ {
+  "country": "Haiti",
+  "value": 0.743,
+  "rank": 88,
+  "best": 65,
+  "worst": 108,
+  "width": 44
+ },
+ {
+  "country": "Nepal",
+  "value": 0.742,
+  "rank": 89,
+  "best": 61,
+  "worst": 107,
+  "width": 47
+ },
+ {
+  "country": "Bolivia",
+  "value": 0.741,
+  "rank": 90,
+  "best": 63,
+  "worst": 107,
+  "width": 45
+ },
+ {
+  "country": "Kenya",
+  "value": 0.74,
+  "rank": 91,
+  "best": 65,
+  "worst": 108,
+  "width": 44
+ },
+ {
+  "country": "Malaysia",
+  "value": 0.739,
+  "rank": 92,
+  "best": 65,
+  "worst": 109,
+  "width": 45
+ },
+ {
+  "country": "Serbia",
+  "value": 0.73,
+  "rank": 93,
+  "best": 73,
+  "worst": 110,
+  "width": 38
+ },
+ {
+  "country": "Maldives",
+  "value": 0.724,
+  "rank": 94,
+  "best": 67,
+  "worst": 112,
+  "width": 46
+ },
+ {
+  "country": "Singapore",
+  "value": 0.717,
+  "rank": 95,
+  "best": 73,
+  "worst": 113,
+  "width": 41
+ },
+ {
+  "country": "Bhutan",
+  "value": 0.701,
+  "rank": 96,
+  "best": 82,
+  "worst": 116,
+  "width": 35
+ },
+ {
+  "country": "Georgia",
+  "value": 0.7,
+  "rank": 97,
+  "best": 83,
+  "worst": 114,
+  "width": 32
+ },
+ {
+  "country": "Ivory Coast",
+  "value": 0.7,
+  "rank": 98,
+  "best": 83,
+  "worst": 116,
+  "width": 34
+ },
+ {
+  "country": "Ecuador",
+  "value": 0.692,
+  "rank": 99,
+  "best": 83,
+  "worst": 116,
+  "width": 34
+ },
+ {
+  "country": "Lebanon",
+  "value": 0.689,
+  "rank": 100,
+  "best": 84,
+  "worst": 117,
+  "width": 34
+ },
+ {
+  "country": "Tunisia",
+  "value": 0.685,
+  "rank": 101,
+  "best": 86,
+  "worst": 116,
+  "width": 31
+ },
+ {
+  "country": "Nigeria",
+  "value": 0.674,
+  "rank": 102,
+  "best": 88,
+  "worst": 116,
+  "width": 29
+ },
+ {
+  "country": "Tanzania",
+  "value": 0.673,
+  "rank": 103,
+  "best": 88,
+  "worst": 118,
+  "width": 31
+ },
+ {
+  "country": "Jordan",
+  "value": 0.672,
+  "rank": 104,
+  "best": 87,
+  "worst": 118,
+  "width": 32
+ },
+ {
+  "country": "Madagascar",
+  "value": 0.652,
+  "rank": 105,
+  "best": 88,
+  "worst": 120,
+  "width": 33
+ },
+ {
+  "country": "Niger",
+  "value": 0.65,
+  "rank": 106,
+  "best": 88,
+  "worst": 120,
+  "width": 33
+ },
+ {
+  "country": "Zanzibar",
+  "value": 0.648,
+  "rank": 107,
+  "best": 88,
+  "worst": 119,
+  "width": 32
+ },
+ {
+  "country": "Morocco",
+  "value": 0.645,
+  "rank": 108,
+  "best": 90,
+  "worst": 120,
+  "width": 31
+ },
+ {
+  "country": "Indonesia",
+  "value": 0.63,
+  "rank": 109,
+  "best": 92,
+  "worst": 120,
+  "width": 29
+ },
+ {
+  "country": "Somaliland",
+  "value": 0.629,
+  "rank": 110,
+  "best": 93,
+  "worst": 122,
+  "width": 30
+ },
+ {
+  "country": "Bangladesh",
+  "value": 0.628,
+  "rank": 111,
+  "best": 95,
+  "worst": 122,
+  "width": 28
+ },
+ {
+  "country": "Mexico",
+  "value": 0.626,
+  "rank": 112,
+  "best": 94,
+  "worst": 120,
+  "width": 27
+ },
+ {
+  "country": "Angola",
+  "value": 0.624,
+  "rank": 113,
+  "best": 94,
+  "worst": 124,
+  "width": 31
+ },
+ {
+  "country": "Hong Kong",
+  "value": 0.614,
+  "rank": 114,
+  "best": 97,
+  "worst": 124,
+  "width": 28
+ },
+ {
+  "country": "Mali",
+  "value": 0.609,
+  "rank": 115,
+  "best": 96,
+  "worst": 125,
+  "width": 30
+ },
+ {
+  "country": "Togo",
+  "value": 0.6,
+  "rank": 116,
+  "best": 97,
+  "worst": 129,
+  "width": 33
+ },
+ {
+  "country": "Ukraine",
+  "value": 0.578,
+  "rank": 117,
+  "best": 102,
+  "worst": 131,
+  "width": 30
+ },
+ {
+  "country": "Philippines",
+  "value": 0.561,
+  "rank": 118,
+  "best": 105,
+  "worst": 132,
+  "width": 28
+ },
+ {
+  "country": "Guinea-Bissau",
+  "value": 0.557,
+  "rank": 119,
+  "best": 103,
+  "worst": 135,
+  "width": 33
+ },
+ {
+  "country": "India",
+  "value": 0.534,
+  "rank": 120,
+  "best": 106,
+  "worst": 138,
+  "width": 33
+ },
+ {
+  "country": "Iraq",
+  "value": 0.521,
+  "rank": 121,
+  "best": 113,
+  "worst": 140,
+  "width": 28
+ },
+ {
+  "country": "Kazakhstan",
+  "value": 0.513,
+  "rank": 122,
+  "best": 111,
+  "worst": 138,
+  "width": 28
+ },
+ {
+  "country": "Mauritania",
+  "value": 0.513,
+  "rank": 123,
+  "best": 111,
+  "worst": 140,
+  "width": 30
+ },
+ {
+  "country": "El Salvador",
+  "value": 0.511,
+  "rank": 124,
+  "best": 113,
+  "worst": 140,
+  "width": 28
+ },
+ {
+  "country": "Cameroon",
+  "value": 0.509,
+  "rank": 125,
+  "best": 115,
+  "worst": 140,
+  "width": 26
+ },
+ {
+  "country": "Kuwait",
+  "value": 0.488,
+  "rank": 126,
+  "best": 116,
+  "worst": 141,
+  "width": 26
+ },
+ {
+  "country": "Mozambique",
+  "value": 0.483,
+  "rank": 127,
+  "best": 116,
+  "worst": 141,
+  "width": 26
+ },
+ {
+  "country": "Kyrgyzstan",
+  "value": 0.478,
+  "rank": 128,
+  "best": 117,
+  "worst": 142,
+  "width": 26
+ },
+ {
+  "country": "Thailand",
+  "value": 0.478,
+  "rank": 129,
+  "best": 116,
+  "worst": 142,
+  "width": 27
+ },
+ {
+  "country": "Comoros",
+  "value": 0.476,
+  "rank": 130,
+  "best": 116,
+  "worst": 142,
+  "width": 27
+ },
+ {
+  "country": "Pakistan",
+  "value": 0.466,
+  "rank": 131,
+  "best": 117,
+  "worst": 144,
+  "width": 28
+ },
+ {
+  "country": "Burkina Faso",
+  "value": 0.455,
+  "rank": 132,
+  "best": 119,
+  "worst": 147,
+  "width": 29
+ },
+ {
+  "country": "Somalia",
+  "value": 0.454,
+  "rank": 133,
+  "best": 118,
+  "worst": 145,
+  "width": 28
+ },
+ {
+  "country": "Oman",
+  "value": 0.446,
+  "rank": 134,
+  "best": 119,
+  "worst": 144,
+  "width": 26
+ },
+ {
+  "country": "Central African Republic",
+  "value": 0.438,
+  "rank": 135,
+  "best": 119,
+  "worst": 147,
+  "width": 29
+ },
+ {
+  "country": "Algeria",
+  "value": 0.424,
+  "rank": 136,
+  "best": 120,
+  "worst": 149,
+  "width": 30
+ },
+ {
+  "country": "Palestine/West Bank",
+  "value": 0.424,
+  "rank": 137,
+  "best": 120,
+  "worst": 150,
+  "width": 31
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "value": 0.42,
+  "rank": 138,
+  "best": 120,
+  "worst": 153,
+  "width": 34
+ },
+ {
+  "country": "Djibouti",
+  "value": 0.404,
+  "rank": 139,
+  "best": 122,
+  "worst": 153,
+  "width": 32
+ },
+ {
+  "country": "Türkiye",
+  "value": 0.402,
+  "rank": 140,
+  "best": 122,
+  "worst": 152,
+  "width": 31
+ },
+ {
+  "country": "Vietnam",
+  "value": 0.384,
+  "rank": 141,
+  "best": 126,
+  "worst": 157,
+  "width": 32
+ },
+ {
+  "country": "Zimbabwe",
+  "value": 0.381,
+  "rank": 142,
+  "best": 128,
+  "worst": 156,
+  "width": 29
+ },
+ {
+  "country": "Uzbekistan",
+  "value": 0.369,
+  "rank": 143,
+  "best": 131,
+  "worst": 158,
+  "width": 28
+ },
+ {
+  "country": "Qatar",
+  "value": 0.357,
+  "rank": 144,
+  "best": 134,
+  "worst": 157,
+  "width": 24
+ },
+ {
+  "country": "Guinea",
+  "value": 0.353,
+  "rank": 145,
+  "best": 131,
+  "worst": 160,
+  "width": 30
+ },
+ {
+  "country": "United Arab Emirates",
+  "value": 0.339,
+  "rank": 146,
+  "best": 133,
+  "worst": 160,
+  "width": 28
+ },
+ {
+  "country": "Republic of the Congo",
+  "value": 0.326,
+  "rank": 147,
+  "best": 134,
+  "worst": 162,
+  "width": 29
+ },
+ {
+  "country": "Libya",
+  "value": 0.323,
+  "rank": 148,
+  "best": 136,
+  "worst": 162,
+  "width": 27
+ },
+ {
+  "country": "Syria",
+  "value": 0.321,
+  "rank": 149,
+  "best": 137,
+  "worst": 163,
+  "width": 27
+ },
+ {
+  "country": "Uganda",
+  "value": 0.315,
+  "rank": 150,
+  "best": 136,
+  "worst": 163,
+  "width": 28
+ },
+ {
+  "country": "Venezuela",
+  "value": 0.307,
+  "rank": 151,
+  "best": 138,
+  "worst": 163,
+  "width": 26
+ },
+ {
+  "country": "Ethiopia",
+  "value": 0.304,
+  "rank": 152,
+  "best": 139,
+  "worst": 163,
+  "width": 25
+ },
+ {
+  "country": "Cuba",
+  "value": 0.302,
+  "rank": 153,
+  "best": 138,
+  "worst": 164,
+  "width": 27
+ },
+ {
+  "country": "Bahrain",
+  "value": 0.3,
+  "rank": 154,
+  "best": 141,
+  "worst": 164,
+  "width": 24
+ },
+ {
+  "country": "Azerbaijan",
+  "value": 0.291,
+  "rank": 155,
+  "best": 141,
+  "worst": 164,
+  "width": 24
+ },
+ {
+  "country": "Chad",
+  "value": 0.284,
+  "rank": 156,
+  "best": 141,
+  "worst": 165,
+  "width": 25
+ },
+ {
+  "country": "Burundi",
+  "value": 0.271,
+  "rank": 157,
+  "best": 142,
+  "worst": 165,
+  "width": 24
+ },
+ {
+  "country": "Russia",
+  "value": 0.265,
+  "rank": 158,
+  "best": 144,
+  "worst": 166,
+  "width": 23
+ },
+ {
+  "country": "Cambodia",
+  "value": 0.26,
+  "rank": 159,
+  "best": 145,
+  "worst": 170,
+  "width": 26
+ },
+ {
+  "country": "Iran",
+  "value": 0.248,
+  "rank": 160,
+  "best": 145,
+  "worst": 172,
+  "width": 28
+ },
+ {
+  "country": "Egypt",
+  "value": 0.232,
+  "rank": 161,
+  "best": 147,
+  "worst": 173,
+  "width": 27
+ },
+ {
+  "country": "South Sudan",
+  "value": 0.228,
+  "rank": 162,
+  "best": 147,
+  "worst": 172,
+  "width": 26
+ },
+ {
+  "country": "Belarus",
+  "value": 0.221,
+  "rank": 163,
+  "best": 149,
+  "worst": 173,
+  "width": 25
+ },
+ {
+  "country": "Eswatini",
+  "value": 0.206,
+  "rank": 164,
+  "best": 153,
+  "worst": 173,
+  "width": 21
+ },
+ {
+  "country": "Rwanda",
+  "value": 0.194,
+  "rank": 165,
+  "best": 156,
+  "worst": 173,
+  "width": 18
+ },
+ {
+  "country": "Yemen",
+  "value": 0.192,
+  "rank": 166,
+  "best": 158,
+  "worst": 173,
+  "width": 16
+ },
+ {
+  "country": "China",
+  "value": 0.179,
+  "rank": 167,
+  "best": 159,
+  "worst": 173,
+  "width": 15
+ },
+ {
+  "country": "Saudi Arabia",
+  "value": 0.178,
+  "rank": 168,
+  "best": 159,
+  "worst": 173,
+  "width": 15
+ },
+ {
+  "country": "Sudan",
+  "value": 0.171,
+  "rank": 169,
+  "best": 159,
+  "worst": 173,
+  "width": 15
+ },
+ {
+  "country": "Equatorial Guinea",
+  "value": 0.169,
+  "rank": 170,
+  "best": 160,
+  "worst": 175,
+  "width": 16
+ },
+ {
+  "country": "Tajikistan",
+  "value": 0.169,
+  "rank": 171,
+  "best": 160,
+  "worst": 175,
+  "width": 16
+ },
+ {
+  "country": "Palestine/Gaza",
+  "value": 0.168,
+  "rank": 172,
+  "best": 159,
+  "worst": 174,
+  "width": 16
+ },
+ {
+  "country": "Laos",
+  "value": 0.144,
+  "rank": 173,
+  "best": 162,
+  "worst": 175,
+  "width": 14
+ },
+ {
+  "country": "Turkmenistan",
+  "value": 0.112,
+  "rank": 174,
+  "best": 170,
+  "worst": 176,
+  "width": 7
+ },
+ {
+  "country": "Burma/Myanmar",
+  "value": 0.102,
+  "rank": 175,
+  "best": 171,
+  "worst": 176,
+  "width": 6
+ },
+ {
+  "country": "Nicaragua",
+  "value": 0.077,
+  "rank": 176,
+  "best": 174,
+  "worst": 178,
+  "width": 5
+ },
+ {
+  "country": "Eritrea",
+  "value": 0.047,
+  "rank": 177,
+  "best": 176,
+  "worst": 179,
+  "width": 4
+ },
+ {
+  "country": "Afghanistan",
+  "value": 0.041,
+  "rank": 178,
+  "best": 176,
+  "worst": 179,
+  "width": 4
+ },
+ {
+  "country": "North Korea",
+  "value": 0.024,
+  "rank": 179,
+  "best": 177,
+  "worst": 179,
+  "width": 3
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "year": 2018,
+  "plan_id": 635,
+  "required": 1007555093,
+  "funded": 611793451,
+  "required_musd": 1007.6,
+  "funded_musd": 611.8,
+  "percent": 60.7
+ },
+ {
+  "year": 2019,
+  "plan_id": 670,
+  "required": 1149289490,
+  "funded": 605044446,
+  "required_musd": 1149.3,
+  "funded_musd": 605.0,
+  "percent": 52.6
+ },
+ {
+  "year": 2020,
+  "plan_id": 870,
+  "required": 1633403129,
+  "funded": 871899479,
+  "required_musd": 1633.4,
+  "funded_musd": 871.9,
+  "percent": 53.4
+ },
+ {
+  "year": 2021,
+  "plan_id": 1014,
+  "required": 1939814880,
+  "funded": 735578561,
+  "required_musd": 1939.8,
+  "funded_musd": 735.6,
+  "percent": 37.9
+ },
+ {
+  "year": 2022,
+  "plan_id": 1068,
+  "required": 1936697740,
+  "funded": 1113820373,
+  "required_musd": 1936.7,
+  "funded_musd": 1113.8,
+  "percent": 57.5
+ },
+ {
+  "year": 2023,
+  "plan_id": 1123,
+  "required": 2565230201,
+  "funded": 1319365441,
+  "required_musd": 2565.2,
+  "funded_musd": 1319.4,
+  "percent": 51.4
+ },
+ {
+  "year": 2024,
+  "plan_id": 1188,
+  "required": 2695680744,
+  "funded": 1888885576,
+  "required_musd": 2695.7,
+  "funded_musd": 1888.9,
+  "percent": 70.1
+ },
+ {
+  "year": 2025,
+  "plan_id": 1220,
+  "required": 4162518656,
+  "funded": 1664129174,
+  "required_musd": 4162.5,
+  "funded_musd": 1664.1,
+  "percent": 40.0
+ },
+ {
+  "year": 2026,
+  "plan_id": 1514,
+  "required": 2866228593,
+  "funded": 1477075832,
+  "required_musd": 2866.2,
+  "funded_musd": 1477.1,
+  "percent": 51.5
+ }
+]

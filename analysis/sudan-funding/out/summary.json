@@ -1,0 +1,38 @@
+{
+ "plan_2025": {
+  "year": 2025,
+  "plan_id": 1220,
+  "required": 4162518656,
+  "funded": 1664129174,
+  "required_musd": 4162.5,
+  "funded_musd": 1664.1,
+  "percent": 40.0
+ },
+ "plan_2025_required_busd": 4.16,
+ "plan_2025_funded_busd": 1.66,
+ "plan_2025_gap_busd": 2.5,
+ "country_2025": 1781946259,
+ "country_2025_busd": 1.78,
+ "outside_plan_2025_musd": 117.8,
+ "first_year": 2018,
+ "last_year": 2026,
+ "accessed": "2026-12-14",
+ "lowest_percent_year": {
+  "year": 2021,
+  "plan_id": 1014,
+  "required": 1939814880,
+  "funded": 735578561,
+  "required_musd": 1939.8,
+  "funded_musd": 735.6,
+  "percent": 37.9
+ },
+ "highest_percent_year": {
+  "year": 2024,
+  "plan_id": 1188,
+  "required": 2695680744,
+  "funded": 1888885576,
+  "required_musd": 2695.7,
+  "funded_musd": 1888.9,
+  "percent": 70.1
+ }
+}

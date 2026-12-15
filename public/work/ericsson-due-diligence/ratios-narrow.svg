@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 786" width="320" height="786" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Ericsson and Nokia, four measures as a share of revenue</title>
+<desc>Ericsson gross margin: 2015 34.8, 2016 29.6, 2017 23.3, 2018 32.3, 2019 37.3, 2020 40.3, 2021 43.4, 2022 41.7, 2023 38.6, 2024 44.1, 2025 47.6. Ericsson research and development: 2015 14.1, 2016 14.4, 2017 18.4, 2018 18.5, 2019 17.1, 2020 17.1, 2021 18.1, 2022 17.4, 2023 19.2, 2024 21.6, 2025 20.6. Ericsson operating margin: 2015 8.8, 2016 2.4, 2017 -16.9, 2018 0.6, 2019 4.6, 2020 12.0, 2021 13.7, 2022 10.0, 2023 -7.7, 2024 1.7, 2025 16.3. Ericsson operating cash flow: 2015 8.3, 2016 6.4, 2017 4.7, 2018 4.4, 2019 7.4, 2020 12.5, 2021 16.8, 2022 11.4, 2023 2.7, 2024 18.7, 2025 13.9. Nokia gross margin: 2015 44.6, 2016 36.1, 2017 39.5, 2018 36.8, 2019 35.4, 2020 37.5, 2021 39.8, 2022 42.5, 2023 40.4, 2024 46.1, 2025 43.5. Nokia research and development: 2015 16.6, 2016 21.1, 2017 21.2, 2018 21.2, 2019 19.4, 2020 18.7, 2021 19.0, 2022 19.0, 2023 20.2, 2024 23.5, 2025 24.4. Nokia operating margin: 2015 13.5, 2016 -4.7, 2017 0.1, 2018 -0.3, 2019 2.1, 2020 4.0, 2021 9.7, 2022 9.7, 2023 8.2, 2024 10.2, 2025 4.4. Nokia operating cash flow: 2015 4.0, 2016 -6.2, 2017 7.8, 2018 1.6, 2019 1.7, 2020 8.0, 2021 11.8, 2022 6.2, 2023 6.2, 2024 13.0, 2025 10.4.</desc>
+<rect x="0.0" y="4.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="16.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">Ericsson</text>
+<rect x="100.0" y="4.0" width="10.0" height="10.0" style="fill:var(--met)"/>
+<text x="116.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">Nokia</text>
+<text x="0.0" y="44.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Gross margin, % of revenue</text>
+<line x1="32.0" y1="188.0" x2="306.0" y2="188.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="27.0" y="192.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">0</text>
+<line x1="32.0" y1="122.0" x2="306.0" y2="122.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="126.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">25</text>
+<line x1="32.0" y1="56.0" x2="306.0" y2="56.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="60.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">50</text>
+<polyline points="32.0,96.1 59.4,109.9 86.8,126.5 114.2,102.7 141.6,89.5 169.0,81.6 196.4,73.4 223.8,77.9 251.2,86.1 278.6,71.6 306.0,62.3" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="32.0" cy="96.1" r="2.5" style="fill:var(--rec)"/>
+<circle cx="59.4" cy="109.9" r="2.5" style="fill:var(--rec)"/>
+<circle cx="86.8" cy="126.5" r="2.5" style="fill:var(--rec)"/>
+<circle cx="114.2" cy="102.7" r="2.5" style="fill:var(--rec)"/>
+<circle cx="141.6" cy="89.5" r="2.5" style="fill:var(--rec)"/>
+<circle cx="169.0" cy="81.6" r="2.5" style="fill:var(--rec)"/>
+<circle cx="196.4" cy="73.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="223.8" cy="77.9" r="2.5" style="fill:var(--rec)"/>
+<circle cx="251.2" cy="86.1" r="2.5" style="fill:var(--rec)"/>
+<circle cx="278.6" cy="71.6" r="2.5" style="fill:var(--rec)"/>
+<circle cx="306.0" cy="62.3" r="2.5" style="fill:var(--rec)"/>
+<polyline points="32.0,70.3 59.4,92.7 86.8,83.7 114.2,90.8 141.6,94.5 169.0,89.0 196.4,82.9 223.8,75.8 251.2,81.3 278.6,66.3 306.0,73.2" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="32.0" cy="70.3" r="2.5" style="fill:var(--met)"/>
+<circle cx="59.4" cy="92.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="86.8" cy="83.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="114.2" cy="90.8" r="2.5" style="fill:var(--met)"/>
+<circle cx="141.6" cy="94.5" r="2.5" style="fill:var(--met)"/>
+<circle cx="169.0" cy="89.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="196.4" cy="82.9" r="2.5" style="fill:var(--met)"/>
+<circle cx="223.8" cy="75.8" r="2.5" style="fill:var(--met)"/>
+<circle cx="251.2" cy="81.3" r="2.5" style="fill:var(--met)"/>
+<circle cx="278.6" cy="66.3" r="2.5" style="fill:var(--met)"/>
+<circle cx="306.0" cy="73.2" r="2.5" style="fill:var(--met)"/>
+<text x="32.0" y="206.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">2015</text>
+<text x="306.0" y="206.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">2025</text>
+<text x="0.0" y="234.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Research and development, % of revenue</text>
+<line x1="32.0" y1="378.0" x2="306.0" y2="378.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="27.0" y="382.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">0</text>
+<line x1="32.0" y1="312.0" x2="306.0" y2="312.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="316.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">15</text>
+<line x1="32.0" y1="246.0" x2="306.0" y2="246.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="250.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">30</text>
+<polyline points="32.0,316.0 59.4,314.6 86.8,297.0 114.2,296.6 141.6,302.8 169.0,302.8 196.4,298.4 223.8,301.4 251.2,293.5 278.6,283.0 306.0,287.4" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="32.0" cy="316.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="59.4" cy="314.6" r="2.5" style="fill:var(--rec)"/>
+<circle cx="86.8" cy="297.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="114.2" cy="296.6" r="2.5" style="fill:var(--rec)"/>
+<circle cx="141.6" cy="302.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="169.0" cy="302.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="196.4" cy="298.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="223.8" cy="301.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="251.2" cy="293.5" r="2.5" style="fill:var(--rec)"/>
+<circle cx="278.6" cy="283.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="306.0" cy="287.4" r="2.5" style="fill:var(--rec)"/>
+<polyline points="32.0,305.0 59.4,285.2 86.8,284.7 114.2,284.7 141.6,292.6 169.0,295.7 196.4,294.4 223.8,294.4 251.2,289.1 278.6,274.6 306.0,270.6" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="32.0" cy="305.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="59.4" cy="285.2" r="2.5" style="fill:var(--met)"/>
+<circle cx="86.8" cy="284.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="114.2" cy="284.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="141.6" cy="292.6" r="2.5" style="fill:var(--met)"/>
+<circle cx="169.0" cy="295.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="196.4" cy="294.4" r="2.5" style="fill:var(--met)"/>
+<circle cx="223.8" cy="294.4" r="2.5" style="fill:var(--met)"/>
+<circle cx="251.2" cy="289.1" r="2.5" style="fill:var(--met)"/>
+<circle cx="278.6" cy="274.6" r="2.5" style="fill:var(--met)"/>
+<circle cx="306.0" cy="270.6" r="2.5" style="fill:var(--met)"/>
+<text x="32.0" y="396.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">2015</text>
+<text x="306.0" y="396.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">2025</text>
+<text x="0.0" y="424.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Operating margin, % of revenue</text>
+<line x1="32.0" y1="568.0" x2="306.0" y2="568.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="572.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">-20</text>
+<line x1="32.0" y1="502.0" x2="306.0" y2="502.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="27.0" y="506.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">0</text>
+<line x1="32.0" y1="436.0" x2="306.0" y2="436.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="440.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">20</text>
+<polyline points="32.0,473.0 59.4,494.1 86.8,557.8 114.2,500.0 141.6,486.8 169.0,462.4 196.4,456.8 223.8,469.0 251.2,527.4 278.6,496.4 306.0,448.2" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="32.0" cy="473.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="59.4" cy="494.1" r="2.5" style="fill:var(--rec)"/>
+<circle cx="86.8" cy="557.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="114.2" cy="500.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="141.6" cy="486.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="169.0" cy="462.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="196.4" cy="456.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="223.8" cy="469.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="251.2" cy="527.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="278.6" cy="496.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="306.0" cy="448.2" r="2.5" style="fill:var(--rec)"/>
+<polyline points="32.0,457.4 59.4,517.5 86.8,501.7 114.2,503.0 141.6,495.1 169.0,488.8 196.4,470.0 223.8,470.0 251.2,474.9 278.6,468.3 306.0,487.5" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="32.0" cy="457.4" r="2.5" style="fill:var(--met)"/>
+<circle cx="59.4" cy="517.5" r="2.5" style="fill:var(--met)"/>
+<circle cx="86.8" cy="501.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="114.2" cy="503.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="141.6" cy="495.1" r="2.5" style="fill:var(--met)"/>
+<circle cx="169.0" cy="488.8" r="2.5" style="fill:var(--met)"/>
+<circle cx="196.4" cy="470.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="223.8" cy="470.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="251.2" cy="474.9" r="2.5" style="fill:var(--met)"/>
+<circle cx="278.6" cy="468.3" r="2.5" style="fill:var(--met)"/>
+<circle cx="306.0" cy="487.5" r="2.5" style="fill:var(--met)"/>
+<text x="32.0" y="586.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">2015</text>
+<text x="306.0" y="586.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">2025</text>
+<text x="0.0" y="614.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Operating cash flow, % of revenue</text>
+<line x1="32.0" y1="758.0" x2="306.0" y2="758.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="762.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">-10</text>
+<line x1="32.0" y1="714.0" x2="306.0" y2="714.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="27.0" y="718.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">0</text>
+<line x1="32.0" y1="626.0" x2="306.0" y2="626.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="27.0" y="630.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">20</text>
+<polyline points="32.0,677.5 59.4,685.8 86.8,693.3 114.2,694.6 141.6,681.4 169.0,659.0 196.4,640.1 223.8,663.8 251.2,702.1 278.6,631.7 306.0,652.8" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="32.0" cy="677.5" r="2.5" style="fill:var(--rec)"/>
+<circle cx="59.4" cy="685.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="86.8" cy="693.3" r="2.5" style="fill:var(--rec)"/>
+<circle cx="114.2" cy="694.6" r="2.5" style="fill:var(--rec)"/>
+<circle cx="141.6" cy="681.4" r="2.5" style="fill:var(--rec)"/>
+<circle cx="169.0" cy="659.0" r="2.5" style="fill:var(--rec)"/>
+<circle cx="196.4" cy="640.1" r="2.5" style="fill:var(--rec)"/>
+<circle cx="223.8" cy="663.8" r="2.5" style="fill:var(--rec)"/>
+<circle cx="251.2" cy="702.1" r="2.5" style="fill:var(--rec)"/>
+<circle cx="278.6" cy="631.7" r="2.5" style="fill:var(--rec)"/>
+<circle cx="306.0" cy="652.8" r="2.5" style="fill:var(--rec)"/>
+<polyline points="32.0,696.4 59.4,741.3 86.8,679.7 114.2,707.0 141.6,706.5 169.0,678.8 196.4,662.1 223.8,686.7 251.2,686.7 278.6,656.8 306.0,668.2" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="32.0" cy="696.4" r="2.5" style="fill:var(--met)"/>
+<circle cx="59.4" cy="741.3" r="2.5" style="fill:var(--met)"/>
+<circle cx="86.8" cy="679.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="114.2" cy="707.0" r="2.5" style="fill:var(--met)"/>
+<circle cx="141.6" cy="706.5" r="2.5" style="fill:var(--met)"/>
+<circle cx="169.0" cy="678.8" r="2.5" style="fill:var(--met)"/>
+<circle cx="196.4" cy="662.1" r="2.5" style="fill:var(--met)"/>
+<circle cx="223.8" cy="686.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="251.2" cy="686.7" r="2.5" style="fill:var(--met)"/>
+<circle cx="278.6" cy="656.8" r="2.5" style="fill:var(--met)"/>
+<circle cx="306.0" cy="668.2" r="2.5" style="fill:var(--met)"/>
+<text x="32.0" y="776.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">2015</text>
+<text x="306.0" y="776.0" text-anchor="end" font-size="12" style="fill:var(--ink2)">2025</text>
+</svg>

@@ -1,0 +1,169 @@
+{
+ "year": 2025,
+ "countries": 179,
+ "median_width": 34,
+ "narrow_ten": 6,
+ "wide_fifty": 58,
+ "shown": [
+  {
+   "country": "Estonia",
+   "value": 0.963,
+   "rank": 1,
+   "best": 1,
+   "worst": 20,
+   "width": 20
+  },
+  {
+   "country": "Finland",
+   "value": 0.947,
+   "rank": 10,
+   "best": 1,
+   "worst": 35,
+   "width": 35
+  },
+  {
+   "country": "Taiwan",
+   "value": 0.93,
+   "rank": 19,
+   "best": 1,
+   "worst": 49,
+   "width": 49
+  },
+  {
+   "country": "Netherlands",
+   "value": 0.912,
+   "rank": 28,
+   "best": 4,
+   "worst": 59,
+   "width": 56
+  },
+  {
+   "country": "Sao Tome and Principe",
+   "value": 0.892,
+   "rank": 37,
+   "best": 14,
+   "worst": 67,
+   "width": 54
+  },
+  {
+   "country": "Romania",
+   "value": 0.877,
+   "rank": 46,
+   "best": 19,
+   "worst": 78,
+   "width": 60
+  },
+  {
+   "country": "Solomon Islands",
+   "value": 0.857,
+   "rank": 55,
+   "best": 22,
+   "worst": 85,
+   "width": 64
+  },
+  {
+   "country": "Portugal",
+   "value": 0.836,
+   "rank": 64,
+   "best": 29,
+   "worst": 89,
+   "width": 61
+  },
+  {
+   "country": "Malawi",
+   "value": 0.806,
+   "rank": 73,
+   "best": 41,
+   "worst": 95,
+   "width": 55
+  },
+  {
+   "country": "Gabon",
+   "value": 0.788,
+   "rank": 82,
+   "best": 54,
+   "worst": 99,
+   "width": 46
+  },
+  {
+   "country": "Kenya",
+   "value": 0.74,
+   "rank": 91,
+   "best": 65,
+   "worst": 108,
+   "width": 44
+  },
+  {
+   "country": "Lebanon",
+   "value": 0.689,
+   "rank": 100,
+   "best": 84,
+   "worst": 117,
+   "width": 34
+  },
+  {
+   "country": "Indonesia",
+   "value": 0.63,
+   "rank": 109,
+   "best": 92,
+   "worst": 120,
+   "width": 29
+  },
+  {
+   "country": "Philippines",
+   "value": 0.561,
+   "rank": 118,
+   "best": 105,
+   "worst": 132,
+   "width": 28
+  },
+  {
+   "country": "Mozambique",
+   "value": 0.483,
+   "rank": 127,
+   "best": 116,
+   "worst": 141,
+   "width": 26
+  },
+  {
+   "country": "Algeria",
+   "value": 0.424,
+   "rank": 136,
+   "best": 120,
+   "worst": 149,
+   "width": 30
+  },
+  {
+   "country": "Guinea",
+   "value": 0.353,
+   "rank": 145,
+   "best": 131,
+   "worst": 160,
+   "width": 30
+  },
+  {
+   "country": "Bahrain",
+   "value": 0.3,
+   "rank": 154,
+   "best": 141,
+   "worst": 164,
+   "width": 24
+  },
+  {
+   "country": "Belarus",
+   "value": 0.221,
+   "rank": 163,
+   "best": 149,
+   "worst": 173,
+   "width": 25
+  },
+  {
+   "country": "Palestine/Gaza",
+   "value": 0.168,
+   "rank": 172,
+   "best": 159,
+   "worst": 174,
+   "width": 16
+  }
+ ]
+}

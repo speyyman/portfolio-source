@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 264" width="320" height="264" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Cyrillic names that found their Latin spelling</title>
+<desc>Spell it out letter by letter: 32.8 percent found, 10 names also matched another entry. Also drop Russian legal forms: 40.1 percent found, 10 names also matched another entry. Also allow words in any order: 40.4 percent found, 10 names also matched another entry. Also allow close spellings: 57.0 percent found, 28 names also matched another entry.</desc>
+<rect x="0" y="6" width="10" height="10" style="fill:var(--rec)"/>
+<text x="16" y="16">found its own entry</text>
+<rect x="0" y="24" width="10" height="10" style="fill:var(--img)"/>
+<text x="16" y="34">also matched another entry</text>
+<text x="0" y="56" style="fill:var(--ink)">Spell it out letter by letter</text>
+<rect x="0.5" y="63.5" width="249" height="11" fill="none" style="stroke:var(--rs)"/>
+<rect x="0.5" y="63.5" width="81.7" height="11" style="fill:var(--rec)"/>
+<text x="320" y="73" text-anchor="end">32.8%</text>
+<rect x="0.5" y="78" width="3.7" height="7" style="fill:var(--img)"/>
+<text x="11.7" y="87">10</text>
+<text x="0" y="112" style="fill:var(--ink)">Also drop Russian legal forms</text>
+<rect x="0.5" y="119.5" width="249" height="11" fill="none" style="stroke:var(--rs)"/>
+<rect x="0.5" y="119.5" width="99.8" height="11" style="fill:var(--rec)"/>
+<text x="320" y="129" text-anchor="end">40.1%</text>
+<rect x="0.5" y="134" width="3.7" height="7" style="fill:var(--img)"/>
+<text x="11.7" y="143">10</text>
+<text x="0" y="168" style="fill:var(--ink)">Also allow words in any order</text>
+<rect x="0.5" y="175.5" width="249" height="11" fill="none" style="stroke:var(--rs)"/>
+<rect x="0.5" y="175.5" width="100.6" height="11" style="fill:var(--rec)"/>
+<text x="320" y="185" text-anchor="end">40.4%</text>
+<rect x="0.5" y="190" width="3.7" height="7" style="fill:var(--img)"/>
+<text x="11.7" y="199">10</text>
+<text x="0" y="224" style="fill:var(--ink)">Also allow close spellings</text>
+<rect x="0.5" y="231.5" width="249" height="11" fill="none" style="stroke:var(--rs)"/>
+<rect x="0.5" y="231.5" width="141.9" height="11" style="fill:var(--rec)"/>
+<text x="320" y="241" text-anchor="end">57.0%</text>
+<rect x="0.5" y="246" width="10.5" height="7" style="fill:var(--img)"/>
+<text x="18.5" y="255">28</text>
+</svg>

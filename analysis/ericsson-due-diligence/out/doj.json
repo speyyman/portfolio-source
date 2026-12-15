@@ -1,0 +1,74 @@
+[
+ {
+  "id": "doj-2019",
+  "title": "Ericsson Agrees to Pay Over $1 Billion to Resolve FCPA Case",
+  "date": "2019-12-06",
+  "url": "https://www.justice.gov/archives/opa/pr/ericsson-agrees-pay-over-1-billion-resolve-fcpa-case",
+  "amounts": [
+   {
+    "amount": "$1 billion",
+    "sentence": "Telefonaktiebolaget LM Ericsson (Ericsson or the Company), a multinational telecommunications company headquartered in Stockholm, Sweden, has agreed to pay total penalties of more than $1 billion to resolve the government’s investigation into violations of the Foreign Corrupt Practices Act (FCPA) arising out of the Company’s scheme to make and improperly record tens of millions of dollars in improper payments around the world."
+   },
+   {
+    "amount": "$520 million",
+    "sentence": "This includes a criminal penalty of over $520 million and approximately $540 million to be paid to the U.S."
+   },
+   {
+    "amount": "$540 million",
+    "sentence": "This includes a criminal penalty of over $520 million and approximately $540 million to be paid to the U.S."
+   },
+   {
+    "amount": "$520,650,432",
+    "sentence": "Pursuant to its agreement with the department, Ericsson has committed to pay a total criminal penalty of $520,650,432 within 10 business days of the sentencing hearing, and has agreed to the imposition of an independent compliance monitor."
+   },
+   {
+    "amount": "$540 million",
+    "sentence": "In the related matter, Ericsson agreed to pay to the SEC disgorgement and prejudgment interest totaling approximately $540 million."
+   }
+  ]
+ },
+ {
+  "id": "doj-2023",
+  "title": "Ericsson to Plead Guilty and Pay Over $206M Following Breach of 2019 FCPA Deferred Prosecution Agreement",
+  "date": "2023-03-02",
+  "url": "https://www.justice.gov/archives/opa/pr/ericsson-plead-guilty-and-pay-over-206m-following-breach-2019-fcpa-deferred-prosecution",
+  "amounts": [
+   {
+    "amount": "$206 million",
+    "sentence": "Telefonaktiebolaget LM Ericsson (Ericsson), a multinational telecommunications company headquartered in Stockholm, Sweden, has agreed to plead guilty and pay a criminal penalty of more than $206 million after breaching a 2019 Deferred Prosecution Agreement (DPA)."
+   },
+   {
+    "amount": "$520 million",
+    "sentence": "As part of the DPA, Ericsson paid a total criminal penalty of over $520 million and agreed to the imposition of an independent compliance monitor for three years."
+   },
+   {
+    "amount": "$206,728,848",
+    "sentence": "The plea agreement also requires Ericsson to pay an additional criminal penalty of $206,728,848 – which includes the elimination of any cooperation credit originally awarded pursuant to the DPA."
+   }
+  ]
+ },
+ {
+  "id": "sdny-2019",
+  "title": "Ericsson Agrees To Pay More Than $1 Billion To Resolve Foreign Corrupt Practices Act Case",
+  "date": "2019-12-06",
+  "url": "https://www.justice.gov/usao-sdny/pr/ericsson-agrees-pay-more-1-billion-resolve-foreign-corrupt-practices-act-case",
+  "amounts": [
+   {
+    "amount": "$520,650,432",
+    "sentence": "ERICSSON will pay a total criminal penalty of $520,650,432 to the United States, which includes a $9,520,000 criminal fine that ERICSSON agreed to pay on behalf of ERICSSON EGYPT."
+   },
+   {
+    "amount": "$9,520,000",
+    "sentence": "ERICSSON will pay a total criminal penalty of $520,650,432 to the United States, which includes a $9,520,000 criminal fine that ERICSSON agreed to pay on behalf of ERICSSON EGYPT."
+   },
+   {
+    "amount": "$539,920,000",
+    "sentence": "Under the terms of its civil resolution with the SEC, ERICSSON agreed to pay $539,920,000 in disgorgement of profits and prejudgment interest, which, together with the criminal penalty paid to the United States, yields total criminal and regulatory penalties to be paid by ERICSSON of $1,060,570,432."
+   },
+   {
+    "amount": "$1,060,570,432",
+    "sentence": "Under the terms of its civil resolution with the SEC, ERICSSON agreed to pay $539,920,000 in disgorgement of profits and prejudgment interest, which, together with the criminal penalty paid to the United States, yields total criminal and regulatory penalties to be paid by ERICSSON of $1,060,570,432."
+   }
+  ]
+ }
+]

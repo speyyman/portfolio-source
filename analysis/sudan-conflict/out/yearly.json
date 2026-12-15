@@ -1,0 +1,1001 @@
+[
+ {
+  "year": 1989,
+  "events": 33,
+  "best": 7533,
+  "low": 7533,
+  "high": 9753,
+  "by_type": {
+   "State-based": {
+    "events": 26,
+    "best": 4515,
+    "low": 4515,
+    "high": 6185
+   },
+   "Non-state": {
+    "events": 5,
+    "best": 2018,
+    "low": 2018,
+    "high": 2418
+   },
+   "One-sided": {
+    "events": 2,
+    "best": 1000,
+    "low": 1000,
+    "high": 1150
+   }
+  }
+ },
+ {
+  "year": 1990,
+  "events": 63,
+  "best": 5335,
+  "low": 5335,
+  "high": 6235,
+  "by_type": {
+   "State-based": {
+    "events": 55,
+    "best": 5030,
+    "low": 5030,
+    "high": 5793
+   },
+   "Non-state": {
+    "events": 1,
+    "best": 35,
+    "low": 35,
+    "high": 35
+   },
+   "One-sided": {
+    "events": 7,
+    "best": 270,
+    "low": 270,
+    "high": 407
+   }
+  }
+ },
+ {
+  "year": 1991,
+  "events": 30,
+  "best": 4566,
+  "low": 4566,
+  "high": 7666,
+  "by_type": {
+   "State-based": {
+    "events": 19,
+    "best": 1313,
+    "low": 1313,
+    "high": 4313
+   },
+   "Non-state": {
+    "events": 2,
+    "best": 1002,
+    "low": 1002,
+    "high": 1002
+   },
+   "One-sided": {
+    "events": 9,
+    "best": 2251,
+    "low": 2251,
+    "high": 2351
+   }
+  }
+ },
+ {
+  "year": 1992,
+  "events": 57,
+  "best": 4314,
+  "low": 4114,
+  "high": 8714,
+  "by_type": {
+   "State-based": {
+    "events": 12,
+    "best": 1083,
+    "low": 1083,
+    "high": 4083
+   },
+   "Non-state": {
+    "events": 5,
+    "best": 1241,
+    "low": 1241,
+    "high": 1301
+   },
+   "One-sided": {
+    "events": 40,
+    "best": 1990,
+    "low": 1790,
+    "high": 3330
+   }
+  }
+ },
+ {
+  "year": 1993,
+  "events": 78,
+  "best": 6042,
+  "low": 6042,
+  "high": 7175,
+  "by_type": {
+   "State-based": {
+    "events": 14,
+    "best": 942,
+    "low": 942,
+    "high": 942
+   },
+   "Non-state": {
+    "events": 21,
+    "best": 4010,
+    "low": 4010,
+    "high": 5009
+   },
+   "One-sided": {
+    "events": 43,
+    "best": 1090,
+    "low": 1090,
+    "high": 1224
+   }
+  }
+ },
+ {
+  "year": 1994,
+  "events": 19,
+  "best": 977,
+  "low": 977,
+  "high": 1057,
+  "by_type": {
+   "State-based": {
+    "events": 8,
+    "best": 337,
+    "low": 337,
+    "high": 337
+   },
+   "Non-state": {
+    "events": 2,
+    "best": 167,
+    "low": 167,
+    "high": 167
+   },
+   "One-sided": {
+    "events": 9,
+    "best": 473,
+    "low": 473,
+    "high": 553
+   }
+  }
+ },
+ {
+  "year": 1995,
+  "events": 43,
+  "best": 1494,
+  "low": 1494,
+  "high": 2513,
+  "by_type": {
+   "State-based": {
+    "events": 17,
+    "best": 1036,
+    "low": 1036,
+    "high": 1918
+   },
+   "Non-state": {
+    "events": 3,
+    "best": 100,
+    "low": 100,
+    "high": 100
+   },
+   "One-sided": {
+    "events": 23,
+    "best": 358,
+    "low": 358,
+    "high": 495
+   }
+  }
+ },
+ {
+  "year": 1996,
+  "events": 54,
+  "best": 2735,
+  "low": 2735,
+  "high": 2829,
+  "by_type": {
+   "State-based": {
+    "events": 21,
+    "best": 2289,
+    "low": 2289,
+    "high": 2291
+   },
+   "Non-state": {
+    "events": 12,
+    "best": 385,
+    "low": 385,
+    "high": 425
+   },
+   "One-sided": {
+    "events": 21,
+    "best": 61,
+    "low": 61,
+    "high": 113
+   }
+  }
+ },
+ {
+  "year": 1997,
+  "events": 90,
+  "best": 4872,
+  "low": 4730,
+  "high": 9948,
+  "by_type": {
+   "State-based": {
+    "events": 61,
+    "best": 3859,
+    "low": 3859,
+    "high": 7378
+   },
+   "Non-state": {
+    "events": 12,
+    "best": 645,
+    "low": 645,
+    "high": 645
+   },
+   "One-sided": {
+    "events": 17,
+    "best": 368,
+    "low": 226,
+    "high": 1925
+   }
+  }
+ },
+ {
+  "year": 1998,
+  "events": 126,
+  "best": 5958,
+  "low": 5758,
+  "high": 7434,
+  "by_type": {
+   "State-based": {
+    "events": 99,
+    "best": 4891,
+    "low": 4891,
+    "high": 5572
+   },
+   "Non-state": {
+    "events": 10,
+    "best": 407,
+    "low": 407,
+    "high": 409
+   },
+   "One-sided": {
+    "events": 17,
+    "best": 660,
+    "low": 460,
+    "high": 1453
+   }
+  }
+ },
+ {
+  "year": 1999,
+  "events": 64,
+  "best": 2067,
+  "low": 2067,
+  "high": 3251,
+  "by_type": {
+   "State-based": {
+    "events": 42,
+    "best": 1408,
+    "low": 1408,
+    "high": 1597
+   },
+   "Non-state": {
+    "events": 12,
+    "best": 544,
+    "low": 544,
+    "high": 546
+   },
+   "One-sided": {
+    "events": 10,
+    "best": 115,
+    "low": 115,
+    "high": 1108
+   }
+  }
+ },
+ {
+  "year": 2000,
+  "events": 71,
+  "best": 3537,
+  "low": 3537,
+  "high": 4530,
+  "by_type": {
+   "State-based": {
+    "events": 55,
+    "best": 2841,
+    "low": 2841,
+    "high": 3610
+   },
+   "Non-state": {
+    "events": 4,
+    "best": 401,
+    "low": 401,
+    "high": 401
+   },
+   "One-sided": {
+    "events": 12,
+    "best": 295,
+    "low": 295,
+    "high": 519
+   }
+  }
+ },
+ {
+  "year": 2001,
+  "events": 74,
+  "best": 3719,
+  "low": 3719,
+  "high": 4063,
+  "by_type": {
+   "State-based": {
+    "events": 60,
+    "best": 3457,
+    "low": 3457,
+    "high": 3707
+   },
+   "Non-state": {
+    "events": 1,
+    "best": 70,
+    "low": 70,
+    "high": 70
+   },
+   "One-sided": {
+    "events": 13,
+    "best": 192,
+    "low": 192,
+    "high": 286
+   }
+  }
+ },
+ {
+  "year": 2002,
+  "events": 54,
+  "best": 3207,
+  "low": 3181,
+  "high": 5299,
+  "by_type": {
+   "State-based": {
+    "events": 34,
+    "best": 2312,
+    "low": 2312,
+    "high": 4349
+   },
+   "Non-state": {
+    "events": 3,
+    "best": 173,
+    "low": 147,
+    "high": 173
+   },
+   "One-sided": {
+    "events": 17,
+    "best": 722,
+    "low": 722,
+    "high": 777
+   }
+  }
+ },
+ {
+  "year": 2003,
+  "events": 103,
+  "best": 5010,
+  "low": 4910,
+  "high": 28192,
+  "by_type": {
+   "State-based": {
+    "events": 24,
+    "best": 2008,
+    "low": 1908,
+    "high": 2865
+   },
+   "Non-state": {
+    "events": 1,
+    "best": 186,
+    "low": 186,
+    "high": 186
+   },
+   "One-sided": {
+    "events": 78,
+    "best": 2816,
+    "low": 2816,
+    "high": 25141
+   }
+  }
+ },
+ {
+  "year": 2004,
+  "events": 224,
+  "best": 9712,
+  "low": 9547,
+  "high": 36073,
+  "by_type": {
+   "State-based": {
+    "events": 65,
+    "best": 3671,
+    "low": 3670,
+    "high": 4988
+   },
+   "Non-state": {
+    "events": 8,
+    "best": 212,
+    "low": 212,
+    "high": 212
+   },
+   "One-sided": {
+    "events": 151,
+    "best": 5829,
+    "low": 5665,
+    "high": 30873
+   }
+  }
+ },
+ {
+  "year": 2005,
+  "events": 87,
+  "best": 1505,
+  "low": 1364,
+  "high": 2024,
+  "by_type": {
+   "State-based": {
+    "events": 17,
+    "best": 246,
+    "low": 246,
+    "high": 276
+   },
+   "Non-state": {
+    "events": 11,
+    "best": 500,
+    "low": 459,
+    "high": 509
+   },
+   "One-sided": {
+    "events": 59,
+    "best": 759,
+    "low": 659,
+    "high": 1239
+   }
+  }
+ },
+ {
+  "year": 2006,
+  "events": 109,
+  "best": 2187,
+  "low": 2183,
+  "high": 4145,
+  "by_type": {
+   "State-based": {
+    "events": 41,
+    "best": 1030,
+    "low": 1030,
+    "high": 2750
+   },
+   "Non-state": {
+    "events": 10,
+    "best": 417,
+    "low": 417,
+    "high": 477
+   },
+   "One-sided": {
+    "events": 58,
+    "best": 740,
+    "low": 736,
+    "high": 918
+   }
+  }
+ },
+ {
+  "year": 2007,
+  "events": 71,
+  "best": 1180,
+  "low": 1164,
+  "high": 1337,
+  "by_type": {
+   "State-based": {
+    "events": 18,
+    "best": 242,
+    "low": 226,
+    "high": 247
+   },
+   "Non-state": {
+    "events": 23,
+    "best": 754,
+    "low": 754,
+    "high": 849
+   },
+   "One-sided": {
+    "events": 30,
+    "best": 184,
+    "low": 184,
+    "high": 241
+   }
+  }
+ },
+ {
+  "year": 2008,
+  "events": 98,
+  "best": 1241,
+  "low": 1241,
+  "high": 2533,
+  "by_type": {
+   "State-based": {
+    "events": 47,
+    "best": 620,
+    "low": 620,
+    "high": 1510
+   },
+   "Non-state": {
+    "events": 6,
+    "best": 289,
+    "low": 289,
+    "high": 304
+   },
+   "One-sided": {
+    "events": 45,
+    "best": 332,
+    "low": 332,
+    "high": 719
+   }
+  }
+ },
+ {
+  "year": 2009,
+  "events": 125,
+  "best": 2689,
+  "low": 2689,
+  "high": 2789,
+  "by_type": {
+   "State-based": {
+    "events": 34,
+    "best": 373,
+    "low": 373,
+    "high": 395
+   },
+   "Non-state": {
+    "events": 40,
+    "best": 2127,
+    "low": 2127,
+    "high": 2187
+   },
+   "One-sided": {
+    "events": 51,
+    "best": 189,
+    "low": 189,
+    "high": 207
+   }
+  }
+ },
+ {
+  "year": 2010,
+  "events": 94,
+  "best": 1790,
+  "low": 1790,
+  "high": 2893,
+  "by_type": {
+   "State-based": {
+    "events": 48,
+    "best": 1056,
+    "low": 1056,
+    "high": 1975
+   },
+   "Non-state": {
+    "events": 22,
+    "best": 652,
+    "low": 652,
+    "high": 799
+   },
+   "One-sided": {
+    "events": 24,
+    "best": 82,
+    "low": 82,
+    "high": 119
+   }
+  }
+ },
+ {
+  "year": 2011,
+  "events": 165,
+  "best": 2567,
+  "low": 2543,
+  "high": 3614,
+  "by_type": {
+   "State-based": {
+    "events": 101,
+    "best": 1404,
+    "low": 1380,
+    "high": 2224
+   },
+   "Non-state": {
+    "events": 28,
+    "best": 983,
+    "low": 983,
+    "high": 1022
+   },
+   "One-sided": {
+    "events": 36,
+    "best": 180,
+    "low": 180,
+    "high": 368
+   }
+  }
+ },
+ {
+  "year": 2012,
+  "events": 115,
+  "best": 1525,
+  "low": 1475,
+  "high": 2854,
+  "by_type": {
+   "State-based": {
+    "events": 100,
+    "best": 1411,
+    "low": 1361,
+    "high": 2662
+   },
+   "Non-state": {
+    "events": 2,
+    "best": 64,
+    "low": 64,
+    "high": 122
+   },
+   "One-sided": {
+    "events": 13,
+    "best": 50,
+    "low": 50,
+    "high": 70
+   }
+  }
+ },
+ {
+  "year": 2013,
+  "events": 141,
+  "best": 1959,
+  "low": 1692,
+  "high": 6115,
+  "by_type": {
+   "State-based": {
+    "events": 93,
+    "best": 597,
+    "low": 531,
+    "high": 3788
+   },
+   "Non-state": {
+    "events": 40,
+    "best": 1335,
+    "low": 1134,
+    "high": 2290
+   },
+   "One-sided": {
+    "events": 8,
+    "best": 27,
+    "low": 27,
+    "high": 37
+   }
+  }
+ },
+ {
+  "year": 2014,
+  "events": 160,
+  "best": 1912,
+  "low": 1822,
+  "high": 4654,
+  "by_type": {
+   "State-based": {
+    "events": 82,
+    "best": 849,
+    "low": 808,
+    "high": 3379
+   },
+   "Non-state": {
+    "events": 37,
+    "best": 969,
+    "low": 920,
+    "high": 1101
+   },
+   "One-sided": {
+    "events": 41,
+    "best": 94,
+    "low": 94,
+    "high": 174
+   }
+  }
+ },
+ {
+  "year": 2015,
+  "events": 365,
+  "best": 2558,
+  "low": 2466,
+  "high": 3885,
+  "by_type": {
+   "State-based": {
+    "events": 110,
+    "best": 1264,
+    "low": 1264,
+    "high": 2372
+   },
+   "Non-state": {
+    "events": 39,
+    "best": 923,
+    "low": 831,
+    "high": 923
+   },
+   "One-sided": {
+    "events": 216,
+    "best": 371,
+    "low": 371,
+    "high": 590
+   }
+  }
+ },
+ {
+  "year": 2016,
+  "events": 250,
+  "best": 1997,
+  "low": 1989,
+  "high": 3061,
+  "by_type": {
+   "State-based": {
+    "events": 127,
+    "best": 1316,
+    "low": 1310,
+    "high": 2328
+   },
+   "Non-state": {
+    "events": 22,
+    "best": 232,
+    "low": 232,
+    "high": 232
+   },
+   "One-sided": {
+    "events": 101,
+    "best": 449,
+    "low": 447,
+    "high": 501
+   }
+  }
+ },
+ {
+  "year": 2017,
+  "events": 63,
+  "best": 548,
+  "low": 526,
+  "high": 764,
+  "by_type": {
+   "State-based": {
+    "events": 19,
+    "best": 166,
+    "low": 154,
+    "high": 366
+   },
+   "Non-state": {
+    "events": 24,
+    "best": 316,
+    "low": 306,
+    "high": 320
+   },
+   "One-sided": {
+    "events": 20,
+    "best": 66,
+    "low": 66,
+    "high": 78
+   }
+  }
+ },
+ {
+  "year": 2018,
+  "events": 101,
+  "best": 432,
+  "low": 375,
+  "high": 699,
+  "by_type": {
+   "State-based": {
+    "events": 49,
+    "best": 254,
+    "low": 202,
+    "high": 511
+   },
+   "Non-state": {
+    "events": 21,
+    "best": 103,
+    "low": 98,
+    "high": 104
+   },
+   "One-sided": {
+    "events": 31,
+    "best": 75,
+    "low": 75,
+    "high": 84
+   }
+  }
+ },
+ {
+  "year": 2019,
+  "events": 92,
+  "best": 435,
+  "low": 429,
+  "high": 505,
+  "by_type": {
+   "State-based": {
+    "events": 9,
+    "best": 23,
+    "low": 23,
+    "high": 32
+   },
+   "Non-state": {
+    "events": 10,
+    "best": 193,
+    "low": 193,
+    "high": 209
+   },
+   "One-sided": {
+    "events": 73,
+    "best": 219,
+    "low": 213,
+    "high": 264
+   }
+  }
+ },
+ {
+  "year": 2020,
+  "events": 70,
+  "best": 627,
+  "low": 627,
+  "high": 657,
+  "by_type": {
+   "State-based": {
+    "events": 5,
+    "best": 48,
+    "low": 48,
+    "high": 51
+   },
+   "Non-state": {
+    "events": 35,
+    "best": 518,
+    "low": 518,
+    "high": 539
+   },
+   "One-sided": {
+    "events": 30,
+    "best": 61,
+    "low": 61,
+    "high": 67
+   }
+  }
+ },
+ {
+  "year": 2021,
+  "events": 77,
+  "best": 862,
+  "low": 835,
+  "high": 954,
+  "by_type": {
+   "State-based": {
+    "events": 5,
+    "best": 31,
+    "low": 31,
+    "high": 72
+   },
+   "Non-state": {
+    "events": 29,
+    "best": 726,
+    "low": 699,
+    "high": 777
+   },
+   "One-sided": {
+    "events": 43,
+    "best": 105,
+    "low": 105,
+    "high": 105
+   }
+  }
+ },
+ {
+  "year": 2022,
+  "events": 110,
+  "best": 1407,
+  "low": 1399,
+  "high": 1809,
+  "by_type": {
+   "State-based": {
+    "events": 12,
+    "best": 54,
+    "low": 47,
+    "high": 455
+   },
+   "Non-state": {
+    "events": 41,
+    "best": 1279,
+    "low": 1278,
+    "high": 1280
+   },
+   "One-sided": {
+    "events": 57,
+    "best": 74,
+    "low": 74,
+    "high": 74
+   }
+  }
+ },
+ {
+  "year": 2023,
+  "events": 384,
+  "best": 14770,
+  "low": 14648,
+  "high": 21730,
+  "by_type": {
+   "State-based": {
+    "events": 281,
+    "best": 11760,
+    "low": 11737,
+    "high": 17241
+   },
+   "Non-state": {
+    "events": 29,
+    "best": 692,
+    "low": 604,
+    "high": 726
+   },
+   "One-sided": {
+    "events": 74,
+    "best": 2318,
+    "low": 2307,
+    "high": 3763
+   }
+  }
+ },
+ {
+  "year": 2024,
+  "events": 705,
+  "best": 7103,
+  "low": 6090,
+  "high": 7465,
+  "by_type": {
+   "State-based": {
+    "events": 468,
+    "best": 4680,
+    "low": 4356,
+    "high": 4969
+   },
+   "Non-state": {
+    "events": 9,
+    "best": 107,
+    "low": 107,
+    "high": 109
+   },
+   "One-sided": {
+    "events": 228,
+    "best": 2316,
+    "low": 1627,
+    "high": 2387
+   }
+  }
+ },
+ {
+  "year": 2025,
+  "events": 718,
+  "best": 75174,
+  "low": 20890,
+  "high": 90837,
+  "by_type": {
+   "State-based": {
+    "events": 510,
+    "best": 12269,
+    "low": 11718,
+    "high": 12661
+   },
+   "Non-state": {
+    "events": 3,
+    "best": 130,
+    "low": 130,
+    "high": 130
+   },
+   "One-sided": {
+    "events": 205,
+    "best": 62775,
+    "low": 9042,
+    "high": 78046
+   }
+  }
+ }
+]

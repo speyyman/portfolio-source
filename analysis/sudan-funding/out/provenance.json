@@ -1,0 +1,86 @@
+[
+ {
+  "file": "plans.json",
+  "url": "https://api.hpc.tools/v1/public/plan/country/SDN",
+  "accessed_utc": "2026-12-15T01:55:29Z",
+  "bytes": 120957,
+  "sha256": "c454d45afd205752d9eecaf8d95c30d7783f841232f22c689c046f41c36dda9c"
+ },
+ {
+  "file": "country-2025.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SDN&year=2025&limit=1",
+  "accessed_utc": "2026-12-15T01:55:29Z",
+  "bytes": 2274,
+  "sha256": "5c5f60922d11418a52019bf9d858c087710446ceb7c1a3743779614f3d5853ae"
+ },
+ {
+  "file": "sectors-2025.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1220&groupby=cluster",
+  "accessed_utc": "2026-12-15T01:55:29Z",
+  "bytes": 21433,
+  "sha256": "7363e8861d73db2d7ccdf8cd484b46a13d3dfdf4da8c9273639ccd6a62bb39ac"
+ },
+ {
+  "file": "plan-2018.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=635&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:29Z",
+  "bytes": 48144,
+  "sha256": "4e5fc2cb54164feb7281f2aa1c739ad7e6579458e935689d42bc2321821a9807"
+ },
+ {
+  "file": "plan-2019.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=670&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:30Z",
+  "bytes": 50276,
+  "sha256": "ba505e247fb8bc4b37497452dae2b737b3b0616b07ad3c032b9e104bdb3c8979"
+ },
+ {
+  "file": "plan-2020.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=870&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:32Z",
+  "bytes": 62685,
+  "sha256": "4e290f25c389ddcfa6178721fb928d004178298d6120e7dffdf7f66c65270f6e"
+ },
+ {
+  "file": "plan-2021.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1014&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:34Z",
+  "bytes": 60351,
+  "sha256": "47f8f4c03b2be87cc391023ed77d8eafd25cf6dd5feb1c55dcf2c98aa1876edd"
+ },
+ {
+  "file": "plan-2022.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1068&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:35Z",
+  "bytes": 76197,
+  "sha256": "c58a2973620fbfa64fb73e7716e8a4377f8827fc078191a8e0c1022e37bd837e"
+ },
+ {
+  "file": "plan-2023.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1123&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:36Z",
+  "bytes": 94831,
+  "sha256": "a2425e0702bbd70a92bd4d9bd1121e99d103f01842fed85ec9ca393e835450db"
+ },
+ {
+  "file": "plan-2024.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1188&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:38Z",
+  "bytes": 116698,
+  "sha256": "53820b5a99583f789dd3df962e52ef6209e6b7c4bc957252d76fac801420ae69"
+ },
+ {
+  "file": "plan-2025.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1220&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:39Z",
+  "bytes": 108358,
+  "sha256": "3eb55f53a58fa5ce0c783ef1da82c491926b14e06bffd79f2da0910b1088dc3b"
+ },
+ {
+  "file": "plan-2026.json",
+  "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1514&groupby=organization",
+  "accessed_utc": "2026-12-15T01:55:41Z",
+  "bytes": 112354,
+  "sha256": "9a794193276503e1fde1a5a54fb6770b30621109a39ddbc33f39e231d714ab58"
+ }
+]

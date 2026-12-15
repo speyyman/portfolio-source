@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 226" width="600" height="226" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Deaths in Sudan by month since April 2023</title>
+<desc>2023-04: 7545. 2023-05: 1225. 2023-06: 1128. 2023-07: 554. 2023-08: 682. 2023-09: 471. 2023-10: 595. 2023-11: 2102. 2023-12: 414. 2024-01: 347. 2024-02: 382. 2024-03: 224. 2024-04: 348. 2024-05: 482. 2024-06: 781. 2024-07: 507. 2024-08: 485. 2024-09: 620. 2024-10: 1332. 2024-11: 734. 2024-12: 861. 2025-01: 1905. 2025-02: 994. 2025-03: 1003. 2025-04: 3150. 2025-05: 2066. 2025-06: 364. 2025-07: 1132. 2025-08: 1053. 2025-09: 757. 2025-10: 61369. 2025-11: 611. 2025-12: 770. 2026-01: 1060 preliminary. 2026-02: 325 preliminary. 2026-03: 942 preliminary. 2026-04: 422 preliminary. 2026-05: 392 preliminary. 2026-06: 239 preliminary. 2026-07: 318 preliminary. 2026-08: 254 preliminary. 2026-09: 277 preliminary. 2026-10: 730 preliminary.</desc>
+<rect x="0.0" y="4.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="16.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">final</text>
+<rect x="80.0" y="4.0" width="10.0" height="10.0" style="fill:var(--neu)"/>
+<text x="96.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">preliminary</text>
+<line x1="34.0" y1="200.0" x2="600.0" y2="200.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="204.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">0</text>
+<line x1="34.0" y1="173.9" x2="600.0" y2="173.9" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="177.9" text-anchor="end" font-size="11" style="fill:var(--ink2)">10k</text>
+<line x1="34.0" y1="147.9" x2="600.0" y2="147.9" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="151.9" text-anchor="end" font-size="11" style="fill:var(--ink2)">20k</text>
+<line x1="34.0" y1="121.8" x2="600.0" y2="121.8" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="125.8" text-anchor="end" font-size="11" style="fill:var(--ink2)">30k</text>
+<line x1="34.0" y1="95.7" x2="600.0" y2="95.7" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="99.7" text-anchor="end" font-size="11" style="fill:var(--ink2)">40k</text>
+<line x1="34.0" y1="69.6" x2="600.0" y2="69.6" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="73.6" text-anchor="end" font-size="11" style="fill:var(--ink2)">50k</text>
+<line x1="34.0" y1="43.6" x2="600.0" y2="43.6" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="29.0" y="47.6" text-anchor="end" font-size="11" style="fill:var(--ink2)">60k</text>
+<rect x="34.0" y="180.3" width="12.2" height="19.7" style="fill:var(--rec)"/>
+<rect x="47.2" y="196.8" width="12.2" height="3.2" style="fill:var(--rec)"/>
+<rect x="60.3" y="197.1" width="12.2" height="2.9" style="fill:var(--rec)"/>
+<rect x="73.5" y="198.6" width="12.2" height="1.4" style="fill:var(--rec)"/>
+<rect x="86.7" y="198.2" width="12.2" height="1.8" style="fill:var(--rec)"/>
+<rect x="99.8" y="198.8" width="12.2" height="1.2" style="fill:var(--rec)"/>
+<rect x="113.0" y="198.4" width="12.2" height="1.6" style="fill:var(--rec)"/>
+<rect x="126.1" y="194.5" width="12.2" height="5.5" style="fill:var(--rec)"/>
+<rect x="139.3" y="198.9" width="12.2" height="1.1" style="fill:var(--rec)"/>
+<rect x="152.5" y="199.1" width="12.2" height="1.0" style="fill:var(--rec)"/>
+<text x="152.5" y="218.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">2024</text>
+<rect x="165.6" y="199.0" width="12.2" height="1.0" style="fill:var(--rec)"/>
+<rect x="178.8" y="199.4" width="12.2" height="1.0" style="fill:var(--rec)"/>
+<rect x="192.0" y="199.1" width="12.2" height="1.0" style="fill:var(--rec)"/>
+<rect x="205.1" y="198.7" width="12.2" height="1.3" style="fill:var(--rec)"/>
+<rect x="218.3" y="198.0" width="12.2" height="2.0" style="fill:var(--rec)"/>
+<rect x="231.4" y="198.7" width="12.2" height="1.3" style="fill:var(--rec)"/>
+<rect x="244.6" y="198.7" width="12.2" height="1.3" style="fill:var(--rec)"/>
+<rect x="257.8" y="198.4" width="12.2" height="1.6" style="fill:var(--rec)"/>
+<rect x="270.9" y="196.5" width="12.2" height="3.5" style="fill:var(--rec)"/>
+<rect x="284.1" y="198.1" width="12.2" height="1.9" style="fill:var(--rec)"/>
+<rect x="297.3" y="197.8" width="12.2" height="2.2" style="fill:var(--rec)"/>
+<rect x="310.4" y="195.0" width="12.2" height="5.0" style="fill:var(--rec)"/>
+<text x="310.4" y="218.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">2025</text>
+<rect x="323.6" y="197.4" width="12.2" height="2.6" style="fill:var(--rec)"/>
+<rect x="336.7" y="197.4" width="12.2" height="2.6" style="fill:var(--rec)"/>
+<rect x="349.9" y="191.8" width="12.2" height="8.2" style="fill:var(--rec)"/>
+<rect x="363.1" y="194.6" width="12.2" height="5.4" style="fill:var(--rec)"/>
+<rect x="376.2" y="199.1" width="12.2" height="1.0" style="fill:var(--rec)"/>
+<rect x="389.4" y="197.0" width="12.2" height="3.0" style="fill:var(--rec)"/>
+<rect x="402.6" y="197.3" width="12.2" height="2.7" style="fill:var(--rec)"/>
+<rect x="415.7" y="198.0" width="12.2" height="2.0" style="fill:var(--rec)"/>
+<rect x="428.9" y="40.0" width="12.2" height="160.0" style="fill:var(--rec)"/>
+<rect x="442.0" y="198.4" width="12.2" height="1.6" style="fill:var(--rec)"/>
+<rect x="455.2" y="198.0" width="12.2" height="2.0" style="fill:var(--rec)"/>
+<rect x="468.4" y="197.2" width="12.2" height="2.8" style="fill:var(--neu)"/>
+<text x="468.4" y="218.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">2026</text>
+<rect x="481.5" y="199.2" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="494.7" y="197.5" width="12.2" height="2.5" style="fill:var(--neu)"/>
+<rect x="507.9" y="198.9" width="12.2" height="1.1" style="fill:var(--neu)"/>
+<rect x="521.0" y="199.0" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="534.2" y="199.4" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="547.3" y="199.2" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="560.5" y="199.3" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="573.7" y="199.3" width="12.2" height="1.0" style="fill:var(--neu)"/>
+<rect x="586.8" y="198.1" width="12.2" height="1.9" style="fill:var(--neu)"/>
+</svg>

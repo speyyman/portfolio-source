@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 406" width="320" height="406" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Sudan response plans: asked for and reported funding</title>
+<desc>2018: $612m, 61%. 2019: $605m, 53%. 2020: $872m, 53%. 2021: $736m, 38%. 2022: $1,114m, 58%. 2023: $1,319m, 51%. 2024: $1,889m, 70%. 2025: $1,664m, 40%. 2026 (so far): $1,477m, 52%.</desc>
+<rect x="0.0" y="6.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="16.0" y="16.0" text-anchor="start" style="fill:var(--ink2)">reported</text>
+<rect x="0.5" y="24.5" width="9.0" height="9.0" fill="none" style="stroke:var(--ink2)"/>
+<text x="16.0" y="34.0" text-anchor="start" style="fill:var(--ink2)">asked for</text>
+<text x="0.0" y="62.0" text-anchor="start" style="fill:var(--ink)">2018</text>
+<text x="320.0" y="62.0" text-anchor="end" style="fill:var(--ink2)">$612m, 61%</text>
+<rect x="0.5" y="68.5" width="77.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="68.5" width="46.7" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="102.0" text-anchor="start" style="fill:var(--ink)">2019</text>
+<text x="320.0" y="102.0" text-anchor="end" style="fill:var(--ink2)">$605m, 53%</text>
+<rect x="0.5" y="108.5" width="87.8" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="108.5" width="46.2" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="142.0" text-anchor="start" style="fill:var(--ink)">2020</text>
+<text x="320.0" y="142.0" text-anchor="end" style="fill:var(--ink2)">$872m, 53%</text>
+<rect x="0.5" y="148.5" width="124.8" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="148.5" width="66.6" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="182.0" text-anchor="start" style="fill:var(--ink)">2021</text>
+<text x="320.0" y="182.0" text-anchor="end" style="fill:var(--ink2)">$736m, 38%</text>
+<rect x="0.5" y="188.5" width="148.2" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="188.5" width="56.2" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="222.0" text-anchor="start" style="fill:var(--ink)">2022</text>
+<text x="320.0" y="222.0" text-anchor="end" style="fill:var(--ink2)">$1,114m, 58%</text>
+<rect x="0.5" y="228.5" width="148.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="228.5" width="85.1" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="262.0" text-anchor="start" style="fill:var(--ink)">2023</text>
+<text x="320.0" y="262.0" text-anchor="end" style="fill:var(--ink2)">$1,319m, 51%</text>
+<rect x="0.5" y="268.5" width="196.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="268.5" width="100.8" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="302.0" text-anchor="start" style="fill:var(--ink)">2024</text>
+<text x="320.0" y="302.0" text-anchor="end" style="fill:var(--ink2)">$1,889m, 70%</text>
+<rect x="0.5" y="308.5" width="205.9" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="308.5" width="144.3" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="342.0" text-anchor="start" style="fill:var(--ink)">2025</text>
+<text x="320.0" y="342.0" text-anchor="end" style="fill:var(--ink2)">$1,664m, 40%</text>
+<rect x="0.5" y="348.5" width="318.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="348.5" width="127.1" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="382.0" text-anchor="start" style="fill:var(--ink)">2026 (so far)</text>
+<text x="320.0" y="382.0" text-anchor="end" style="fill:var(--ink2)">$1,477m, 52%</text>
+<rect x="0.5" y="388.5" width="219.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="388.5" width="112.8" height="11.0" style="fill:var(--rec)"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+ "latest_end_year": 2025,
+ "first_year": 2015,
+ "latest_total": 12900343,
+ "first_total": 3888223,
+ "largest_host_percent": 35.5,
+ "top_three_hosts": 2807962,
+ "top_three_percent": 74.7,
+ "oip_reported_years": [],
+ "definitions": {
+  "people_per_figure": 50000,
+  "hosts_listed": 8
+ }
+}

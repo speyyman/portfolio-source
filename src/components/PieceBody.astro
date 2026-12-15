@@ -1,0 +1,20 @@
+---
+import { render } from 'astro:content'
+import type { Piece } from '../lib/content'
+import See from './See.astro'
+
+interface Props {
+  piece: Piece
+}
+const { piece } = Astro.props
+const { Content } = await render(piece)
+const words = (piece.body ?? '').split(/\s+/).filter(Boolean).length
+---
+
+<p class="colophon">
+  {piece.data.meta.map((f) => <span>{f.k}: {f.v}</span>)}
+  {piece.data.kind === 'essay' && <span>{Math.ceil(words / 230)} min read</span>}
+</p>
+<div class="prose">
+  <Content components={{ See }} />
+</div>

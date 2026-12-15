@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 566" width="520" height="566" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>2025 plan by sector: asked for and reported funding</title>
+<desc>Food Security and Livelihoods: 50%. Refugee Response: 9%. Nutrition: 18%. Water, Sanitation and Hygiene: 29%. Protection: 54%. Health: 59%. Shelter and household items: 24%. Multi-Purpose Cash: 35%. Education: 71%. Logistics: 6%. Coordination: 58%. Site Management: 3%. Emergency Telecommunications: 0%.</desc>
+<rect x="0.0" y="6.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="16.0" y="16.0" text-anchor="start" style="fill:var(--ink2)">reported for that sector alone</text>
+<rect x="0.5" y="24.5" width="9.0" height="9.0" fill="none" style="stroke:var(--ink2)"/>
+<text x="16.0" y="34.0" text-anchor="start" style="fill:var(--ink2)">asked for</text>
+<text x="0.0" y="62.0" text-anchor="start" style="fill:var(--ink)">Food Security and Livelihoods</text>
+<text x="520.0" y="62.0" text-anchor="end" style="fill:var(--ink2)">50%</text>
+<rect x="0.5" y="68.5" width="518.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="68.5" width="257.4" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="102.0" text-anchor="start" style="fill:var(--ink)">Refugee Response</text>
+<text x="520.0" y="102.0" text-anchor="end" style="fill:var(--ink2)">9%</text>
+<rect x="0.5" y="108.5" width="213.4" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="108.5" width="19.0" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="142.0" text-anchor="start" style="fill:var(--ink)">Nutrition</text>
+<text x="520.0" y="142.0" text-anchor="end" style="fill:var(--ink2)">18%</text>
+<rect x="0.5" y="148.5" width="159.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="148.5" width="29.5" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="182.0" text-anchor="start" style="fill:var(--ink)">Water, Sanitation and Hygiene</text>
+<text x="520.0" y="182.0" text-anchor="end" style="fill:var(--ink2)">29%</text>
+<rect x="0.5" y="188.5" width="101.5" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="188.5" width="29.5" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="222.0" text-anchor="start" style="fill:var(--ink)">Protection</text>
+<text x="520.0" y="222.0" text-anchor="end" style="fill:var(--ink2)">54%</text>
+<rect x="0.5" y="228.5" width="93.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="228.5" width="50.0" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="262.0" text-anchor="start" style="fill:var(--ink)">Health</text>
+<text x="520.0" y="262.0" text-anchor="end" style="fill:var(--ink2)">59%</text>
+<rect x="0.5" y="268.5" width="88.4" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="268.5" width="51.9" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="302.0" text-anchor="start" style="fill:var(--ink)">Shelter and household items</text>
+<text x="520.0" y="302.0" text-anchor="end" style="fill:var(--ink2)">24%</text>
+<rect x="0.5" y="308.5" width="77.3" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="308.5" width="18.7" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="342.0" text-anchor="start" style="fill:var(--ink)">Multi-Purpose Cash</text>
+<text x="520.0" y="342.0" text-anchor="end" style="fill:var(--ink2)">35%</text>
+<rect x="0.5" y="348.5" width="68.0" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="348.5" width="23.6" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="382.0" text-anchor="start" style="fill:var(--ink)">Education</text>
+<text x="520.0" y="382.0" text-anchor="end" style="fill:var(--ink2)">71%</text>
+<rect x="0.5" y="388.5" width="36.4" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="388.5" width="25.8" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="422.0" text-anchor="start" style="fill:var(--ink)">Logistics</text>
+<text x="520.0" y="422.0" text-anchor="end" style="fill:var(--ink2)">6%</text>
+<rect x="0.5" y="428.5" width="28.2" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="428.5" width="1.6" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="462.0" text-anchor="start" style="fill:var(--ink)">Coordination</text>
+<text x="520.0" y="462.0" text-anchor="end" style="fill:var(--ink2)">58%</text>
+<rect x="0.5" y="468.5" width="9.9" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="468.5" width="5.7" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="502.0" text-anchor="start" style="fill:var(--ink)">Site Management</text>
+<text x="520.0" y="502.0" text-anchor="end" style="fill:var(--ink2)">3%</text>
+<rect x="0.5" y="508.5" width="5.4" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="508.5" width="1.0" height="11.0" style="fill:var(--rec)"/>
+<text x="0.0" y="542.0" text-anchor="start" style="fill:var(--ink)">Emergency Telecommunications</text>
+<text x="520.0" y="542.0" text-anchor="end" style="fill:var(--ink2)">0%</text>
+<rect x="0.5" y="548.5" width="4.7" height="11.0" fill="none" style="stroke:var(--ink2)"/>
+<rect x="0.5" y="548.5" width="1.0" height="11.0" style="fill:var(--rec)"/>
+</svg>

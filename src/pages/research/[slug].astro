@@ -1,0 +1,10 @@
+---
+import WorkPage from '../../components/WorkPage.astro'
+import { getWork, workPath } from '../../lib/content'
+
+export async function getStaticPaths() {
+  return (await getWork()).filter((w) => workPath(w) === `/research/${w.id}/`).map((entry) => ({ params: { slug: entry.id }, props: { entry } }))
+}
+---
+
+<WorkPage entry={Astro.props.entry} />

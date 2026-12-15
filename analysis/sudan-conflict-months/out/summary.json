@@ -1,0 +1,15 @@
+{
+ "months_final": 33,
+ "total_final": 96993,
+ "peak": {
+  "month": "2025-10",
+  "deaths": 61369,
+  "percent": 63
+ },
+ "second": {
+  "month": "2023-04",
+  "deaths": 7545
+ },
+ "median_month": 757,
+ "preliminary_total": 4959
+}

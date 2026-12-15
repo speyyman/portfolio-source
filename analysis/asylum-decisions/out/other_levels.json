@@ -1,0 +1,3964 @@
+{
+ "AFG": {
+  "2019": {
+   "Armenia": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 36,
+     "other": 0,
+     "rejected": 77,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 4070,
+     "other": 1225,
+     "rejected": 1849,
+     "closed": 1167
+    }
+   },
+   "Belgium": {
+    "RA": {
+     "recognized": 30,
+     "other": 25,
+     "rejected": 511,
+     "closed": 73
+    }
+   },
+   "Belarus": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 19,
+     "closed": 0
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 38,
+     "other": 0,
+     "rejected": 631,
+     "closed": 612
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 46,
+     "closed": 0
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 11,
+     "other": 57,
+     "rejected": 178,
+     "closed": 0
+    }
+   },
+   "Ecuador": {
+    "FA": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 521,
+     "other": 1208,
+     "rejected": 506,
+     "closed": 10
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 1606,
+     "other": 7043,
+     "rejected": 9103,
+     "closed": 7627
+    },
+    "NA": {
+     "recognized": 1619,
+     "other": 2363,
+     "rejected": 2543,
+     "closed": 3096
+    },
+    "RA": {
+     "recognized": 115,
+     "other": 508,
+     "rejected": 145,
+     "closed": 1720
+    }
+   },
+   "Croatia": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 14,
+     "rejected": 0,
+     "closed": 56
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 54,
+     "other": 0,
+     "rejected": 114,
+     "closed": 144
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 103,
+     "closed": 25
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 114
+    }
+   },
+   "Rep. of Moldova": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 65,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Montenegro": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 55
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 91,
+     "other": 13,
+     "rejected": 293,
+     "closed": 117
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 18,
+     "other": 0,
+     "rejected": 156,
+     "closed": 10
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Pakistan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Poland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 335,
+     "other": 0,
+     "rejected": 0,
+     "closed": 450
+    }
+   },
+   "Senegal": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 364,
+     "other": 107,
+     "rejected": 5312,
+     "closed": 420
+    },
+    "RA": {
+     "recognized": 58,
+     "other": 10,
+     "rejected": 167,
+     "closed": 77
+    }
+   },
+   "Tajikistan": {
+    "FA": {
+     "recognized": 1920,
+     "other": 0,
+     "rejected": 210,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 78,
+     "closed": 1329
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 5,
+     "closed": 12
+    },
+    "EO": {
+     "recognized": 18,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   }
+  },
+  "2020": {
+   "Australia": {
+    "AR": {
+     "recognized": 19,
+     "other": 0,
+     "rejected": 51,
+     "closed": 10
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 2875,
+     "other": 1198,
+     "rejected": 1447,
+     "closed": 1173
+    }
+   },
+   "Azerbaijan": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Belgium": {
+    "RA": {
+     "recognized": 25,
+     "other": 20,
+     "rejected": 680,
+     "closed": 0
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 5,
+     "other": 5,
+     "rejected": 858,
+     "closed": 226
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 22,
+     "other": 0,
+     "rejected": 44,
+     "closed": 0
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 5,
+     "other": 5,
+     "rejected": 32,
+     "closed": 0
+    }
+   },
+   "Finland": {
+    "RA": {
+     "recognized": 35,
+     "other": 13,
+     "rejected": 96,
+     "closed": 88
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 501,
+     "other": 2029,
+     "rejected": 584,
+     "closed": 25
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 1201,
+     "other": 7086,
+     "rejected": 5518,
+     "closed": 7363
+    },
+    "NA": {
+     "recognized": 1877,
+     "other": 2079,
+     "rejected": 1958,
+     "closed": 2638
+    },
+    "RA": {
+     "recognized": 159,
+     "other": 471,
+     "rejected": 171,
+     "closed": 1450
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 80,
+     "other": 364,
+     "rejected": 2068,
+     "closed": 159
+    }
+   },
+   "Croatia": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 27
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 30,
+     "other": 0,
+     "rejected": 46,
+     "closed": 243
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 49,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 5,
+     "closed": 46
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 20,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Montenegro": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 69
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 34,
+     "other": 5,
+     "rejected": 139,
+     "closed": 31
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 61,
+     "closed": 5
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 14,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Philippines": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Poland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 11,
+     "rejected": 26,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 207,
+     "other": 0,
+     "rejected": 0,
+     "closed": 347
+    }
+   },
+   "Senegal": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 161,
+     "other": 41,
+     "rejected": 1639,
+     "closed": 126
+    },
+    "RA": {
+     "recognized": 30,
+     "other": 10,
+     "rejected": 123,
+     "closed": 34
+    }
+   },
+   "Tajikistan": {
+    "FA": {
+     "recognized": 1935,
+     "other": 0,
+     "rejected": 145,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 40,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    },
+    "EO": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   }
+  },
+  "2021": {
+   "Australia": {
+    "AR": {
+     "recognized": 48,
+     "other": 0,
+     "rejected": 28,
+     "closed": 5
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 2568,
+     "other": 1730,
+     "rejected": 1086,
+     "closed": 3880
+    }
+   },
+   "Azerbaijan": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 50,
+     "other": 33,
+     "rejected": 32,
+     "closed": 2851
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 32,
+     "other": 0,
+     "rejected": 39,
+     "closed": 0
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 5,
+     "other": 10,
+     "rejected": 27,
+     "closed": 0
+    }
+   },
+   "Finland": {
+    "RA": {
+     "recognized": 154,
+     "other": 13,
+     "rejected": 35,
+     "closed": 38
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 958,
+     "other": 2037,
+     "rejected": 1349,
+     "closed": 132
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 979,
+     "other": 6870,
+     "rejected": 1724,
+     "closed": 6701
+    },
+    "RA": {
+     "recognized": 166,
+     "other": 500,
+     "rejected": 103,
+     "closed": 1170
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 274,
+     "other": 901,
+     "rejected": 1458,
+     "closed": 687
+    }
+   },
+   "Croatia": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 13
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 121,
+     "other": 0,
+     "rejected": 0,
+     "closed": 14
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 119,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Luxembourg": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 16,
+     "other": 0,
+     "rejected": 12,
+     "closed": 0
+    }
+   },
+   "Montenegro": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 98
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 53,
+     "other": 5,
+     "rejected": 62,
+     "closed": 12
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 49,
+     "closed": 10
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 30,
+     "rejected": 115,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 211,
+     "other": 0,
+     "rejected": 0,
+     "closed": 255
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 70,
+     "other": 5,
+     "rejected": 467,
+     "closed": 114
+    },
+    "RA": {
+     "recognized": 86,
+     "other": 5,
+     "rejected": 92,
+     "closed": 37
+    }
+   },
+   "Tajikistan": {
+    "FA": {
+     "recognized": 3675,
+     "other": 0,
+     "rejected": 60,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 23,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    },
+    "EO": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    },
+    "IN": {
+     "recognized": 156,
+     "other": 0,
+     "rejected": 33,
+     "closed": 63
+    }
+   }
+  },
+  "2022": {
+   "Egypt": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 32,
+     "other": 0,
+     "rejected": 5,
+     "closed": 10
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 1882,
+     "other": 1608,
+     "rejected": 80,
+     "closed": 16803
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 15,
+     "other": 0,
+     "rejected": 67,
+     "closed": 114
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 773
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 10,
+     "other": 24,
+     "rejected": 35,
+     "closed": 9895
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 23,
+     "other": 0,
+     "rejected": 15,
+     "closed": 0
+    },
+    "JR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 26,
+     "other": 0,
+     "rejected": 18,
+     "closed": 32
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 32,
+     "other": 5,
+     "rejected": 29,
+     "closed": 0
+    }
+   },
+   "Finland": {
+    "RA": {
+     "recognized": 150,
+     "other": 5,
+     "rejected": 71,
+     "closed": 5
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 1444,
+     "other": 509,
+     "rejected": 1934,
+     "closed": 46
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 0,
+     "closed": 11
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 805,
+     "other": 5329,
+     "rejected": 360,
+     "closed": 9237
+    },
+    "RA": {
+     "recognized": 1241,
+     "other": 8678,
+     "rejected": 114,
+     "closed": 867
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 236,
+     "other": 178,
+     "rejected": 133,
+     "closed": 1285
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 39
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 495,
+     "other": 0,
+     "rejected": 0,
+     "closed": 141
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 147,
+     "other": 10,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 73,
+     "closed": 0
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Montenegro": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 16
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 161,
+     "other": 14,
+     "rejected": 10,
+     "closed": 16
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 32,
+     "closed": 42
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Poland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 14
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 35,
+     "rejected": 114,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 651,
+     "other": 0,
+     "rejected": 0,
+     "closed": 448
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 67,
+     "other": 0,
+     "rejected": 477,
+     "closed": 110
+    },
+    "RA": {
+     "recognized": 344,
+     "other": 26,
+     "rejected": 573,
+     "closed": 93
+    }
+   },
+   "Syrian Arab Rep.": {
+    "RA": {
+     "recognized": 27,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 20,
+     "closed": 174
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 31,
+     "other": 0,
+     "rejected": 0,
+     "closed": 20
+    },
+    "EO": {
+     "recognized": 33,
+     "other": 0,
+     "rejected": 14,
+     "closed": 14
+    },
+    "IN": {
+     "recognized": 7362,
+     "other": 0,
+     "rejected": 41,
+     "closed": 196
+    }
+   }
+  },
+  "2023": {
+   "Australia": {
+    "AR": {
+     "recognized": 30,
+     "other": 0,
+     "rejected": 10,
+     "closed": 11
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 1674,
+     "other": 1268,
+     "rejected": 68,
+     "closed": 7972
+    }
+   },
+   "Azerbaijan": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 15,
+     "closed": 0
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 273,
+     "other": 5,
+     "rejected": 1407,
+     "closed": 42
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 877
+    }
+   },
+   "Belarus": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 10,
+     "other": 17,
+     "rejected": 167,
+     "closed": 6205
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 120,
+     "other": 0,
+     "rejected": 30,
+     "closed": 761
+    },
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 60,
+     "other": 0,
+     "rejected": 10,
+     "closed": 0
+    }
+   },
+   "Ecuador": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Finland": {
+    "RA": {
+     "recognized": 85,
+     "other": 0,
+     "rejected": 16,
+     "closed": 5
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 1600,
+     "other": 630,
+     "rejected": 2473,
+     "closed": 793
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 324,
+     "other": 0,
+     "rejected": 5,
+     "closed": 36
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 287,
+     "other": 495,
+     "rejected": 274,
+     "closed": 7879
+    },
+    "RA": {
+     "recognized": 1098,
+     "other": 2793,
+     "rejected": 37,
+     "closed": 694
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 247,
+     "other": 90,
+     "rejected": 72,
+     "closed": 701
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 33
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 641,
+     "other": 0,
+     "rejected": 0,
+     "closed": 181
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 237,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 12,
+     "closed": 5
+    },
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 30
+    }
+   },
+   "Rep. of Korea": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 11,
+     "closed": 0
+    }
+   },
+   "Luxembourg": {
+    "RA": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 46
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 140,
+     "other": 0,
+     "rejected": 17,
+     "closed": 5
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 38,
+     "closed": 53
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 14,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 560,
+     "other": 0,
+     "rejected": 0,
+     "closed": 553
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 97,
+     "other": 5,
+     "rejected": 648,
+     "closed": 102
+    },
+    "RA": {
+     "recognized": 413,
+     "other": 37,
+     "rejected": 869,
+     "closed": 147
+    }
+   },
+   "Syrian Arab Rep.": {
+    "RA": {
+     "recognized": 18,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 26,
+     "other": 0,
+     "rejected": 0,
+     "closed": 18
+    },
+    "EO": {
+     "recognized": 182,
+     "other": 0,
+     "rejected": 34,
+     "closed": 108
+    },
+    "IN": {
+     "recognized": 23291,
+     "other": 0,
+     "rejected": 76,
+     "closed": 933
+    }
+   }
+  },
+  "2024": {
+   "Australia": {
+    "AR": {
+     "recognized": 20,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 2126,
+     "other": 1107,
+     "rejected": 163,
+     "closed": 627
+    }
+   },
+   "Azerbaijan": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 20,
+     "closed": 0
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 343,
+     "other": 0,
+     "rejected": 1897,
+     "closed": 313
+    }
+   },
+   "Belarus": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 33,
+     "rejected": 294,
+     "closed": 4537
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 37,
+     "closed": 36
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 183,
+     "other": 21,
+     "rejected": 70,
+     "closed": 408
+    },
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 26,
+     "other": 0,
+     "rejected": 10,
+     "closed": 5
+    }
+   },
+   "Finland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 32,
+     "closed": 5
+    },
+    "RA": {
+     "recognized": 24,
+     "other": 0,
+     "rejected": 0,
+     "closed": 19
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 1648,
+     "other": 584,
+     "rejected": 3498,
+     "closed": 24
+    }
+   },
+   "Gambia": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 144,
+     "other": 10,
+     "rejected": 26,
+     "closed": 16
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 183,
+     "other": 196,
+     "rejected": 335,
+     "closed": 5079
+    },
+    "RA": {
+     "recognized": 685,
+     "other": 1065,
+     "rejected": 47,
+     "closed": 938
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 59,
+     "other": 5,
+     "rejected": 41,
+     "closed": 286
+    }
+   },
+   "Croatia": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 20,
+     "closed": 5
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 174,
+     "other": 0,
+     "rejected": 0,
+     "closed": 24
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 105,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kazakhstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 35,
+     "closed": 0
+    },
+    "JR": {
+     "recognized": 18,
+     "other": 0,
+     "rejected": 64,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 14,
+     "closed": 0
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 25,
+     "other": 0,
+     "rejected": 18,
+     "closed": 10
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 29,
+     "closed": 35
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 231,
+     "other": 0,
+     "rejected": 0,
+     "closed": 340
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 43,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 85,
+     "other": 23,
+     "rejected": 564,
+     "closed": 94
+    }
+   },
+   "Syrian Arab Rep.": {
+    "RA": {
+     "recognized": 24,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    },
+    "EO": {
+     "recognized": 288,
+     "other": 0,
+     "rejected": 34,
+     "closed": 115
+    },
+    "IN": {
+     "recognized": 13553,
+     "other": 0,
+     "rejected": 115,
+     "closed": 1013
+    }
+   }
+  },
+  "2025": {
+   "Australia": {
+    "FA": {
+     "recognized": 219,
+     "other": 0,
+     "rejected": 16,
+     "closed": 138
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 4763,
+     "other": 374,
+     "rejected": 317,
+     "closed": 447
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 174,
+     "other": 0,
+     "rejected": 1104,
+     "closed": 140
+    }
+   },
+   "Brazil": {
+    "FA": {
+     "recognized": 104,
+     "other": 0,
+     "rejected": 0,
+     "closed": 52
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 13,
+     "rejected": 314,
+     "closed": 1134
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 22,
+     "other": 0,
+     "rejected": 37,
+     "closed": 12
+    }
+   },
+   "Cyprus": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 14,
+     "closed": 22
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 36,
+     "other": 0,
+     "rejected": 10,
+     "closed": 13
+    }
+   },
+   "Ecuador": {
+    "FA": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Finland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    },
+    "RA": {
+     "recognized": 19,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 1037,
+     "other": 247,
+     "rejected": 2660,
+     "closed": 33
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 254,
+     "other": 46,
+     "rejected": 494,
+     "closed": 128
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 252,
+     "other": 380,
+     "rejected": 1541,
+     "closed": 6017
+    },
+    "RA": {
+     "recognized": 29163,
+     "other": 538,
+     "rejected": 512,
+     "closed": 4307
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 44,
+     "other": 0,
+     "rejected": 52,
+     "closed": 51
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 20,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 32,
+     "other": 0,
+     "rejected": 15,
+     "closed": 5
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 123,
+     "other": 10,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kazakhstan": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 33,
+     "closed": 0
+    }
+   },
+   "Kyrgyzstan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 93,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 12,
+     "closed": 0
+    }
+   },
+   "Luxembourg": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 17,
+     "closed": 5
+    },
+    "JR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "North Macedonia": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 16
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 16,
+     "closed": 12
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 56,
+     "closed": 54
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 135,
+     "other": 0,
+     "rejected": 0,
+     "closed": 210
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 36,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 78,
+     "other": 37,
+     "rejected": 428,
+     "closed": 36
+    }
+   },
+   "Syrian Arab Rep.": {
+    "RA": {
+     "recognized": 40,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "EO": {
+     "recognized": 619,
+     "other": 0,
+     "rejected": 347,
+     "closed": 166
+    }
+   }
+  }
+ },
+ "SDN": {
+  "2019": {
+   "Egypt": {
+    "AR": {
+     "recognized": 358,
+     "other": 0,
+     "rejected": 400,
+     "closed": 5
+    },
+    "RA": {
+     "recognized": 33,
+     "other": 0,
+     "rejected": 11,
+     "closed": 10
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 5
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 16,
+     "other": 18,
+     "rejected": 10,
+     "closed": 5
+    }
+   },
+   "Belgium": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 16,
+     "closed": 0
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 40,
+     "other": 0,
+     "rejected": 30,
+     "closed": 0
+    }
+   },
+   "Central African Rep.": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 157
+    }
+   },
+   "Ecuador": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 743,
+     "other": 635,
+     "rejected": 884,
+     "closed": 23
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 38,
+     "other": 15,
+     "rejected": 142,
+     "closed": 397
+    },
+    "NA": {
+     "recognized": 74,
+     "other": 31,
+     "rejected": 295,
+     "closed": 309
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 5,
+     "rejected": 21,
+     "closed": 179
+    }
+   },
+   "China, Hong Kong SAR": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Indonesia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 120,
+     "rejected": 0,
+     "closed": 91
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 17,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 20,
+     "closed": 0
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 50,
+     "closed": 31
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Montenegro": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Morocco": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Malta": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 26,
+     "closed": 22
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 5
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 41,
+     "closed": 12
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Syrian Arab Rep.": {
+    "JR": {
+     "recognized": 18,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 64
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 17,
+     "other": 0,
+     "rejected": 5,
+     "closed": 17
+    },
+    "EO": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 19,
+     "closed": 10
+    }
+   },
+   "Yemen": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 25
+    }
+   }
+  },
+  "2020": {
+   "Egypt": {
+    "AR": {
+     "recognized": 329,
+     "other": 0,
+     "rejected": 69,
+     "closed": 0
+    },
+    "RA": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 5,
+     "other": 11,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Belgium": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 35,
+     "closed": 0
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 113
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 440,
+     "other": 244,
+     "rejected": 661,
+     "closed": 13
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 28,
+     "other": 185,
+     "rejected": 240,
+     "closed": 416
+    },
+    "NA": {
+     "recognized": 86,
+     "other": 17,
+     "rejected": 96,
+     "closed": 360
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 36,
+     "closed": 134
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 29,
+     "closed": 0
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 0,
+     "closed": 99
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 15
+    }
+   },
+   "Kenya": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 12,
+     "closed": 65
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Niger": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 66,
+     "closed": 13
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    },
+    "EO": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 25,
+     "closed": 12
+    }
+   }
+  },
+  "2021": {
+   "Egypt": {
+    "AR": {
+     "recognized": 163,
+     "other": 0,
+     "rejected": 893,
+     "closed": 0
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 827
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 0,
+     "other": 13,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 14,
+     "closed": 0
+    }
+   },
+   "Central African Rep.": {
+    "FA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 334,
+     "other": 138,
+     "rejected": 415,
+     "closed": 107
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 14,
+     "other": 209,
+     "rejected": 94,
+     "closed": 231
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 10,
+     "rejected": 19,
+     "closed": 145
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 35,
+     "closed": 5
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 33,
+     "closed": 0
+    }
+   },
+   "Rep. of Korea": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 23,
+     "closed": 5
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 77,
+     "closed": 5
+    }
+   },
+   "Luxembourg": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Malta": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 76,
+     "closed": 11
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    },
+    "EO": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 12,
+     "closed": 12
+    },
+    "IN": {
+     "recognized": 70,
+     "other": 0,
+     "rejected": 66,
+     "closed": 21
+    }
+   }
+  },
+  "2022": {
+   "Egypt": {
+    "AR": {
+     "recognized": 216,
+     "other": 0,
+     "rejected": 1219,
+     "closed": 4185
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 10,
+     "other": 5,
+     "rejected": 0,
+     "closed": 11
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 20
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 16
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Central African Rep.": {
+    "FA": {
+     "recognized": 35,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 80,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 286,
+     "other": 196,
+     "rejected": 631,
+     "closed": 10
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 10,
+     "other": 52,
+     "rejected": 86,
+     "closed": 179
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 5,
+     "rejected": 5,
+     "closed": 61
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 17,
+     "closed": 5
+    }
+   },
+   "Iceland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 164
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 49,
+     "closed": 0
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Kenya": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 90,
+     "closed": 0
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 11
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Philippines": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    },
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Senegal": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 57,
+     "closed": 15
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 11,
+     "closed": 0
+    }
+   },
+   "Syrian Arab Rep.": {
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "Ukraine": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 16
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 35,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    },
+    "EO": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    },
+    "IN": {
+     "recognized": 90,
+     "other": 0,
+     "rejected": 28,
+     "closed": 35
+    }
+   }
+  },
+  "2023": {
+   "Egypt": {
+    "AR": {
+     "recognized": 151,
+     "other": 0,
+     "rejected": 474,
+     "closed": 0
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 14,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 14,
+     "other": 38,
+     "rejected": 0,
+     "closed": 31
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 40,
+     "closed": 0
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 10,
+     "closed": 10
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 456,
+     "other": 0,
+     "rejected": 5,
+     "closed": 70
+    }
+   },
+   "Congo": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 232,
+     "other": 306,
+     "rejected": 322,
+     "closed": 91
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 127,
+     "other": 10,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 10,
+     "other": 233,
+     "rejected": 29,
+     "closed": 174
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 5,
+     "rejected": 5,
+     "closed": 48
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 10,
+     "closed": 5
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 0,
+     "closed": 21
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 97
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 21,
+     "other": 0,
+     "rejected": 51,
+     "closed": 5
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 0,
+     "other": 14,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 15,
+     "other": 0,
+     "rejected": 70,
+     "closed": 0
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Morocco": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Niger": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 16,
+     "other": 0,
+     "rejected": 0,
+     "closed": 20
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 11,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 25,
+     "closed": 25
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 18,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 41,
+     "other": 0,
+     "rejected": 5,
+     "closed": 26
+    },
+    "EO": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 12,
+     "closed": 10
+    },
+    "IN": {
+     "recognized": 43,
+     "other": 0,
+     "rejected": 25,
+     "closed": 10
+    }
+   }
+  },
+  "2024": {
+   "Egypt": {
+    "AR": {
+     "recognized": 321,
+     "other": 0,
+     "rejected": 0,
+     "closed": 1178
+    },
+    "RA": {
+     "recognized": 87,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Australia": {
+    "AR": {
+     "recognized": 16,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 14,
+     "other": 43,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 11
+    }
+   },
+   "Central African Rep.": {
+    "FA": {
+     "recognized": 8001,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 128,
+     "other": 0,
+     "rejected": 0,
+     "closed": 953
+    }
+   },
+   "Congo": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Cyprus": {
+    "FA": {
+     "recognized": 13,
+     "other": 24,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 213,
+     "other": 415,
+     "rejected": 298,
+     "closed": 10
+    }
+   },
+   "Gabon": {
+    "FA": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 28,
+     "other": 17,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 0,
+     "other": 99,
+     "rejected": 0,
+     "closed": 202
+    },
+    "RA": {
+     "recognized": 0,
+     "other": 82,
+     "rejected": 0,
+     "closed": 45
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 14,
+     "closed": 0
+    }
+   },
+   "India": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 67
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Kenya": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 10,
+     "closed": 30
+    }
+   },
+   "Morocco": {
+    "AR": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 22
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 19,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Niger": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 73,
+     "closed": 10
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 14
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "South Africa": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 0,
+     "closed": 20
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 162,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 5,
+     "other": 30,
+     "rejected": 38,
+     "closed": 5
+    }
+   },
+   "United States of America": {
+    "AR": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 0,
+     "closed": 20
+    },
+    "EO": {
+     "recognized": 12,
+     "other": 0,
+     "rejected": 5,
+     "closed": 10
+    },
+    "IN": {
+     "recognized": 32,
+     "other": 0,
+     "rejected": 10,
+     "closed": 17
+    }
+   }
+  },
+  "2025": {
+   "Egypt": {
+    "AR": {
+     "recognized": 1705,
+     "other": 0,
+     "rejected": 0,
+     "closed": 148
+    },
+    "RA": {
+     "recognized": 54,
+     "other": 0,
+     "rejected": 0,
+     "closed": 1270
+    }
+   },
+   "Australia": {
+    "FA": {
+     "recognized": 50,
+     "other": 0,
+     "rejected": 5,
+     "closed": 24
+    }
+   },
+   "Austria": {
+    "FA": {
+     "recognized": 31,
+     "other": 43,
+     "rejected": 0,
+     "closed": 11
+    }
+   },
+   "Belgium": {
+    "JR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "Brazil": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    }
+   },
+   "Bulgaria": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Canada": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 13,
+     "closed": 0
+    }
+   },
+   "Central African Rep.": {
+    "FA": {
+     "recognized": 9811,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Chad": {
+    "FA": {
+     "recognized": 424,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Congo": {
+    "AR": {
+     "recognized": 30,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Denmark": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "France": {
+    "AR": {
+     "recognized": 223,
+     "other": 448,
+     "rejected": 329,
+     "closed": 13
+    }
+   },
+   "Gambia": {
+    "FA": {
+     "recognized": 11,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "United Kingdom": {
+    "RA": {
+     "recognized": 76,
+     "other": 13,
+     "rejected": 27,
+     "closed": 44
+    }
+   },
+   "Germany": {
+    "JR": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 5,
+     "closed": 173
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 128,
+     "rejected": 0,
+     "closed": 51
+    }
+   },
+   "Greece": {
+    "AR": {
+     "recognized": 13,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Ireland": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    }
+   },
+   "Israel": {
+    "FA": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 14
+    }
+   },
+   "Jordan": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 5
+    },
+    "RA": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Japan": {
+    "FA": {
+     "recognized": 0,
+     "other": 10,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Lebanon": {
+    "AR": {
+     "recognized": 19,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Luxembourg": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0
+    }
+   },
+   "Malaysia": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 12
+    }
+   },
+   "Morocco": {
+    "AR": {
+     "recognized": 5,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Netherlands": {
+    "RA": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 5,
+     "closed": 5
+    }
+   },
+   "Niger": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 11,
+     "closed": 10
+    }
+   },
+   "Nigeria": {
+    "FA": {
+     "recognized": 324,
+     "other": 0,
+     "rejected": 29,
+     "closed": 151
+    }
+   },
+   "Norway": {
+    "AR": {
+     "recognized": 0,
+     "other": 0,
+     "rejected": 0,
+     "closed": 13
+    }
+   },
+   "Romania": {
+    "JR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Russian Federation": {
+    "TA": {
+     "recognized": 10,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10
+    }
+   },
+   "Rwanda": {
+    "FA": {
+     "recognized": 199,
+     "other": 0,
+     "rejected": 0,
+     "closed": 0
+    }
+   },
+   "Sweden": {
+    "AR": {
+     "recognized": 0,
+     "other": 5,
+     "rejected": 25,
+     "closed": 0
+    }
+   },
+   "United States of America": {
+    "EO": {
+     "recognized": 36,
+     "other": 0,
+     "rejected": 104,
+     "closed": 30
+    }
+   }
+  }
+ }
+}

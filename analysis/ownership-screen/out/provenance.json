@@ -1,0 +1,51 @@
+[
+ {
+  "file": "SDN.CSV",
+  "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+  "accessed_utc": "2026-12-15T01:47:57Z",
+  "bytes": 5868035,
+  "sha256": "0393a01e5c3a4470fab761c0707e05af266e221f2156116590315b33be69b579"
+ },
+ {
+  "file": "ALT.CSV",
+  "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ALT.CSV",
+  "accessed_utc": "2026-12-15T01:47:58Z",
+  "bytes": 1065652,
+  "sha256": "3403eb8de4b8e0d1918925252483a036666594c95b37494d778670b1851264b2"
+ },
+ {
+  "file": "uk.xml",
+  "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+  "accessed_utc": "2026-12-15T01:47:59Z",
+  "bytes": 22303367,
+  "sha256": "8c92d9c2c7b8f0826742fdc11a10a0ce24e92a6c1c4505cd723a9a3ce79af15c"
+ },
+ {
+  "file": "un.xml",
+  "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+  "accessed_utc": "2026-12-15T01:48:00Z",
+  "bytes": 2186460,
+  "sha256": "215aaccb226db6cf66905d7b30880da19a2acf4ebfa8dad2cd35fbb8746f7261"
+ },
+ {
+  "file": "gleif-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/549300W9JLPW15XIFM52",
+  "accessed_utc": "2026-12-15T01:48:00Z",
+  "bytes": 3086,
+  "sha256": "49361858a5f7a592c933567349fd862618e2230ece3d3ddf5e3bd93b86f40732"
+ },
+ {
+  "file": "gleif-direct.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/549300W9JLPW15XIFM52/direct-children?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T01:48:01Z",
+  "bytes": 80019,
+  "sha256": "e33db3f1a5df5d442ed9134da19d0c9bd3ba95fb1fe1357eae586d885ffca246"
+ },
+ {
+  "file": "gleif-ultimate.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/549300W9JLPW15XIFM52/ultimate-children?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T01:48:04Z",
+  "bytes": 107933,
+  "sha256": "d44ed4b3cedd8ba6170446dddd329f1326e9a5d4f71ae72ab306b8b2f326067e"
+ }
+]

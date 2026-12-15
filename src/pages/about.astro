@@ -1,0 +1,48 @@
+---
+/*
+  (This is a code comment, not an HTML one, because Astro copies HTML comments into the published page.)
+  OPEN QUESTIONS FOR THE OWNER (delete this comment when answered)
+  1. Roles sentence: "I was a teaching assistant for a graduate data science course" and "I've worked on websites, backends and data pipelines". Both come from the resume source. Keep, change or cut?
+  2. (Removed at the owner's request.)
+  3. Degrees: the bachelor's degree is described without the university, as decided. The master's (Michigan Technological University, December 2024) and the certificate (MIT ReACT) are named. Add years?
+  4. No city and no line about the work wanted, as decided. Say if that should change.
+  5. The sentence "The code is public" appears only once site.code is set in src/site.ts.
+  6. Languages: Dari and English. Add Persian as the name, or leave?
+*/
+import Layout from '../layouts/Layout.astro'
+import { codeUrl, site } from '../site'
+
+const code = codeUrl()
+const links = [...site.links, ...(code ? [{ label: 'Code for this site', href: code }] : [])]
+---
+
+<Layout title="About" description="Who I am, what this site holds, and how to reach me.">
+  <header class="page-head">
+    <h1>About</h1>
+    <p class="lede">I'm {site.name}. I work with public data on conflict, displacement, aid and sanctions. I also build small tools.</p>
+  </header>
+  <div class="column">
+    <div class="prose">
+      <h2>Background</h2>
+      <p>
+        I have a bachelor's degree in information technology, with a focus on software engineering, and a master's in data science from Michigan Technological University.
+        I also completed a certificate in computer and data science at MIT ReACT, where my team built the solar capstone on this site.
+        I've worked on websites, backends and data pipelines, and I was a teaching assistant for a graduate data science course. I speak Dari and English.
+      </p>
+      <h2>What this site is</h2>
+      <p>
+        Each data page starts from a public source, says what it covers, and ends with what the numbers support and what they don't.
+        The forecasting work is a working paper with its own archive record. The builds are things I made and still use or keep online.
+        Each data page has a check script that fails if a number in the text isn't in the computed results.
+        {code ? <>The <a href={code}>code is public</a>, so you can see how every number was made.</> : null}
+      </p>
+      <h2>Dates</h2>
+      <p>
+        Each page shows the period its data covers, when it was first published and the month it last changed.
+        Data pages were downloaded on 14 December 2026, US Central time.
+      </p>
+      <h2>Contact</h2>
+    </div>
+  </div>
+  <ul class="links">{links.map((l) => <li><a href={l.href}>{l.label === 'Email' ? l.href.slice(7) : l.label}</a></li>)}</ul>
+</Layout>

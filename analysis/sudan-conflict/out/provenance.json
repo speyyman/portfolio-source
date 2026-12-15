@@ -1,0 +1,46 @@
+[
+ {
+  "file": "ged261-csv.zip",
+  "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+  "accessed_utc": "2026-12-14T10:29:06Z",
+  "bytes": 39122522,
+  "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+ },
+ {
+  "file": "GEDEvent_v26_0_10.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+  "accessed_utc": "2026-12-14T10:29:08Z",
+  "bytes": 1963135,
+  "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+ },
+ {
+  "file": "GEDEvent_v26_01_26_09.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+  "accessed_utc": "2026-12-14T10:29:13Z",
+  "bytes": 13065779,
+  "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+ },
+ {
+  "file": "ucdp-candidate-codebook.pdf",
+  "url": "https://ucdp.uu.se/downloads/candidateged/ucdp-candidate-codebook1.5.pdf",
+  "accessed_utc": "2026-12-14T10:29:14Z",
+  "bytes": 739188,
+  "sha256": "0107eac75e0b0bf0c0c1f2146dd1818af8ec943e254471b73453f53a64384d33"
+ },
+ {
+  "file": "ged261.pdf",
+  "url": "https://ucdp.uu.se/downloads/ged/ged261.pdf",
+  "accessed_utc": "2026-12-14T10:29:16Z",
+  "bytes": 917038,
+  "sha256": "f767380ebbf365aec7586f98b6d100cafb69fb54010a908604d53bd9ad655972"
+ },
+ {
+  "file": "ne_50m_admin_0_countries.geojson",
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+  "licence": "Public domain (Natural Earth)",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "accessed_utc": "2026-12-15T18:22:20Z",
+  "bytes": 3083490,
+  "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb"
+ }
+]

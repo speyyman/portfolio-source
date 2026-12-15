@@ -1,0 +1,42 @@
+{
+ "accessed_utc": "2026-12-14T10:39:55+00:00",
+ "encoding": "utf-8",
+ "trailing_rows_skipped": 1,
+ "columns": 12,
+ "total_entries": 19635,
+ "distinct_tags": 72,
+ "tags_listed": 15,
+ "other_tags": 57,
+ "tag_memberships": 23452,
+ "memberships_minus_entries": 3817,
+ "entries_with_more_than_one_tag": 3074,
+ "tags_without_a_definition": [],
+ "largest_programme_names": [
+  {
+   "program": "Russia",
+   "entries": 6346,
+   "percent": 32.3
+  },
+  {
+   "program": "Iran",
+   "entries": 4173,
+   "percent": 21.3
+  },
+  {
+   "program": "Terrorism",
+   "entries": 3418,
+   "percent": 17.4
+  },
+  {
+   "program": "Narcotics",
+   "entries": 2186,
+   "percent": 11.1
+  },
+  {
+   "program": "Non-Proliferation",
+   "entries": 1228,
+   "percent": 6.3
+  }
+ ],
+ "unit_entries": 100
+}

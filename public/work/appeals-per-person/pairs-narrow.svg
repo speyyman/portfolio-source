@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 736" width="320" height="736" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Asked and reported per person targeted</title>
+<desc>Cuba: asked 12.4, reported 12.6. Malawi: asked 15.0, reported 6.1. Zambia: asked 27.7, reported 5.8. Philippines: asked 31.6, reported 45.8. Bangladesh: asked 37.8, reported 17.2. Pakistan: asked 45.1, reported 32.5. Zimbabwe: asked 46.7, reported 7.0. Viet Nam, storms: asked 62.0, reported 17.2. Mozamb., drought: asked 97.7, reported 7.9. Guatemala: asked 100.6, reported 25.2. Venezuela: asked 118.3, reported 23.9. Viet Nam, Yagi: asked 124.1, reported 14.5. Afghanistan: asked 143.9, reported 59.9. Mali: asked 163.8, reported 39.1. El Salvador: asked 164.2, reported 46.9. Cameroon: asked 171.1, reported 44.6. Colombia: asked 171.9, reported 48.6. Honduras: asked 173.8, reported 18.3. Central African R.: asked 183.9, reported 75.7. Sudan: asked 198.8, reported 79.5. Myanmar: asked 205.9, reported 35.5. Burkina Faso: asked 215.8, reported 72.9. Haiti: asked 230.4, reported 61.3. DR Congo: asked 231.0, reported 62.0. Yemen: asked 235.5, reported 66.7. Myanmar, quake: asked 242.9, reported 178.6. Nigeria: asked 254.0, reported 80.2. Chad: asked 265.6, reported 82.9. Niger: asked 282.8, reported 76.1. Mozamb., cyclones: asked 283.9, reported 38.8. Syria: asked 309.3, reported 132.7. Somalia: asked 311.0, reported 91.5. South Sudan: asked 314.6, reported 146.1. Mozambique: asked 320.9, reported 105.7. Ukraine: asked 437.7, reported 275.8. Palestinian terr.: asked 1339.5, reported 902.1. Values above 500 are drawn at 500.</desc>
+<circle cx="5.0" cy="9.0" r="4" style="fill:var(--neu)"/>
+<text x="14.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">asked</text>
+<circle cx="78.0" cy="9.0" r="4" style="fill:var(--rec)"/>
+<text x="87.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">reported</text>
+<line x1="134.0" y1="24.0" x2="134.0" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="134.0" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$0</text>
+<line x1="168.8" y1="24.0" x2="168.8" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="168.8" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$100</text>
+<line x1="203.6" y1="24.0" x2="203.6" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="203.6" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$200</text>
+<line x1="238.4" y1="24.0" x2="238.4" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="238.4" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$300</text>
+<line x1="273.2" y1="24.0" x2="273.2" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="273.2" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$400</text>
+<line x1="308.0" y1="24.0" x2="308.0" y2="714.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="308.0" y="728.0" text-anchor="middle" font-size="11" style="fill:var(--ink2)">$500</text>
+<text x="0.0" y="38.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Cuba</text>
+<line x1="138.4" y1="34.0" x2="138.3" y2="34.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="138.3" cy="34.0" r="4" style="fill:var(--neu)"/>
+<circle cx="138.4" cy="34.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="57.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Malawi</text>
+<line x1="136.1" y1="53.0" x2="139.2" y2="53.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="139.2" cy="53.0" r="4" style="fill:var(--neu)"/>
+<circle cx="136.1" cy="53.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="76.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Zambia</text>
+<line x1="136.0" y1="72.0" x2="143.6" y2="72.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="143.6" cy="72.0" r="4" style="fill:var(--neu)"/>
+<circle cx="136.0" cy="72.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="95.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Philippines</text>
+<line x1="149.9" y1="91.0" x2="145.0" y2="91.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="145.0" cy="91.0" r="4" style="fill:var(--neu)"/>
+<circle cx="149.9" cy="91.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="114.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Bangladesh</text>
+<line x1="140.0" y1="110.0" x2="147.2" y2="110.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="147.2" cy="110.0" r="4" style="fill:var(--neu)"/>
+<circle cx="140.0" cy="110.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="133.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Pakistan</text>
+<line x1="145.3" y1="129.0" x2="149.7" y2="129.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="149.7" cy="129.0" r="4" style="fill:var(--neu)"/>
+<circle cx="145.3" cy="129.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="152.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Zimbabwe</text>
+<line x1="136.4" y1="148.0" x2="150.3" y2="148.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="150.3" cy="148.0" r="4" style="fill:var(--neu)"/>
+<circle cx="136.4" cy="148.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="171.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Viet Nam, storms</text>
+<line x1="140.0" y1="167.0" x2="155.6" y2="167.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="155.6" cy="167.0" r="4" style="fill:var(--neu)"/>
+<circle cx="140.0" cy="167.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="190.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Mozamb., drought</text>
+<line x1="136.7" y1="186.0" x2="168.0" y2="186.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="168.0" cy="186.0" r="4" style="fill:var(--neu)"/>
+<circle cx="136.7" cy="186.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="209.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Guatemala</text>
+<line x1="142.8" y1="205.0" x2="169.0" y2="205.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="169.0" cy="205.0" r="4" style="fill:var(--neu)"/>
+<circle cx="142.8" cy="205.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="228.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Venezuela</text>
+<line x1="142.3" y1="224.0" x2="175.2" y2="224.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="175.2" cy="224.0" r="4" style="fill:var(--neu)"/>
+<circle cx="142.3" cy="224.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="247.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Viet Nam, Yagi</text>
+<line x1="139.0" y1="243.0" x2="177.2" y2="243.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="177.2" cy="243.0" r="4" style="fill:var(--neu)"/>
+<circle cx="139.0" cy="243.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="266.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Afghanistan</text>
+<line x1="154.8" y1="262.0" x2="184.1" y2="262.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="184.1" cy="262.0" r="4" style="fill:var(--neu)"/>
+<circle cx="154.8" cy="262.0" r="4" style="fill:var(--met)"/>
+<text x="0.0" y="285.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Mali</text>
+<line x1="147.6" y1="281.0" x2="191.0" y2="281.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="191.0" cy="281.0" r="4" style="fill:var(--neu)"/>
+<circle cx="147.6" cy="281.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="304.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">El Salvador</text>
+<line x1="150.3" y1="300.0" x2="191.1" y2="300.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="191.1" cy="300.0" r="4" style="fill:var(--neu)"/>
+<circle cx="150.3" cy="300.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="323.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Cameroon</text>
+<line x1="149.5" y1="319.0" x2="193.5" y2="319.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="193.5" cy="319.0" r="4" style="fill:var(--neu)"/>
+<circle cx="149.5" cy="319.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="342.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Colombia</text>
+<line x1="150.9" y1="338.0" x2="193.8" y2="338.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="193.8" cy="338.0" r="4" style="fill:var(--neu)"/>
+<circle cx="150.9" cy="338.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="361.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Honduras</text>
+<line x1="140.4" y1="357.0" x2="194.5" y2="357.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="194.5" cy="357.0" r="4" style="fill:var(--neu)"/>
+<circle cx="140.4" cy="357.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="380.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Central African R.</text>
+<line x1="160.3" y1="376.0" x2="198.0" y2="376.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="198.0" cy="376.0" r="4" style="fill:var(--neu)"/>
+<circle cx="160.3" cy="376.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="399.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Sudan</text>
+<line x1="161.7" y1="395.0" x2="203.2" y2="395.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="203.2" cy="395.0" r="4" style="fill:var(--neu)"/>
+<circle cx="161.7" cy="395.0" r="4" style="fill:var(--img)"/>
+<text x="0.0" y="418.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Myanmar</text>
+<line x1="146.4" y1="414.0" x2="205.7" y2="414.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="205.7" cy="414.0" r="4" style="fill:var(--neu)"/>
+<circle cx="146.4" cy="414.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="437.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Burkina Faso</text>
+<line x1="159.4" y1="433.0" x2="209.1" y2="433.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="209.1" cy="433.0" r="4" style="fill:var(--neu)"/>
+<circle cx="159.4" cy="433.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="456.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Haiti</text>
+<line x1="155.3" y1="452.0" x2="214.2" y2="452.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="214.2" cy="452.0" r="4" style="fill:var(--neu)"/>
+<circle cx="155.3" cy="452.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="475.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">DR Congo</text>
+<line x1="155.6" y1="471.0" x2="214.4" y2="471.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="214.4" cy="471.0" r="4" style="fill:var(--neu)"/>
+<circle cx="155.6" cy="471.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="494.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Yemen</text>
+<line x1="157.2" y1="490.0" x2="216.0" y2="490.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="216.0" cy="490.0" r="4" style="fill:var(--neu)"/>
+<circle cx="157.2" cy="490.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="513.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Myanmar, quake</text>
+<line x1="196.2" y1="509.0" x2="218.5" y2="509.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="218.5" cy="509.0" r="4" style="fill:var(--neu)"/>
+<circle cx="196.2" cy="509.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="532.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Nigeria</text>
+<line x1="161.9" y1="528.0" x2="222.4" y2="528.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="222.4" cy="528.0" r="4" style="fill:var(--neu)"/>
+<circle cx="161.9" cy="528.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="551.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Chad</text>
+<line x1="162.8" y1="547.0" x2="226.4" y2="547.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="226.4" cy="547.0" r="4" style="fill:var(--neu)"/>
+<circle cx="162.8" cy="547.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="570.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Niger</text>
+<line x1="160.5" y1="566.0" x2="232.4" y2="566.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="232.4" cy="566.0" r="4" style="fill:var(--neu)"/>
+<circle cx="160.5" cy="566.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="589.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Mozamb., cyclones</text>
+<line x1="147.5" y1="585.0" x2="232.8" y2="585.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="232.8" cy="585.0" r="4" style="fill:var(--neu)"/>
+<circle cx="147.5" cy="585.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="608.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Syria</text>
+<line x1="180.2" y1="604.0" x2="241.6" y2="604.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="241.6" cy="604.0" r="4" style="fill:var(--neu)"/>
+<circle cx="180.2" cy="604.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="627.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Somalia</text>
+<line x1="165.8" y1="623.0" x2="242.2" y2="623.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="242.2" cy="623.0" r="4" style="fill:var(--neu)"/>
+<circle cx="165.8" cy="623.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="646.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">South Sudan</text>
+<line x1="184.8" y1="642.0" x2="243.5" y2="642.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="243.5" cy="642.0" r="4" style="fill:var(--neu)"/>
+<circle cx="184.8" cy="642.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="665.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Mozambique</text>
+<line x1="170.8" y1="661.0" x2="245.7" y2="661.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="245.7" cy="661.0" r="4" style="fill:var(--neu)"/>
+<circle cx="170.8" cy="661.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="684.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Ukraine</text>
+<line x1="230.0" y1="680.0" x2="286.3" y2="680.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="286.3" cy="680.0" r="4" style="fill:var(--neu)"/>
+<circle cx="230.0" cy="680.0" r="4" style="fill:var(--rec)"/>
+<text x="0.0" y="703.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">Palestinian terr.</text>
+<line x1="308.0" y1="699.0" x2="308.0" y2="699.0" stroke-width="2" style="stroke:var(--rs)"/>
+<circle cx="308.0" cy="699.0" r="4" style="fill:var(--neu)"/>
+<circle cx="308.0" cy="699.0" r="4" style="fill:var(--rec)"/>
+</svg>

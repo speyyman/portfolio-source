@@ -1,0 +1,115 @@
+---
+import { render } from 'astro:content'
+import { existsSync } from 'node:fs'
+import Layout from '../layouts/Layout.astro'
+import { coverOf, coverStyle } from '../data/covers'
+import { getEntries, neighbours } from '../data/order'
+import { getPieces, pieceBase, type Work } from '../lib/content'
+import { site } from '../site'
+import Contents from './Contents.astro'
+import Film from './Film.astro'
+import Infobox from './Infobox.astro'
+import PieceBody from './PieceBody.astro'
+import See from './See.astro'
+
+interface Props {
+  entry: Work
+}
+const { entry } = Astro.props
+const d = entry.data
+const card = existsSync(`public/og/${entry.id}.png`) ? `/og/${entry.id}.png` : undefined
+const { Content, headings } = await render(entry)
+const all = await getEntries()
+const item = all.find((p) => p.slug === entry.id)!
+const cover = coverOf(entry.id)
+// The Sudan chart has a wide cut for the top of its own page.
+const art = cover.art === 'sudan' ? 'sudanwide' : cover.art
+const pieces = (await getPieces()).filter((p) => p.data.project === entry.id)
+const film = pieces.find((p) => p.data.video)
+// An essay with a page of its own leaves a card here, where the old #essay links land.
+const moved = pieces.find((p) => p.data.ownPage)
+// The stage takes #film; the first essay takes #essay, as old links expect.
+const anchor = (p: (typeof pieces)[number]) => {
+  if (p === film) return 'film-notes'
+  return pieces.find((x) => x.data.kind === p.data.kind) === p ? p.data.kind : p.id
+}
+const { prev, next, band } = neighbours(all, entry.id)
+const paper = d.citation
+const ld = paper
+  ? { '@type': 'ScholarlyArticle', headline: d.title, datePublished: d.date, version: paper.version, identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: paper.doi }, sameAs: `https://doi.org/${paper.doi}` }
+  : { '@type': 'CreativeWork', name: d.title }
+---
+
+<Layout title={d.title} description={d.description ?? d.summary} type="article" ld={ld} image={card}>
+  <Fragment slot="head">
+    {paper && <meta name="citation_title" content={paper.title} />}
+    {paper && <meta name="citation_author" content={site.name} />}
+    {paper && <meta name="citation_publication_date" content={d.date.replaceAll('-', '/')} />}
+    {paper && <meta name="citation_technical_report_institution" content="Independent researcher" />}
+    {paper && <meta name="citation_doi" content={paper.doi} />}
+    {paper && <meta name="citation_pdf_url" content={new URL(paper.pdf, Astro.site).href} />}
+  </Fragment>
+  <article class="entry">
+    <header class:list={['hero', `ink-${cover.ink}`]} style={coverStyle(cover)}>
+      <div class="wrap">
+        <p class="hero-meta">{d.kind} · {d.period ? `${d.period.label} ${d.period.value}` : d.date}</p>
+        <h1 class={`face-${cover.face}`}>{d.title}</h1>
+        {art && <img class="hero-art" src={`/covers/${art}.webp`} alt="" width="800" height="600" />}
+        {cover.caption && <p class="hero-meta">{cover.caption}</p>}
+      </div>
+    </header>
+    {
+      d.stats && (
+        <dl class="stats">
+          {d.stats.map((x) => (
+            <div>
+              <dt>{x.k}</dt>
+              <dd>{x.v}</dd>
+            </div>
+          ))}
+        </dl>
+      )
+    }
+    <div class="column">
+      <p class="lede">{d.summary}</p>
+      <Infobox item={item} />
+      <Contents headings={headings} body={entry.body} />
+      {
+        film && (
+          <div id="film">
+            <Film video={film.data.video!} title={film.data.title} n={1} />
+          </div>
+        )
+      }
+      <div class="prose">
+        <Content components={{ See }} />
+      </div>
+      {
+        pieces.map((p) =>
+          p.data.ownPage ? (
+            // The essay has its own page. This empty anchor keeps the old #essay links working: the script below follows them.
+            <span id={anchor(p)} data-moved={pieceBase(p)} />
+          ) : (
+            <section class="piece" id={anchor(p)}>
+              <p class="meta">{p.data.kind === 'film' ? 'Film' : 'Essay'}</p>
+              <h2>{p.data.title}</h2>
+              <p class="lede">{p.data.lede}</p>
+              <PieceBody piece={p} />
+            </section>
+          ),
+        )
+      }
+    </div>
+    <div class="wrap after">
+      {
+        (prev || next) && (
+          <nav class="neighbours" aria-label="Previous and next">
+            {prev ? <a href={prev.href}><span>← Previous</span>{prev.name}</a> : <a href={band!.href}><span>All in</span>{band!.title}</a>}
+            {next ? <a href={next.href}><span>Next →</span>{next.name}</a> : <a href={band!.href}><span>All in</span>{band!.title}</a>}
+          </nav>
+        )
+      }
+    </div>
+  </article>
+  {moved && <script is:inline set:html={`const h = location.hash; if (h === '#essay' || (/^#plate-\\d+$/.test(h) && !document.querySelector(h))) location.replace(${JSON.stringify(pieceBase(moved))} + (h === '#essay' ? '' : h))`} />}
+</Layout>

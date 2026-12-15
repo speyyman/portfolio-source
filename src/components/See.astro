@@ -1,0 +1,20 @@
+---
+// An inline cross-reference to another entry, for use in MDX: <See to="plate">the engine</See>
+import { getEntries } from '../data/order'
+
+interface Props {
+  to: string
+}
+const { to } = Astro.props
+const target = (await getEntries()).find((p) => p.slug === to)
+---
+
+{
+  target ? (
+    <a class="xref" href={target.href} title={target.entry.data.summary}>
+      <slot>{target.name}</slot>
+    </a>
+  ) : (
+    <slot />
+  )
+}

@@ -1,0 +1,1239 @@
+{
+ "AFG": {
+  "2019": {
+   "all": {
+    "recognized": 10126,
+    "other": 8890,
+    "rejected": 10846,
+    "closed": 20014,
+    "decided": 29862,
+    "rate": 63.7,
+    "status_rate": 33.9,
+    "low": 63.1,
+    "high": 64.2
+   },
+   "countries": {
+    "France": {
+     "recognized": 495,
+     "other": 4037,
+     "rejected": 3093,
+     "closed": 41,
+     "decided": 7625,
+     "rate": 59.4,
+     "status_rate": 6.5,
+     "low": 58.3,
+     "high": 60.5
+    },
+    "Greece": {
+     "recognized": 1692,
+     "other": 2257,
+     "rejected": 1462,
+     "closed": 3697,
+     "decided": 5411,
+     "rate": 73.0,
+     "status_rate": 31.3,
+     "low": 71.8,
+     "high": 74.1
+    },
+    "Türkiye": {
+     "recognized": 2387,
+     "other": 0,
+     "rejected": 2515,
+     "closed": 11224,
+     "decided": 4902,
+     "rate": 48.7,
+     "status_rate": 48.7,
+     "low": 47.3,
+     "high": 50.1
+    },
+    "India": {
+     "recognized": 1265,
+     "other": 0,
+     "rejected": 808,
+     "closed": 1220,
+     "decided": 2073,
+     "rate": 61.0,
+     "status_rate": 61.0,
+     "low": 58.9,
+     "high": 63.1
+    },
+    "Switzerland": {
+     "recognized": 374,
+     "other": 1374,
+     "rejected": 83,
+     "closed": 319,
+     "decided": 1831,
+     "rate": 95.5,
+     "status_rate": 20.4,
+     "low": 94.4,
+     "high": 96.3
+    },
+    "United Kingdom": {
+     "recognized": 993,
+     "other": 156,
+     "rejected": 517,
+     "closed": 195,
+     "decided": 1666,
+     "rate": 69.0,
+     "status_rate": 59.6,
+     "low": 66.7,
+     "high": 71.1
+    }
+   }
+  },
+  "2020": {
+   "all": {
+    "recognized": 12667,
+    "other": 13707,
+    "rejected": 17465,
+    "closed": 16016,
+    "decided": 43839,
+    "rate": 60.2,
+    "status_rate": 28.9,
+    "low": 59.7,
+    "high": 60.6
+   },
+   "countries": {
+    "Greece": {
+     "recognized": 4606,
+     "other": 6164,
+     "rejected": 5494,
+     "closed": 3647,
+     "decided": 16264,
+     "rate": 66.2,
+     "status_rate": 28.3,
+     "low": 65.5,
+     "high": 66.9
+    },
+    "Türkiye": {
+     "recognized": 3249,
+     "other": 0,
+     "rejected": 5348,
+     "closed": 8432,
+     "decided": 8597,
+     "rate": 37.8,
+     "status_rate": 37.8,
+     "low": 36.8,
+     "high": 38.8
+    },
+    "France": {
+     "recognized": 526,
+     "other": 4286,
+     "rejected": 2632,
+     "closed": 93,
+     "decided": 7444,
+     "rate": 64.6,
+     "status_rate": 7.1,
+     "low": 63.5,
+     "high": 65.7
+    },
+    "Switzerland": {
+     "recognized": 351,
+     "other": 1433,
+     "rejected": 90,
+     "closed": 248,
+     "decided": 1874,
+     "rate": 95.2,
+     "status_rate": 18.7,
+     "low": 94.1,
+     "high": 96.1
+    },
+    "Belgium": {
+     "recognized": 210,
+     "other": 365,
+     "rejected": 1155,
+     "closed": 0,
+     "decided": 1730,
+     "rate": 33.2,
+     "status_rate": 12.1,
+     "low": 31.1,
+     "high": 35.5
+    },
+    "India": {
+     "recognized": 981,
+     "other": 0,
+     "rejected": 427,
+     "closed": 921,
+     "decided": 1408,
+     "rate": 69.7,
+     "status_rate": 69.7,
+     "low": 67.2,
+     "high": 72.0
+    },
+    "Italy": {
+     "recognized": 107,
+     "other": 952,
+     "rejected": 72,
+     "closed": 27,
+     "decided": 1131,
+     "rate": 93.6,
+     "status_rate": 9.5,
+     "low": 92.1,
+     "high": 94.9
+    }
+   }
+  },
+  "2021": {
+   "all": {
+    "recognized": 26508,
+    "other": 17391,
+    "rejected": 12366,
+    "closed": 27740,
+    "decided": 56265,
+    "rate": 78.0,
+    "status_rate": 47.1,
+    "low": 77.7,
+    "high": 78.4
+   },
+   "countries": {
+    "France": {
+     "recognized": 4611,
+     "other": 7625,
+     "rejected": 4108,
+     "closed": 73,
+     "decided": 16344,
+     "rate": 74.9,
+     "status_rate": 28.2,
+     "low": 74.2,
+     "high": 75.5
+    },
+    "Greece": {
+     "recognized": 4235,
+     "other": 2766,
+     "rejected": 820,
+     "closed": 8165,
+     "decided": 7821,
+     "rate": 89.5,
+     "status_rate": 54.1,
+     "low": 88.8,
+     "high": 90.2
+    },
+    "Türkiye": {
+     "recognized": 4340,
+     "other": 0,
+     "rejected": 2828,
+     "closed": 6800,
+     "decided": 7168,
+     "rate": 60.5,
+     "status_rate": 60.5,
+     "low": 59.4,
+     "high": 61.7
+    },
+    "Germany": {
+     "recognized": 1409,
+     "other": 2233,
+     "rejected": 1413,
+     "closed": 3051,
+     "decided": 5055,
+     "rate": 72.0,
+     "status_rate": 27.9,
+     "low": 70.8,
+     "high": 73.3
+    },
+    "Italy": {
+     "recognized": 2046,
+     "other": 2130,
+     "rejected": 104,
+     "closed": 0,
+     "decided": 4280,
+     "rate": 97.6,
+     "status_rate": 47.8,
+     "low": 97.1,
+     "high": 98.0
+    },
+    "Netherlands": {
+     "recognized": 2344,
+     "other": 313,
+     "rejected": 82,
+     "closed": 118,
+     "decided": 2739,
+     "rate": 97.0,
+     "status_rate": 85.6,
+     "low": 96.3,
+     "high": 97.6
+    },
+    "Belgium": {
+     "recognized": 815,
+     "other": 355,
+     "rejected": 1190,
+     "closed": 0,
+     "decided": 2360,
+     "rate": 49.6,
+     "status_rate": 34.5,
+     "low": 47.6,
+     "high": 51.6
+    },
+    "Switzerland": {
+     "recognized": 446,
+     "other": 1524,
+     "rejected": 51,
+     "closed": 734,
+     "decided": 2021,
+     "rate": 97.5,
+     "status_rate": 22.1,
+     "low": 96.7,
+     "high": 98.1
+    },
+    "India": {
+     "recognized": 1570,
+     "other": 0,
+     "rejected": 175,
+     "closed": 417,
+     "decided": 1745,
+     "rate": 90.0,
+     "status_rate": 90.0,
+     "low": 88.5,
+     "high": 91.3
+    }
+   }
+  },
+  "2022": {
+   "all": {
+    "recognized": 53501,
+    "other": 24337,
+    "rejected": 11587,
+    "closed": 37042,
+    "decided": 89425,
+    "rate": 87.0,
+    "status_rate": 59.8,
+    "low": 86.8,
+    "high": 87.3
+   },
+   "countries": {
+    "Germany": {
+     "recognized": 7298,
+     "other": 19724,
+     "rejected": 146,
+     "closed": 6182,
+     "decided": 27168,
+     "rate": 99.5,
+     "status_rate": 26.9,
+     "low": 99.4,
+     "high": 99.5
+    },
+    "France": {
+     "recognized": 11610,
+     "other": 73,
+     "rejected": 5235,
+     "closed": 149,
+     "decided": 16918,
+     "rate": 69.1,
+     "status_rate": 68.6,
+     "low": 68.4,
+     "high": 69.7
+    },
+    "Türkiye": {
+     "recognized": 4916,
+     "other": 0,
+     "rejected": 2879,
+     "closed": 17732,
+     "decided": 7795,
+     "rate": 63.1,
+     "status_rate": 63.1,
+     "low": 62.0,
+     "high": 64.1
+    },
+    "Greece": {
+     "recognized": 6677,
+     "other": 5,
+     "rejected": 17,
+     "closed": 4942,
+     "decided": 6699,
+     "rate": 99.7,
+     "status_rate": 99.7,
+     "low": 99.6,
+     "high": 99.8
+    },
+    "Belgium": {
+     "recognized": 2456,
+     "other": 11,
+     "rejected": 2175,
+     "closed": 188,
+     "decided": 4642,
+     "rate": 53.1,
+     "status_rate": 52.9,
+     "low": 51.7,
+     "high": 54.6
+    },
+    "Italy": {
+     "recognized": 2716,
+     "other": 897,
+     "rejected": 182,
+     "closed": 15,
+     "decided": 3795,
+     "rate": 95.2,
+     "status_rate": 71.6,
+     "low": 94.5,
+     "high": 95.8
+    },
+    "Pakistan": {
+     "recognized": 3444,
+     "other": 0,
+     "rejected": 0,
+     "closed": 193,
+     "decided": 3444,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.9,
+     "high": 100.0
+    },
+    "Switzerland": {
+     "recognized": 573,
+     "other": 2780,
+     "rejected": 77,
+     "closed": 1309,
+     "decided": 3430,
+     "rate": 97.8,
+     "status_rate": 16.7,
+     "low": 97.2,
+     "high": 98.2
+    },
+    "Netherlands": {
+     "recognized": 2240,
+     "other": 21,
+     "rejected": 16,
+     "closed": 78,
+     "decided": 2277,
+     "rate": 99.3,
+     "status_rate": 98.4,
+     "low": 98.9,
+     "high": 99.6
+    },
+    "United Kingdom": {
+     "recognized": 2113,
+     "other": 14,
+     "rejected": 36,
+     "closed": 247,
+     "decided": 2163,
+     "rate": 98.3,
+     "status_rate": 97.7,
+     "low": 97.7,
+     "high": 98.8
+    },
+    "Tajikistan": {
+     "recognized": 2073,
+     "other": 0,
+     "rejected": 0,
+     "closed": 189,
+     "decided": 2073,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.8,
+     "high": 100.0
+    },
+    "India": {
+     "recognized": 1728,
+     "other": 0,
+     "rejected": 5,
+     "closed": 235,
+     "decided": 1733,
+     "rate": 99.7,
+     "status_rate": 99.7,
+     "low": 99.3,
+     "high": 99.9
+    },
+    "Spain": {
+     "recognized": 1499,
+     "other": 36,
+     "rejected": 20,
+     "closed": 17,
+     "decided": 1555,
+     "rate": 98.7,
+     "status_rate": 96.4,
+     "low": 98.0,
+     "high": 99.2
+    }
+   }
+  },
+  "2023": {
+   "all": {
+    "recognized": 68186,
+    "other": 23893,
+    "rejected": 16174,
+    "closed": 51342,
+    "decided": 108253,
+    "rate": 85.1,
+    "status_rate": 63.0,
+    "low": 84.8,
+    "high": 85.3
+   },
+   "countries": {
+    "Germany": {
+     "recognized": 15156,
+     "other": 16411,
+     "rejected": 441,
+     "closed": 9743,
+     "decided": 32008,
+     "rate": 98.6,
+     "status_rate": 47.4,
+     "low": 98.5,
+     "high": 98.7
+    },
+    "France": {
+     "recognized": 11880,
+     "other": 1616,
+     "rejected": 5985,
+     "closed": 136,
+     "decided": 19481,
+     "rate": 69.3,
+     "status_rate": 61.0,
+     "low": 68.6,
+     "high": 69.9
+    },
+    "Türkiye": {
+     "recognized": 5144,
+     "other": 0,
+     "rejected": 4826,
+     "closed": 30496,
+     "decided": 9970,
+     "rate": 51.6,
+     "status_rate": 51.6,
+     "low": 50.6,
+     "high": 52.6
+    },
+    "United Kingdom": {
+     "recognized": 9492,
+     "other": 5,
+     "rejected": 85,
+     "closed": 791,
+     "decided": 9582,
+     "rate": 99.1,
+     "status_rate": 99.1,
+     "low": 98.9,
+     "high": 99.3
+    },
+    "Belgium": {
+     "recognized": 2594,
+     "other": 0,
+     "rejected": 3740,
+     "closed": 171,
+     "decided": 6334,
+     "rate": 41.0,
+     "status_rate": 41.0,
+     "low": 39.7,
+     "high": 42.2
+    },
+    "Switzerland": {
+     "recognized": 1369,
+     "other": 4706,
+     "rejected": 37,
+     "closed": 1682,
+     "decided": 6112,
+     "rate": 99.4,
+     "status_rate": 22.4,
+     "low": 99.2,
+     "high": 99.6
+    },
+    "Greece": {
+     "recognized": 5763,
+     "other": 0,
+     "rejected": 33,
+     "closed": 2548,
+     "decided": 5796,
+     "rate": 99.4,
+     "status_rate": 99.4,
+     "low": 99.2,
+     "high": 99.6
+    },
+    "Pakistan": {
+     "recognized": 4215,
+     "other": 0,
+     "rejected": 0,
+     "closed": 229,
+     "decided": 4215,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.9,
+     "high": 100.0
+    },
+    "Australia": {
+     "recognized": 2426,
+     "other": 0,
+     "rejected": 14,
+     "closed": 2024,
+     "decided": 2440,
+     "rate": 99.4,
+     "status_rate": 99.4,
+     "low": 99.0,
+     "high": 99.7
+    },
+    "India": {
+     "recognized": 1737,
+     "other": 0,
+     "rejected": 0,
+     "closed": 1088,
+     "decided": 1737,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.8,
+     "high": 100.0
+    },
+    "Italy": {
+     "recognized": 941,
+     "other": 610,
+     "rejected": 101,
+     "closed": 207,
+     "decided": 1652,
+     "rate": 93.9,
+     "status_rate": 57.0,
+     "low": 92.6,
+     "high": 94.9
+    },
+    "Spain": {
+     "recognized": 996,
+     "other": 124,
+     "rejected": 163,
+     "closed": 24,
+     "decided": 1283,
+     "rate": 87.3,
+     "status_rate": 77.6,
+     "low": 85.4,
+     "high": 89.0
+    }
+   }
+  },
+  "2024": {
+   "all": {
+    "recognized": 63187,
+    "other": 23572,
+    "rejected": 15648,
+    "closed": 14813,
+    "decided": 102407,
+    "rate": 84.7,
+    "status_rate": 61.7,
+    "low": 84.5,
+    "high": 84.9
+   },
+   "countries": {
+    "Germany": {
+     "recognized": 13742,
+     "other": 16641,
+     "rejected": 2274,
+     "closed": 7607,
+     "decided": 32657,
+     "rate": 93.0,
+     "status_rate": 42.1,
+     "low": 92.8,
+     "high": 93.3
+    },
+    "France": {
+     "recognized": 10320,
+     "other": 1857,
+     "rejected": 5815,
+     "closed": 182,
+     "decided": 17992,
+     "rate": 67.7,
+     "status_rate": 57.4,
+     "low": 67.0,
+     "high": 68.4
+    },
+    "Greece": {
+     "recognized": 13642,
+     "other": 0,
+     "rejected": 44,
+     "closed": 1156,
+     "decided": 13686,
+     "rate": 99.7,
+     "status_rate": 99.7,
+     "low": 99.6,
+     "high": 99.8
+    },
+    "Switzerland": {
+     "recognized": 5679,
+     "other": 3625,
+     "rejected": 71,
+     "closed": 2101,
+     "decided": 9375,
+     "rate": 99.2,
+     "status_rate": 60.6,
+     "low": 99.0,
+     "high": 99.4
+    },
+    "United Kingdom": {
+     "recognized": 3938,
+     "other": 179,
+     "rejected": 2858,
+     "closed": 410,
+     "decided": 6975,
+     "rate": 59.0,
+     "status_rate": 56.5,
+     "low": 57.9,
+     "high": 60.2
+    },
+    "Belgium": {
+     "recognized": 1945,
+     "other": 0,
+     "rejected": 2945,
+     "closed": 97,
+     "decided": 4890,
+     "rate": 39.8,
+     "status_rate": 39.8,
+     "low": 38.4,
+     "high": 41.2
+    },
+    "Tajikistan": {
+     "recognized": 3611,
+     "other": 0,
+     "rejected": 0,
+     "closed": 49,
+     "decided": 3611,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.9,
+     "high": 100.0
+    },
+    "Pakistan": {
+     "recognized": 2895,
+     "other": 0,
+     "rejected": 0,
+     "closed": 497,
+     "decided": 2895,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.9,
+     "high": 100.0
+    },
+    "Canada": {
+     "recognized": 1900,
+     "other": 0,
+     "rejected": 43,
+     "closed": 70,
+     "decided": 1943,
+     "rate": 97.8,
+     "status_rate": 97.8,
+     "low": 97.0,
+     "high": 98.4
+    },
+    "Italy": {
+     "recognized": 851,
+     "other": 772,
+     "rejected": 200,
+     "closed": 151,
+     "decided": 1823,
+     "rate": 89.0,
+     "status_rate": 46.7,
+     "low": 87.5,
+     "high": 90.4
+    },
+    "Ireland": {
+     "recognized": 671,
+     "other": 51,
+     "rejected": 437,
+     "closed": 134,
+     "decided": 1159,
+     "rate": 62.3,
+     "status_rate": 57.9,
+     "low": 59.5,
+     "high": 65.0
+    },
+    "Spain": {
+     "recognized": 724,
+     "other": 72,
+     "rejected": 251,
+     "closed": 17,
+     "decided": 1047,
+     "rate": 76.0,
+     "status_rate": 69.1,
+     "low": 73.3,
+     "high": 78.5
+    },
+    "India": {
+     "recognized": 1000,
+     "other": 0,
+     "rejected": 0,
+     "closed": 272,
+     "decided": 1000,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.6,
+     "high": 100.0
+    }
+   }
+  },
+  "2025": {
+   "all": {
+    "recognized": 64609,
+    "other": 10029,
+    "rejected": 31150,
+    "closed": 31232,
+    "decided": 105788,
+    "rate": 70.6,
+    "status_rate": 61.1,
+    "low": 70.3,
+    "high": 70.8
+   },
+   "countries": {
+    "Germany": {
+     "recognized": 23137,
+     "other": 6051,
+     "rejected": 15201,
+     "closed": 8780,
+     "decided": 44389,
+     "rate": 65.8,
+     "status_rate": 52.1,
+     "low": 65.3,
+     "high": 66.2
+    },
+    "Greece": {
+     "recognized": 15585,
+     "other": 0,
+     "rejected": 416,
+     "closed": 908,
+     "decided": 16001,
+     "rate": 97.4,
+     "status_rate": 97.4,
+     "low": 97.1,
+     "high": 97.6
+    },
+    "France": {
+     "recognized": 9312,
+     "other": 503,
+     "rejected": 4097,
+     "closed": 88,
+     "decided": 13912,
+     "rate": 70.6,
+     "status_rate": 66.9,
+     "low": 69.8,
+     "high": 71.3
+    },
+    "United Kingdom": {
+     "recognized": 4322,
+     "other": 226,
+     "rejected": 7327,
+     "closed": 1033,
+     "decided": 11875,
+     "rate": 38.3,
+     "status_rate": 36.4,
+     "low": 37.4,
+     "high": 39.2
+    },
+    "Switzerland": {
+     "recognized": 2844,
+     "other": 1875,
+     "rejected": 260,
+     "closed": 1900,
+     "decided": 4979,
+     "rate": 94.8,
+     "status_rate": 57.1,
+     "low": 94.1,
+     "high": 95.4
+    },
+    "Belgium": {
+     "recognized": 1437,
+     "other": 0,
+     "rejected": 1820,
+     "closed": 63,
+     "decided": 3257,
+     "rate": 44.1,
+     "status_rate": 44.1,
+     "low": 42.4,
+     "high": 45.8
+    },
+    "Pakistan": {
+     "recognized": 1830,
+     "other": 0,
+     "rejected": 0,
+     "closed": 13327,
+     "decided": 1830,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.8,
+     "high": 100.0
+    },
+    "Italy": {
+     "recognized": 528,
+     "other": 864,
+     "rejected": 260,
+     "closed": 5,
+     "decided": 1652,
+     "rate": 84.3,
+     "status_rate": 32.0,
+     "low": 82.4,
+     "high": 85.9
+    },
+    "Canada": {
+     "recognized": 1369,
+     "other": 0,
+     "rejected": 52,
+     "closed": 44,
+     "decided": 1421,
+     "rate": 96.3,
+     "status_rate": 96.3,
+     "low": 95.2,
+     "high": 97.2
+    },
+    "Spain": {
+     "recognized": 743,
+     "other": 74,
+     "rejected": 491,
+     "closed": 88,
+     "decided": 1308,
+     "rate": 62.5,
+     "status_rate": 56.8,
+     "low": 59.8,
+     "high": 65.0
+    }
+   }
+  }
+ },
+ "SDN": {
+  "2019": {
+   "all": {
+    "recognized": 9395,
+    "other": 273,
+    "rejected": 2780,
+    "closed": 4955,
+    "decided": 12448,
+    "rate": 77.7,
+    "status_rate": 75.5,
+    "low": 76.9,
+    "high": 78.4
+   },
+   "countries": {
+    "France": {
+     "recognized": 2397,
+     "other": 199,
+     "rejected": 1359,
+     "closed": 28,
+     "decided": 3955,
+     "rate": 65.6,
+     "status_rate": 60.6,
+     "low": 64.1,
+     "high": 67.1
+    },
+    "Egypt": {
+     "recognized": 2576,
+     "other": 0,
+     "rejected": 688,
+     "closed": 2444,
+     "decided": 3264,
+     "rate": 78.9,
+     "status_rate": 78.9,
+     "low": 77.5,
+     "high": 80.3
+    },
+    "United Kingdom": {
+     "recognized": 1625,
+     "other": 18,
+     "rejected": 144,
+     "closed": 160,
+     "decided": 1787,
+     "rate": 91.9,
+     "status_rate": 90.9,
+     "low": 90.6,
+     "high": 93.1
+    }
+   }
+  },
+  "2020": {
+   "all": {
+    "recognized": 8729,
+    "other": 116,
+    "rejected": 3907,
+    "closed": 3064,
+    "decided": 12752,
+    "rate": 69.4,
+    "status_rate": 68.5,
+    "low": 68.6,
+    "high": 70.2
+   },
+   "countries": {
+    "Egypt": {
+     "recognized": 3726,
+     "other": 0,
+     "rejected": 1991,
+     "closed": 344,
+     "decided": 5717,
+     "rate": 65.2,
+     "status_rate": 65.2,
+     "low": 63.9,
+     "high": 66.4
+    },
+    "France": {
+     "recognized": 944,
+     "other": 60,
+     "rejected": 737,
+     "closed": 20,
+     "decided": 1741,
+     "rate": 57.7,
+     "status_rate": 54.2,
+     "low": 55.3,
+     "high": 60.0
+    }
+   }
+  },
+  "2021": {
+   "all": {
+    "recognized": 5332,
+    "other": 324,
+    "rejected": 3288,
+    "closed": 8033,
+    "decided": 8944,
+    "rate": 63.2,
+    "status_rate": 59.6,
+    "low": 62.2,
+    "high": 64.2
+   },
+   "countries": {
+    "France": {
+     "recognized": 968,
+     "other": 155,
+     "rejected": 1399,
+     "closed": 34,
+     "decided": 2522,
+     "rate": 44.5,
+     "status_rate": 38.4,
+     "low": 42.6,
+     "high": 46.5
+    },
+    "Egypt": {
+     "recognized": 932,
+     "other": 0,
+     "rejected": 1048,
+     "closed": 928,
+     "decided": 1980,
+     "rate": 47.1,
+     "status_rate": 47.1,
+     "low": 44.9,
+     "high": 49.3
+    }
+   }
+  },
+  "2022": {
+   "all": {
+    "recognized": 6341,
+    "other": 832,
+    "rejected": 4853,
+    "closed": 15003,
+    "decided": 12026,
+    "rate": 59.6,
+    "status_rate": 52.7,
+    "low": 58.8,
+    "high": 60.5
+   },
+   "countries": {
+    "Egypt": {
+     "recognized": 957,
+     "other": 0,
+     "rejected": 2318,
+     "closed": 6247,
+     "decided": 3275,
+     "rate": 29.2,
+     "status_rate": 29.2,
+     "low": 27.7,
+     "high": 30.8
+    },
+    "France": {
+     "recognized": 517,
+     "other": 417,
+     "rejected": 1359,
+     "closed": 15,
+     "decided": 2293,
+     "rate": 40.7,
+     "status_rate": 22.5,
+     "low": 38.7,
+     "high": 42.8
+    },
+    "United Kingdom": {
+     "recognized": 996,
+     "other": 5,
+     "rejected": 202,
+     "closed": 31,
+     "decided": 1203,
+     "rate": 83.2,
+     "status_rate": 82.8,
+     "low": 81.0,
+     "high": 85.2
+    },
+    "Kenya": {
+     "recognized": 1154,
+     "other": 0,
+     "rejected": 0,
+     "closed": 69,
+     "decided": 1154,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.7,
+     "high": 100.0
+    }
+   }
+  },
+  "2023": {
+   "all": {
+    "recognized": 11386,
+    "other": 1930,
+    "rejected": 1934,
+    "closed": 11404,
+    "decided": 15250,
+    "rate": 87.3,
+    "status_rate": 74.7,
+    "low": 86.8,
+    "high": 87.8
+   },
+   "countries": {
+    "United Kingdom": {
+     "recognized": 3784,
+     "other": 658,
+     "rejected": 105,
+     "closed": 122,
+     "decided": 4547,
+     "rate": 97.7,
+     "status_rate": 83.2,
+     "low": 97.2,
+     "high": 98.1
+    },
+    "France": {
+     "recognized": 611,
+     "other": 551,
+     "rejected": 811,
+     "closed": 47,
+     "decided": 1973,
+     "rate": 58.9,
+     "status_rate": 31.0,
+     "low": 56.7,
+     "high": 61.0
+    },
+    "Egypt": {
+     "recognized": 1352,
+     "other": 0,
+     "rejected": 416,
+     "closed": 1985,
+     "decided": 1768,
+     "rate": 76.5,
+     "status_rate": 76.5,
+     "low": 74.4,
+     "high": 78.4
+    },
+    "Uganda": {
+     "recognized": 1583,
+     "other": 0,
+     "rejected": 5,
+     "closed": 0,
+     "decided": 1588,
+     "rate": 99.7,
+     "status_rate": 99.7,
+     "low": 99.3,
+     "high": 99.9
+    }
+   }
+  },
+  "2024": {
+   "all": {
+    "recognized": 12651,
+    "other": 3321,
+    "rejected": 1527,
+    "closed": 18405,
+    "decided": 17499,
+    "rate": 91.3,
+    "status_rate": 72.3,
+    "low": 90.8,
+    "high": 91.7
+   },
+   "countries": {
+    "United Kingdom": {
+     "recognized": 3110,
+     "other": 820,
+     "rejected": 38,
+     "closed": 96,
+     "decided": 3968,
+     "rate": 99.0,
+     "status_rate": 78.4,
+     "low": 98.7,
+     "high": 99.3
+    },
+    "France": {
+     "recognized": 941,
+     "other": 1294,
+     "rejected": 1257,
+     "closed": 35,
+     "decided": 3492,
+     "rate": 64.0,
+     "status_rate": 26.9,
+     "low": 62.4,
+     "high": 65.6
+    },
+    "Egypt": {
+     "recognized": 2556,
+     "other": 0,
+     "rejected": 16,
+     "closed": 9357,
+     "decided": 2572,
+     "rate": 99.4,
+     "status_rate": 99.4,
+     "low": 99.0,
+     "high": 99.6
+    },
+    "Kenya": {
+     "recognized": 1262,
+     "other": 0,
+     "rejected": 0,
+     "closed": 10,
+     "decided": 1262,
+     "rate": 100.0,
+     "status_rate": 100.0,
+     "low": 99.7,
+     "high": 100.0
+    }
+   }
+  },
+  "2025": {
+   "all": {
+    "recognized": 23154,
+    "other": 4160,
+    "rejected": 2973,
+    "closed": 35850,
+    "decided": 30287,
+    "rate": 90.2,
+    "status_rate": 76.4,
+    "low": 89.8,
+    "high": 90.5
+   },
+   "countries": {
+    "Egypt": {
+     "recognized": 9212,
+     "other": 0,
+     "rejected": 28,
+     "closed": 30918,
+     "decided": 9240,
+     "rate": 99.7,
+     "status_rate": 99.7,
+     "low": 99.6,
+     "high": 99.8
+    },
+    "United Kingdom": {
+     "recognized": 5999,
+     "other": 1030,
+     "rejected": 394,
+     "closed": 236,
+     "decided": 7423,
+     "rate": 94.7,
+     "status_rate": 80.8,
+     "low": 94.2,
+     "high": 95.2
+    },
+    "France": {
+     "recognized": 1192,
+     "other": 1666,
+     "rejected": 2267,
+     "closed": 197,
+     "decided": 5125,
+     "rate": 55.8,
+     "status_rate": 23.3,
+     "low": 54.4,
+     "high": 57.1
+    },
+    "Greece": {
+     "recognized": 1930,
+     "other": 315,
+     "rejected": 79,
+     "closed": 37,
+     "decided": 2324,
+     "rate": 96.6,
+     "status_rate": 83.0,
+     "low": 95.8,
+     "high": 97.3
+    }
+   }
+  }
+ }
+}

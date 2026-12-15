@@ -1,0 +1,70 @@
+{
+ "lists": {
+  "OFAC SDN": {
+   "entities": 10146,
+   "names": 21527
+  },
+  "UK": {
+   "entities": 1702,
+   "names": 4723
+  },
+  "UN": {
+   "entities": 275,
+   "names": 879
+  },
+  "EU": {
+   "entities": 1850,
+   "names": 14537
+  }
+ },
+ "names_total": 41663,
+ "companies_screened": 41,
+ "subsidiaries": 40,
+ "direct": 29,
+ "registrations": {
+  "LAPSED": 31,
+  "ISSUED": 9
+ },
+ "countries": {
+  "US": 4,
+  "GB": 3,
+  "SE": 3,
+  "DE": 2,
+  "ES": 2,
+  "NL": 2,
+  "ZA": 2,
+  "AU": 1,
+  "BG": 1,
+  "CH": 1,
+  "CZ": 1,
+  "DK": 1,
+  "EE": 1,
+  "FI": 1,
+  "GR": 1,
+  "HK": 1,
+  "HU": 1,
+  "IE": 1,
+  "IL": 1,
+  "IN": 1,
+  "IT": 1,
+  "JP": 1,
+  "LT": 1,
+  "NO": 1,
+  "PL": 1,
+  "RO": 1,
+  "RU": 1,
+  "SG": 1,
+  "TH": 1
+ },
+ "country_count": 29,
+ "with_exact": 0,
+ "with_review": 0,
+ "sweep_words": [
+  "ericsson",
+  "vonage",
+  "iconectiv"
+ ],
+ "sweep_hits": [],
+ "uk_with_un_reference": 270,
+ "uk_un_reference_found_in_un": 268
+}

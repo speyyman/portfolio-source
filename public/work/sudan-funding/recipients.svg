@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 172" width="320" height="172" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>First recipients of money reported to Sudan's 2025 plan</title>
+<desc>UN agencies: 65.3% (1086.3 million dollars). International NGOs: 19.4% (322.2 million dollars). Pooled fund: 10.2% (169.3 million dollars). National NGOs: 0.5% (7.6 million dollars). Local NGOs: 0.3% (5.0 million dollars). All others: 4.4% (73.7 million dollars).</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">First recipient of the money</text>
+<text x="0.0" y="40.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">UN agencies</text>
+<rect x="126.0" y="30.0" width="88.8" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="41.0" text-anchor="end" font-size="13" style="fill:var(--ink)">65.3%</text>
+<text x="0.0" y="64.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">International NGOs</text>
+<rect x="126.0" y="54.0" width="26.4" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="65.0" text-anchor="end" font-size="13" style="fill:var(--ink)">19.4%</text>
+<text x="0.0" y="88.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">Pooled fund</text>
+<rect x="126.0" y="78.0" width="13.9" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="89.0" text-anchor="end" font-size="13" style="fill:var(--ink)">10.2%</text>
+<text x="0.0" y="112.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">National NGOs</text>
+<rect x="126.0" y="102.0" width="1.0" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="113.0" text-anchor="end" font-size="13" style="fill:var(--ink)">0.5%</text>
+<text x="0.0" y="136.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">Local NGOs</text>
+<rect x="126.0" y="126.0" width="1.0" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="137.0" text-anchor="end" font-size="13" style="fill:var(--ink)">0.3%</text>
+<text x="0.0" y="160.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">All others</text>
+<rect x="126.0" y="150.0" width="6.0" height="13.0" style="fill:var(--rec)"/>
+<text x="320.0" y="161.0" text-anchor="end" font-size="13" style="fill:var(--ink)">4.4%</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 172" width="320" height="172" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Listed companies found again from the register's names</title>
+<desc>Of 177 listed companies, the legal name gave 54 exact matches and 122 misses. All names gave 161 exact matches and 15 misses.</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Register's legal name only</text>
+<text x="0.0" y="33.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">exact match</text>
+<rect x="130.0" y="24.0" width="42.7" height="11.0" style="fill:var(--rec)"/>
+<text x="320.0" y="33.0" text-anchor="end" font-size="12" style="fill:var(--ink)">54</text>
+<text x="0.0" y="51.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">held for review</text>
+<rect x="130.0" y="42.0" width="1.0" height="11.0" style="fill:var(--met)"/>
+<text x="320.0" y="51.0" text-anchor="end" font-size="12" style="fill:var(--ink)">1</text>
+<text x="0.0" y="69.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">missed</text>
+<rect x="130.0" y="60.0" width="96.5" height="11.0" style="fill:var(--img)"/>
+<text x="320.0" y="69.0" text-anchor="end" font-size="12" style="fill:var(--ink)">122</text>
+<text x="0.0" y="106.0" text-anchor="start" font-size="13" style="fill:var(--ink)">With the other names it holds</text>
+<text x="0.0" y="125.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">exact match</text>
+<rect x="130.0" y="116.0" width="127.3" height="11.0" style="fill:var(--rec)"/>
+<text x="320.0" y="125.0" text-anchor="end" font-size="12" style="fill:var(--ink)">161</text>
+<text x="0.0" y="143.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">held for review</text>
+<rect x="130.0" y="134.0" width="1.0" height="11.0" style="fill:var(--met)"/>
+<text x="320.0" y="143.0" text-anchor="end" font-size="12" style="fill:var(--ink)">1</text>
+<text x="0.0" y="161.0" text-anchor="start" font-size="12" style="fill:var(--ink2)">missed</text>
+<rect x="130.0" y="152.0" width="11.9" height="11.0" style="fill:var(--img)"/>
+<text x="320.0" y="161.0" text-anchor="end" font-size="12" style="fill:var(--ink)">15</text>
+</svg>

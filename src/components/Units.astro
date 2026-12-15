@@ -1,0 +1,26 @@
+---
+// Isotype rows: one square per unit, never scaled, ten to a line. The exact number ends each row.
+interface Props {
+  rows: { label: string; units: { colour: string; outline?: boolean }[] }[]
+}
+const { rows } = Astro.props
+---
+
+<div class="units" aria-hidden="true">
+  {
+    rows.map((r, i) => (
+      <div class="unit-row" style={`animation-delay:${i * 40}ms`}>
+        <span class="unit-label">{r.label}</span>
+        <span class="unit-squares">
+          {r.units.map((u) => <span class:list={['unit', { outline: u.outline }]} style={`--c:${u.colour}`} />)}
+        </span>
+        <span class="unit-count">{r.units.length}</span>
+      </div>
+    ))
+  }
+</div>
+<table class="sr-only">
+  <tbody>
+    {rows.map((r) => <tr><th scope="row">{r.label}</th><td>{r.units.length}</td></tr>)}
+  </tbody>
+</table>

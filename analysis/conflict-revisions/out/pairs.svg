@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 412" width="320" height="412" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Deaths recorded in 2025, first count and final count</title>
+<desc>Ukraine: 83663 then 90345. Sudan: 13657 then 75174. Israel: 14590 then 14563. DR Congo: 8723 then 9172. Mexico: 4551 then 7904. Nigeria: 7696 then 4158. Syria: 6240 then 3449. Ethiopia: 3952 then 5458. Burkina Faso: 4176 then 4441. Russia: 3489 then 4433. Somalia: 3597 then 3872. Pakistan: 3717 then 3331.</desc>
+<rect x="0.0" y="4.0" width="10.0" height="10.0" style="fill:var(--neu)"/>
+<text x="16.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">first count</text>
+<rect x="120.0" y="4.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="136.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">final count</text>
+<text x="0.0" y="42.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Ukraine</text>
+<rect x="96.0" y="28.0" width="153.7" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="37.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">83,663</text>
+<rect x="96.0" y="40.0" width="166.0" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="49.0" text-anchor="end" font-size="11" style="fill:var(--ink)">90,345</text>
+<text x="0.0" y="74.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Sudan</text>
+<rect x="96.0" y="60.0" width="25.1" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="69.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">13,657</text>
+<rect x="96.0" y="72.0" width="138.1" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="81.0" text-anchor="end" font-size="11" style="fill:var(--ink)">75,174</text>
+<text x="0.0" y="106.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Israel</text>
+<rect x="96.0" y="92.0" width="26.8" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="101.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">14,590</text>
+<rect x="96.0" y="104.0" width="26.8" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="113.0" text-anchor="end" font-size="11" style="fill:var(--ink)">14,563</text>
+<text x="0.0" y="138.0" text-anchor="start" font-size="12" style="fill:var(--ink)">DR Congo</text>
+<rect x="96.0" y="124.0" width="16.0" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="133.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">8,723</text>
+<rect x="96.0" y="136.0" width="16.9" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="145.0" text-anchor="end" font-size="11" style="fill:var(--ink)">9,172</text>
+<text x="0.0" y="170.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Mexico</text>
+<rect x="96.0" y="156.0" width="8.4" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="165.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">4,551</text>
+<rect x="96.0" y="168.0" width="14.5" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="177.0" text-anchor="end" font-size="11" style="fill:var(--ink)">7,904</text>
+<text x="0.0" y="202.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Nigeria</text>
+<rect x="96.0" y="188.0" width="14.1" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="197.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">7,696</text>
+<rect x="96.0" y="200.0" width="7.6" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="209.0" text-anchor="end" font-size="11" style="fill:var(--ink)">4,158</text>
+<text x="0.0" y="234.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Syria</text>
+<rect x="96.0" y="220.0" width="11.5" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="229.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">6,240</text>
+<rect x="96.0" y="232.0" width="6.3" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="241.0" text-anchor="end" font-size="11" style="fill:var(--ink)">3,449</text>
+<text x="0.0" y="266.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Ethiopia</text>
+<rect x="96.0" y="252.0" width="7.3" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="261.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">3,952</text>
+<rect x="96.0" y="264.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="273.0" text-anchor="end" font-size="11" style="fill:var(--ink)">5,458</text>
+<text x="0.0" y="298.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Burkina Faso</text>
+<rect x="96.0" y="284.0" width="7.7" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="293.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">4,176</text>
+<rect x="96.0" y="296.0" width="8.2" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="305.0" text-anchor="end" font-size="11" style="fill:var(--ink)">4,441</text>
+<text x="0.0" y="330.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Russia</text>
+<rect x="96.0" y="316.0" width="6.4" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="325.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">3,489</text>
+<rect x="96.0" y="328.0" width="8.1" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="337.0" text-anchor="end" font-size="11" style="fill:var(--ink)">4,433</text>
+<text x="0.0" y="362.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Somalia</text>
+<rect x="96.0" y="348.0" width="6.6" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="357.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">3,597</text>
+<rect x="96.0" y="360.0" width="7.1" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="369.0" text-anchor="end" font-size="11" style="fill:var(--ink)">3,872</text>
+<text x="0.0" y="394.0" text-anchor="start" font-size="12" style="fill:var(--ink)">Pakistan</text>
+<rect x="96.0" y="380.0" width="6.8" height="10.0" style="fill:var(--neu)"/>
+<text x="320.0" y="389.0" text-anchor="end" font-size="11" style="fill:var(--ink2)">3,717</text>
+<rect x="96.0" y="392.0" width="6.1" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="401.0" text-anchor="end" font-size="11" style="fill:var(--ink)">3,331</text>
+</svg>

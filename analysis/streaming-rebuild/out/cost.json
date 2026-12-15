@@ -1,0 +1,30 @@
+{
+  "assumptions": {
+    "song_seconds": 240,
+    "hours_per_day": 1,
+    "days": 30,
+    "afn_per_gb": 95,
+    "mb_per_gb": 1000
+  },
+  "quoted": {
+    "median_mobile_mbps": 8.13,
+    "five_gb_plan_percent_of_income": 18.3
+  },
+  "rates": {
+    "128": {
+      "mb_per_song": 3.8,
+      "mb_per_hour": 58,
+      "hours_per_gb": 17,
+      "afn_per_month": 164,
+      "mbps_needed": 0.13
+    },
+    "320": {
+      "mb_per_song": 9.6,
+      "mb_per_hour": 144,
+      "hours_per_gb": 7,
+      "afn_per_month": 410,
+      "mbps_needed": 0.32
+    }
+  },
+  "low_rate_share_of_data_percent": 40
+}

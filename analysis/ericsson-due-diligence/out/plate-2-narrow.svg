@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 292" width="320" height="292" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Cash and cash equivalents at year end (SEK bn)</title>
+<desc>SEK billion. 2015: 40.2. 2016: 37.0. 2017: 35.9. 2018: 38.4. 2019: 45.1. 2020: 43.6. 2021: 54.0. 2022: 38.3. 2023: 35.2. 2024: 43.9. 2025: 43.9.</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">SEK bn at 31 December</text>
+<text x="0.0" y="40.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2015</text>
+<rect x="44.0" y="29.0" width="154.1" height="14.0" style="fill:var(--rec)"/>
+<text x="206.1" y="40.0" text-anchor="start" font-size="13" style="fill:var(--ink)">40.2</text>
+<text x="0.0" y="64.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2016</text>
+<rect x="44.0" y="53.0" width="141.8" height="14.0" style="fill:var(--rec)"/>
+<text x="193.8" y="64.0" text-anchor="start" font-size="13" style="fill:var(--ink)">37.0</text>
+<text x="0.0" y="88.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2017</text>
+<rect x="44.0" y="77.0" width="137.6" height="14.0" style="fill:var(--rec)"/>
+<text x="189.6" y="88.0" text-anchor="start" font-size="13" style="fill:var(--ink)">35.9</text>
+<text x="0.0" y="112.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2018</text>
+<rect x="44.0" y="101.0" width="147.2" height="14.0" style="fill:var(--rec)"/>
+<text x="199.2" y="112.0" text-anchor="start" font-size="13" style="fill:var(--ink)">38.4</text>
+<text x="0.0" y="136.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2019</text>
+<rect x="44.0" y="125.0" width="172.9" height="14.0" style="fill:var(--rec)"/>
+<text x="224.9" y="136.0" text-anchor="start" font-size="13" style="fill:var(--ink)">45.1</text>
+<text x="0.0" y="160.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2020</text>
+<rect x="44.0" y="149.0" width="167.1" height="14.0" style="fill:var(--rec)"/>
+<text x="219.1" y="160.0" text-anchor="start" font-size="13" style="fill:var(--ink)">43.6</text>
+<text x="0.0" y="184.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2021</text>
+<rect x="44.0" y="173.0" width="207.0" height="14.0" style="fill:var(--rec)"/>
+<text x="259.0" y="184.0" text-anchor="start" font-size="13" style="fill:var(--ink)">54.0</text>
+<text x="0.0" y="208.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2022</text>
+<rect x="44.0" y="197.0" width="146.8" height="14.0" style="fill:var(--rec)"/>
+<text x="198.8" y="208.0" text-anchor="start" font-size="13" style="fill:var(--ink)">38.3</text>
+<text x="0.0" y="232.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2023</text>
+<rect x="44.0" y="221.0" width="134.9" height="14.0" style="fill:var(--rec)"/>
+<text x="186.9" y="232.0" text-anchor="start" font-size="13" style="fill:var(--ink)">35.2</text>
+<text x="0.0" y="256.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2024</text>
+<rect x="44.0" y="245.0" width="168.3" height="14.0" style="fill:var(--rec)"/>
+<text x="220.3" y="256.0" text-anchor="start" font-size="13" style="fill:var(--ink)">43.9</text>
+<text x="0.0" y="280.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">2025</text>
+<rect x="44.0" y="269.0" width="168.3" height="14.0" style="fill:var(--rec)"/>
+<text x="220.3" y="280.0" text-anchor="start" font-size="13" style="fill:var(--ink)">43.9</text>
+</svg>

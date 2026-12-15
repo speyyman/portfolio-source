@@ -1,0 +1,23 @@
+[
+ {
+  "file": "SDN.CSV",
+  "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+  "accessed_utc": "2026-12-14T10:39:55+00:00",
+  "bytes": 5868035,
+  "sha256": "0393a01e5c3a4470fab761c0707e05af266e221f2156116590315b33be69b579"
+ },
+ {
+  "file": "DAT_SPEC.TXT",
+  "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/DAT_SPEC.TXT",
+  "accessed_utc": "2026-12-14T10:39:56+00:00",
+  "bytes": 15153,
+  "sha256": "8fc7ea2019b5430fe63b64da2ff636c4c8185ce57230fb6ae8a7c4bb33508382"
+ },
+ {
+  "file": "program-tags.html",
+  "url": "https://ofac.treasury.gov/specially-designated-nationals-list-sdn-list/program-tag-definitions-for-ofac-sanctions-lists",
+  "accessed_utc": "2026-12-14T10:39:56+00:00",
+  "bytes": 114001,
+  "sha256": "aac9070509bfd9b31779c054f52a88450572709a5de050217f264de3585c021d"
+ }
+]

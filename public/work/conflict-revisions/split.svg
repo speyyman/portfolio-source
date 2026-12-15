@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 454" width="320" height="454" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Where the change in deaths comes from</title>
+<desc>All countries: events added +90123, events dropped -19485, same events, new figure -1638. Sudan: events added +62544, events dropped -3312, same events, new figure +2285. Ukraine: events added +14405, events dropped -3981, same events, new figure -3742. Nigeria: events added +275, events dropped -3718, same events, new figure -95. Mexico: events added +4554, events dropped -827, same events, new figure -374. Syria: events added +311, events dropped -2884, same events, new figure -218. The five countries share one scale. The world row gives numbers only.</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink)">All countries (numbers only)</text>
+<text x="0.0" y="30.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<text x="320.0" y="30.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+90,123</text>
+<text x="0.0" y="45.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<text x="320.0" y="45.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-19,485</text>
+<text x="0.0" y="60.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<text x="320.0" y="60.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-1,638</text>
+<text x="0.0" y="91.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Sudan</text>
+<text x="0.0" y="107.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<rect x="190.0" y="98.0" width="62.0" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="107.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+62,544</text>
+<text x="0.0" y="122.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<rect x="186.7" y="113.0" width="3.3" height="10.0" style="fill:var(--img)"/>
+<text x="320.0" y="122.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-3,312</text>
+<text x="0.0" y="137.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<rect x="190.0" y="128.0" width="2.3" height="10.0" style="fill:var(--met)"/>
+<text x="320.0" y="137.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+2,285</text>
+<line x1="190.0" y1="97.0" x2="190.0" y2="138.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="0.0" y="168.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Ukraine</text>
+<text x="0.0" y="184.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<rect x="190.0" y="175.0" width="14.3" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="184.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+14,405</text>
+<text x="0.0" y="199.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<rect x="186.1" y="190.0" width="3.9" height="10.0" style="fill:var(--img)"/>
+<text x="320.0" y="199.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-3,981</text>
+<text x="0.0" y="214.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<rect x="186.3" y="205.0" width="3.7" height="10.0" style="fill:var(--met)"/>
+<text x="320.0" y="214.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-3,742</text>
+<line x1="190.0" y1="174.0" x2="190.0" y2="215.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="0.0" y="245.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Nigeria</text>
+<text x="0.0" y="261.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<rect x="190.0" y="252.0" width="1.0" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="261.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+275</text>
+<text x="0.0" y="276.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<rect x="186.3" y="267.0" width="3.7" height="10.0" style="fill:var(--img)"/>
+<text x="320.0" y="276.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-3,718</text>
+<text x="0.0" y="291.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<rect x="189.9" y="282.0" width="1.0" height="10.0" style="fill:var(--met)"/>
+<text x="320.0" y="291.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-95</text>
+<line x1="190.0" y1="251.0" x2="190.0" y2="292.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="0.0" y="322.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Mexico</text>
+<text x="0.0" y="338.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<rect x="190.0" y="329.0" width="4.5" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="338.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+4,554</text>
+<text x="0.0" y="353.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<rect x="189.2" y="344.0" width="1.0" height="10.0" style="fill:var(--img)"/>
+<text x="320.0" y="353.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-827</text>
+<text x="0.0" y="368.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<rect x="189.6" y="359.0" width="1.0" height="10.0" style="fill:var(--met)"/>
+<text x="320.0" y="368.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-374</text>
+<line x1="190.0" y1="328.0" x2="190.0" y2="369.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="0.0" y="399.0" text-anchor="start" font-size="13" style="fill:var(--ink)">Syria</text>
+<text x="0.0" y="415.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events added</text>
+<rect x="190.0" y="406.0" width="1.0" height="10.0" style="fill:var(--rec)"/>
+<text x="320.0" y="415.0" text-anchor="end" font-size="11" style="fill:var(--ink)">+311</text>
+<text x="0.0" y="430.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">events dropped</text>
+<rect x="187.1" y="421.0" width="2.9" height="10.0" style="fill:var(--img)"/>
+<text x="320.0" y="430.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-2,884</text>
+<text x="0.0" y="445.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same events, new figure</text>
+<rect x="189.8" y="436.0" width="1.0" height="10.0" style="fill:var(--met)"/>
+<text x="320.0" y="445.0" text-anchor="end" font-size="11" style="fill:var(--ink)">-218</text>
+<line x1="190.0" y1="405.0" x2="190.0" y2="446.0" stroke-width="1" style="stroke:var(--rs)"/>
+</svg>

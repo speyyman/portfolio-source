@@ -1,0 +1,112 @@
+{
+ "since": "2023-04-15",
+ "rows": [
+  {
+   "state": "North Darfur",
+   "events": 606,
+   "best": 70106,
+   "low": 16211,
+   "high": 85247
+  },
+  {
+   "state": "West Darfur",
+   "events": 82,
+   "best": 10782,
+   "low": 10769,
+   "high": 17431
+  },
+  {
+   "state": "Khartoum",
+   "events": 324,
+   "best": 3273,
+   "low": 3164,
+   "high": 3690
+  },
+  {
+   "state": "West Kordofan",
+   "events": 156,
+   "best": 2726,
+   "low": 2674,
+   "high": 2827
+  },
+  {
+   "state": "North Kordofan",
+   "events": 151,
+   "best": 2663,
+   "low": 2443,
+   "high": 2679
+  },
+  {
+   "state": "Gezira",
+   "events": 161,
+   "best": 2204,
+   "low": 2042,
+   "high": 2307
+  },
+  {
+   "state": "South Darfur",
+   "events": 105,
+   "best": 1839,
+   "low": 1557,
+   "high": 2033
+  },
+  {
+   "state": "Sennar",
+   "events": 34,
+   "best": 875,
+   "low": 360,
+   "high": 907
+  },
+  {
+   "state": "South Kordofan",
+   "events": 84,
+   "best": 850,
+   "low": 825,
+   "high": 858
+  },
+  {
+   "state": "White Nile",
+   "events": 21,
+   "best": 461,
+   "low": 447,
+   "high": 696
+  },
+  {
+   "state": "No state recorded",
+   "events": 15,
+   "best": 584,
+   "low": 584,
+   "high": 584
+  },
+  {
+   "state": "All other states",
+   "events": 62,
+   "best": 630,
+   "low": 498,
+   "high": 719
+  }
+ ],
+ "by_type": [
+  {
+   "type": "State-based",
+   "events": 1259,
+   "best": 28709,
+   "low": 27811,
+   "high": 34871
+  },
+  {
+   "type": "Non-state",
+   "events": 38,
+   "best": 878,
+   "low": 790,
+   "high": 914
+  },
+  {
+   "type": "One-sided",
+   "events": 504,
+   "best": 67406,
+   "low": 12973,
+   "high": 84193
+  }
+ ]
+}

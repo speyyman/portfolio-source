@@ -1,0 +1,183 @@
+[
+ {
+  "year": 2015,
+  "idps": 3218234,
+  "refugees": 627080,
+  "asylum_seekers": 42909,
+  "oip": null,
+  "total": 3888223,
+  "returned_refugees": 39491,
+  "returned_idps": 152663,
+  "change": null
+ },
+ {
+  "year": 2016,
+  "idps": 2225557,
+  "refugees": 650391,
+  "asylum_seekers": 50469,
+  "oip": null,
+  "total": 2926417,
+  "returned_refugees": 37215,
+  "returned_idps": 0,
+  "change": {
+   "idps": -992677,
+   "refugees": 23311,
+   "asylum_seekers": 7560,
+   "oip": null,
+   "total": -961806
+  }
+ },
+ {
+  "year": 2017,
+  "idps": 1997022,
+  "refugees": 694556,
+  "asylum_seekers": 52191,
+  "oip": null,
+  "total": 2743769,
+  "returned_refugees": 11675,
+  "returned_idps": 386243,
+  "change": {
+   "idps": -228535,
+   "refugees": 44165,
+   "asylum_seekers": 1722,
+   "oip": null,
+   "total": -182648
+  }
+ },
+ {
+  "year": 2018,
+  "idps": 1864195,
+  "refugees": 724787,
+  "asylum_seekers": 67433,
+  "oip": null,
+  "total": 2656415,
+  "returned_refugees": 1804,
+  "returned_idps": 0,
+  "change": {
+   "idps": -132827,
+   "refugees": 30231,
+   "asylum_seekers": 15242,
+   "oip": null,
+   "total": -87354
+  }
+ },
+ {
+  "year": 2019,
+  "idps": 1885782,
+  "refugees": 734780,
+  "asylum_seekers": 72017,
+  "oip": null,
+  "total": 2692579,
+  "returned_refugees": 2191,
+  "returned_idps": 0,
+  "change": {
+   "idps": 21587,
+   "refugees": 9993,
+   "asylum_seekers": 4584,
+   "oip": null,
+   "total": 36164
+  }
+ },
+ {
+  "year": 2020,
+  "idps": 2552174,
+  "refugees": 787823,
+  "asylum_seekers": 70049,
+  "oip": null,
+  "total": 3410046,
+  "returned_refugees": 30,
+  "returned_idps": 0,
+  "change": {
+   "idps": 666392,
+   "refugees": 53043,
+   "asylum_seekers": -1968,
+   "oip": null,
+   "total": 717467
+  }
+ },
+ {
+  "year": 2021,
+  "idps": 3036590,
+  "refugees": 825290,
+  "asylum_seekers": 75164,
+  "oip": null,
+  "total": 3937044,
+  "returned_refugees": 33,
+  "returned_idps": 0,
+  "change": {
+   "idps": 484416,
+   "refugees": 37467,
+   "asylum_seekers": 5115,
+   "oip": null,
+   "total": 526998
+  }
+ },
+ {
+  "year": 2022,
+  "idps": 3552717,
+  "refugees": 837188,
+  "asylum_seekers": 86838,
+  "oip": null,
+  "total": 4476743,
+  "returned_refugees": 12313,
+  "returned_idps": 0,
+  "change": {
+   "idps": 516127,
+   "refugees": 11898,
+   "asylum_seekers": 11674,
+   "oip": null,
+   "total": 539699
+  }
+ },
+ {
+  "year": 2023,
+  "idps": 9052822,
+  "refugees": 1496923,
+  "asylum_seekers": 253902,
+  "oip": null,
+  "total": 10803647,
+  "returned_refugees": 17238,
+  "returned_idps": 0,
+  "change": {
+   "idps": 5500105,
+   "refugees": 659735,
+   "asylum_seekers": 167064,
+   "oip": null,
+   "total": 6326904
+  }
+ },
+ {
+  "year": 2024,
+  "idps": 11559970,
+  "refugees": 2094373,
+  "asylum_seekers": 682535,
+  "oip": null,
+  "total": 14336878,
+  "returned_refugees": 6472,
+  "returned_idps": 0,
+  "change": {
+   "idps": 2507148,
+   "refugees": 597450,
+   "asylum_seekers": 428633,
+   "oip": null,
+   "total": 3533231
+  }
+ },
+ {
+  "year": 2025,
+  "idps": 9139309,
+  "refugees": 2820737,
+  "asylum_seekers": 940297,
+  "oip": null,
+  "total": 12900343,
+  "returned_refugees": 651456,
+  "returned_idps": 2913113,
+  "change": {
+   "idps": -2420661,
+   "refugees": 726364,
+   "asylum_seekers": 257762,
+   "oip": null,
+   "total": -1436535
+  }
+ }
+]

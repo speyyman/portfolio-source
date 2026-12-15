@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Revenue and net result, fiscal years 2015-2025 (SEK bn)</title>
+<desc>SEK billion. 2015: revenue 246.9, net result 13.7. 2016: revenue 220.3, net result 1.0. 2017: revenue 205.4, net result -32.4. 2018: revenue 210.8, net result -6.3. 2019: revenue 227.2, net result 1.8. 2020: revenue 232.4, net result 17.6. 2021: revenue 232.3, net result 23.0. 2022: revenue 271.5, net result 19.1. 2023: revenue 263.4, net result -26.1. 2024: revenue 247.9, net result 0.4. 2025: revenue 236.7, net result 28.7.</desc>
+<rect x="0.0" y="6.0" width="10.0" height="10.0" style="fill:var(--rec)"/>
+<text x="16.0" y="16.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">revenue</text>
+<rect x="0.0" y="26.0" width="10.0" height="10.0" style="fill:var(--met)"/>
+<text x="16.0" y="36.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">net result (below zero = loss)</text>
+<line x1="40.0" y1="352.0" x2="320.0" y2="352.0" style="stroke:var(--rule)"/>
+<text x="34.0" y="356.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">-50</text>
+<line x1="40.0" y1="309.7" x2="320.0" y2="309.7" style="stroke:var(--rs)"/>
+<text x="34.0" y="313.7" text-anchor="end" font-size="13" style="fill:var(--ink2)">0</text>
+<line x1="40.0" y1="267.4" x2="320.0" y2="267.4" style="stroke:var(--rule)"/>
+<text x="34.0" y="271.4" text-anchor="end" font-size="13" style="fill:var(--ink2)">50</text>
+<line x1="40.0" y1="225.1" x2="320.0" y2="225.1" style="stroke:var(--rule)"/>
+<text x="34.0" y="229.1" text-anchor="end" font-size="13" style="fill:var(--ink2)">100</text>
+<line x1="40.0" y1="182.9" x2="320.0" y2="182.9" style="stroke:var(--rule)"/>
+<text x="34.0" y="186.9" text-anchor="end" font-size="13" style="fill:var(--ink2)">150</text>
+<line x1="40.0" y1="140.6" x2="320.0" y2="140.6" style="stroke:var(--rule)"/>
+<text x="34.0" y="144.6" text-anchor="end" font-size="13" style="fill:var(--ink2)">200</text>
+<line x1="40.0" y1="98.3" x2="320.0" y2="98.3" style="stroke:var(--rule)"/>
+<text x="34.0" y="102.3" text-anchor="end" font-size="13" style="fill:var(--ink2)">250</text>
+<line x1="40.0" y1="56.0" x2="320.0" y2="56.0" style="stroke:var(--rule)"/>
+<text x="34.0" y="60.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">300</text>
+<rect x="43.0" y="100.9" width="9.0" height="208.8" style="fill:var(--rec)"/>
+<rect x="53.0" y="298.1" width="9.0" height="11.6" style="fill:var(--met)"/>
+<text x="52.7" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">15</text>
+<rect x="68.5" y="123.4" width="9.0" height="186.3" style="fill:var(--rec)"/>
+<rect x="78.5" y="308.9" width="9.0" height="1.0" style="fill:var(--met)"/>
+<text x="78.2" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">16</text>
+<rect x="93.9" y="136.0" width="9.0" height="173.7" style="fill:var(--rec)"/>
+<rect x="103.9" y="309.7" width="9.0" height="27.4" style="fill:var(--met)"/>
+<text x="103.6" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">17</text>
+<rect x="119.4" y="131.4" width="9.0" height="178.3" style="fill:var(--rec)"/>
+<rect x="129.4" y="309.7" width="9.0" height="5.3" style="fill:var(--met)"/>
+<text x="129.1" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">18</text>
+<rect x="144.8" y="117.6" width="9.0" height="192.1" style="fill:var(--rec)"/>
+<rect x="154.8" y="308.2" width="9.0" height="1.5" style="fill:var(--met)"/>
+<text x="154.5" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">19</text>
+<rect x="170.3" y="113.2" width="9.0" height="196.5" style="fill:var(--rec)"/>
+<rect x="180.3" y="294.8" width="9.0" height="14.9" style="fill:var(--met)"/>
+<text x="180.0" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">20</text>
+<rect x="195.7" y="113.3" width="9.0" height="196.5" style="fill:var(--rec)"/>
+<rect x="205.7" y="290.3" width="9.0" height="19.5" style="fill:var(--met)"/>
+<text x="205.5" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">21</text>
+<rect x="221.2" y="80.1" width="9.0" height="229.6" style="fill:var(--rec)"/>
+<rect x="231.2" y="293.6" width="9.0" height="16.2" style="fill:var(--met)"/>
+<text x="230.9" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">22</text>
+<rect x="246.6" y="87.0" width="9.0" height="222.8" style="fill:var(--rec)"/>
+<rect x="256.6" y="309.7" width="9.0" height="22.1" style="fill:var(--met)"/>
+<text x="256.4" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">23</text>
+<rect x="272.1" y="100.1" width="9.0" height="209.7" style="fill:var(--rec)"/>
+<rect x="282.1" y="309.4" width="9.0" height="1.0" style="fill:var(--met)"/>
+<text x="281.8" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">24</text>
+<rect x="297.5" y="109.5" width="9.0" height="200.2" style="fill:var(--rec)"/>
+<rect x="307.5" y="285.4" width="9.0" height="24.3" style="fill:var(--met)"/>
+<text x="307.3" y="374.0" text-anchor="middle" font-size="13" style="fill:var(--ink2)">25</text>
+<text x="320.0" y="394.0" text-anchor="end" font-size="13" style="fill:var(--ink2)">fiscal year, 2015 to 2025</text>
+</svg>
