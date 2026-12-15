@@ -8,7 +8,6 @@ see: ["second-brain-os"]
 state: "Not deployed"
 date: "2026-10-22"
 period: {"label": "Built", "value": "March to May 2025", "short": "2025"}
-updated: "December 2026"
 order: 4
 code: ["streaming-rebuild"]
 ---

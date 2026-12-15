@@ -15,12 +15,10 @@ const dates: Row[] = d.period
   ? [
       [d.period.label, d.period.value],
       ['First published', longDate(d.date)],
-      ...(d.updated ? ([['Updated', d.updated]] as Row[]) : []),
       ...(d.downloaded ? ([['Data downloaded', longDate(d.downloaded)]] as Row[]) : []),
     ]
   : [
       ['Date', d.date],
-      ...(d.updated ? ([['Updated', d.updated]] as Row[]) : []),
       ...(d.downloaded ? ([['Data downloaded', longDate(d.downloaded)]] as Row[]) : []),
     ]
 const rows: Row[] = [

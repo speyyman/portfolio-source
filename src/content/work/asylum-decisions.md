@@ -6,7 +6,6 @@ kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "decisions from 2019 to 2025", "short": "2019–2025"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["asylum-decisions"]
 order: 5

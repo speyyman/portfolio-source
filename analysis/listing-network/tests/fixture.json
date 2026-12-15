@@ -1,0 +1,24 @@
+{"format":1,
+"fixture":"Made-up graph for tests. Every key is invented. None of these is a real organisation. IDs start at 9000000 only because features.py reads the number after 'ofac:'. Each node carries its readable label in fixture_label.",
+"nodes":[
+{"key":"ofac:9000001","fixture_label":"fixture:A","ofac_id":"9000001","inn":["9990000001"],"lei":null,"country":"Fixtureland","us_date":"2023-03-01","uk_date":null,"eu_date":"2023-06-01","programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"ofac:9000002","fixture_label":"fixture:B","ofac_id":"9000002","inn":["9990000002"],"lei":null,"country":"Fixtureland","us_date":"2023-03-01","uk_date":"2025-10-01","eu_date":"2025-09-01","programmes":["FIXTURE-PROGRAMME-1","FIXTURE-PROGRAMME-2"],"listed_us":true},
+{"key":"ofac:9000003","fixture_label":"fixture:C","ofac_id":"9000003","inn":["9990000003"],"lei":null,"country":"Fixtureland","us_date":"2024-01-10","uk_date":null,"eu_date":"2026-03-01","programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"ofac:9000004","fixture_label":"fixture:D","ofac_id":"9000004","inn":["9990000004"],"lei":null,"country":"Fixtureland","us_date":"2024-05-05","uk_date":null,"eu_date":null,"programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"ofac:9000005","fixture_label":"fixture:E","ofac_id":"9000005","inn":["9990000005"],"lei":null,"country":"Fixtureland","us_date":"2025-01-15","uk_date":null,"eu_date":"2025-11-01","programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"ofac:9000006","fixture_label":"fixture:F","ofac_id":"9000006","inn":["9990000006"],"lei":null,"country":"Fixtureland","us_date":"2025-08-01","uk_date":null,"eu_date":null,"programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"ofac:9000007","fixture_label":"fixture:G","ofac_id":"9000007","inn":["9990000007"],"lei":null,"country":"Fixtureland","us_date":"2022-01-01","uk_date":null,"eu_date":null,"programmes":["FIXTURE-PROGRAMME-1"],"listed_us":true},
+{"key":"lei:FIXTUREGLEIFONLY0001","fixture_label":"fixture:P","ofac_id":null,"inn":[],"lei":"FIXTUREGLEIFONLY0001","country":null,"us_date":null,"uk_date":null,"eu_date":null,"programmes":[],"listed_us":false}
+],
+"addresses":[
+{"key":"addr:fixture0000001","country":"Fixtureland"}
+],
+"edges":[
+{"type":"AT","src":"ofac:9000001","dst":"addr:fixture0000001"},
+{"type":"AT","src":"ofac:9000005","dst":"addr:fixture0000001"},
+{"type":"CONSOLIDATED_BY","src":"ofac:9000001","dst":"lei:FIXTUREGLEIFONLY0001","kind":"direct"},
+{"type":"CONSOLIDATED_BY","src":"ofac:9000004","dst":"lei:FIXTUREGLEIFONLY0001","kind":"direct"},
+{"type":"OWNED_BY","src":"ofac:9000002","dst":"ofac:9000001"},
+{"type":"SUPPORTS","src":"ofac:9000003","dst":"ofac:9000002"}
+],
+"summary":{"nodes":8}}

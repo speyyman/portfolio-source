@@ -6,7 +6,6 @@ kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "1989 to 2025, with 2026 preliminary", "short": "1989–2025"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["sudan-conflict", "sudan-conflict-months", "conflict-dataset-essay"]
 order: 1

@@ -7,7 +7,6 @@ status: "done"
 see: ["sound-made-visible"]
 date: "2026-10-22"
 period: {"label": "Built", "value": "October 2026", "short": "2026"}
-updated: "December 2026"
 order: 2
 sources: []
 links: [{"label":"Source code","href":"https://github.com/speyyman/plate-engine"},{"label":"npm package","href":"https://www.npmjs.com/package/plate-engine"},{"label":"API docs","href":"https://speyyman.github.io/plate-engine/docs/"}]

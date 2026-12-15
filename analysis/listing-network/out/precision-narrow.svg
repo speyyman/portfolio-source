@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 540" width="320" height="540" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Precision in the top 20 for each method, final windows</title>
+<desc>US to EU: random 0.003, recency 0.000 (0.000 to 0.050), batch 0.000 (0.000 to 0.000), link 0.000 (0.000 to 0.000), attributes 0.000 (0.000 to 0.000), model 0.000 (0.000 to 0.000). US to UK: random 0.005, recency 0.000 (0.000 to 0.025), batch 0.050 (0.000 to 0.125), link 0.050 (0.000 to 0.125), attributes 0.025 (0.000 to 0.075), model 0.025 (0.000 to 0.075). US to UK or EU: random 0.008, recency 0.000 (0.000 to 0.050), batch 0.050 (0.000 to 0.125), link 0.050 (0.000 to 0.125), attributes 0.025 (0.000 to 0.075), model 0.025 (0.000 to 0.075).</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to EU, top 20, 18 later</text>
+<line x1="98.7" y1="20.0" x2="98.7" y2="144.0" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="0.0" y="38.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">random</text>
+<circle cx="98.7" cy="34.0" r="3.5" style="fill:var(--neu)"/>
+<text x="316.0" y="38.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.003</text>
+<text x="0.0" y="58.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">recency</text>
+<line x1="96.0" y1="54.0" x2="141.0" y2="54.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="54.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="58.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="78.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">batch</text>
+<line x1="96.0" y1="74.0" x2="96.0" y2="74.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="74.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="78.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="98.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">link</text>
+<line x1="96.0" y1="94.0" x2="96.0" y2="94.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="94.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="98.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="118.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">attributes</text>
+<line x1="96.0" y1="114.0" x2="96.0" y2="114.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="114.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="118.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="138.0" text-anchor="start" font-size="11" style="fill:var(--ink)">model</text>
+<line x1="96.0" y1="134.0" x2="96.0" y2="134.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="96.0" cy="134.0" r="4" style="fill:var(--rec)"/>
+<text x="316.0" y="138.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="174.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to UK, top 20, 28 later</text>
+<line x1="100.3" y1="180.0" x2="100.3" y2="304.0" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="0.0" y="198.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">random</text>
+<circle cx="100.3" cy="194.0" r="3.5" style="fill:var(--neu)"/>
+<text x="316.0" y="198.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.005</text>
+<text x="0.0" y="218.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">recency</text>
+<line x1="96.0" y1="214.0" x2="118.5" y2="214.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="214.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="218.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="238.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">batch</text>
+<line x1="96.0" y1="234.0" x2="208.5" y2="234.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="141.0" cy="234.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="238.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.050</text>
+<text x="0.0" y="258.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">link</text>
+<line x1="96.0" y1="254.0" x2="208.5" y2="254.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="141.0" cy="254.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="258.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.050</text>
+<text x="0.0" y="278.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">attributes</text>
+<line x1="96.0" y1="274.0" x2="163.5" y2="274.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="118.5" cy="274.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="278.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.025</text>
+<text x="0.0" y="298.0" text-anchor="start" font-size="11" style="fill:var(--ink)">model</text>
+<line x1="96.0" y1="294.0" x2="163.5" y2="294.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="118.5" cy="294.0" r="4" style="fill:var(--rec)"/>
+<text x="316.0" y="298.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.025</text>
+<text x="0.0" y="334.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to UK or EU, top 20, 43 later</text>
+<line x1="102.8" y1="340.0" x2="102.8" y2="464.0" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="0.0" y="358.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">random</text>
+<circle cx="102.8" cy="354.0" r="3.5" style="fill:var(--neu)"/>
+<text x="316.0" y="358.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.008</text>
+<text x="0.0" y="378.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">recency</text>
+<line x1="96.0" y1="374.0" x2="141.0" y2="374.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="96.0" cy="374.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="378.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.000</text>
+<text x="0.0" y="398.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">batch</text>
+<line x1="96.0" y1="394.0" x2="208.5" y2="394.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="141.0" cy="394.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="398.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.050</text>
+<text x="0.0" y="418.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">link</text>
+<line x1="96.0" y1="414.0" x2="208.5" y2="414.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="141.0" cy="414.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="418.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.050</text>
+<text x="0.0" y="438.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">attributes</text>
+<line x1="96.0" y1="434.0" x2="163.5" y2="434.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="118.5" cy="434.0" r="4" style="fill:var(--met)"/>
+<text x="316.0" y="438.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.025</text>
+<text x="0.0" y="458.0" text-anchor="start" font-size="11" style="fill:var(--ink)">model</text>
+<line x1="96.0" y1="454.0" x2="163.5" y2="454.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="118.5" cy="454.0" r="4" style="fill:var(--rec)"/>
+<text x="316.0" y="458.0" text-anchor="end" font-size="11" style="fill:var(--ink)">0.025</text>
+<line x1="96.0" y1="472.0" x2="96.0" y2="477.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="96.0" y="488.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">0.0</text>
+<line x1="186.0" y1="472.0" x2="186.0" y2="477.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="186.0" y="488.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">0.1</text>
+<line x1="276.0" y1="472.0" x2="276.0" y2="477.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="276.0" y="488.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">0.2</text>
+<text x="0.0" y="506.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Dot: precision at 20, both final windows.</text>
+<text x="0.0" y="520.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Line: 95% interval. Grey line: chance.</text>
+</svg>

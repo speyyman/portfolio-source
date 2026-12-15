@@ -6,7 +6,6 @@ kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "end of 2015 to end of 2025", "short": "2015–2025"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["displacement"]
 order: 2

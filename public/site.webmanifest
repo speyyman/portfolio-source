@@ -3,8 +3,8 @@
  "short_name": "Saeed Peyman",
  "start_url": "/",
  "display": "browser",
- "background_color": "#0c0c0c",
- "theme_color": "#0c0c0c",
+ "background_color": "#2e6670",
+ "theme_color": "#2e6670",
  "icons": [
   {
    "src": "/icon-192.png",

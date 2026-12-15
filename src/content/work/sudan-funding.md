@@ -6,7 +6,6 @@ kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "response plans 2018 to 2026, appeals for 2025", "short": "2018–2026"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["sudan-funding", "sudan-funding-flows", "appeals-per-person"]
 order: 3

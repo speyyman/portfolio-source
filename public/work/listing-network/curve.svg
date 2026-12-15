@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 406" width="600" height="406" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Precision as the list gets longer, final windows</title>
+<desc>US to EU: top 10 model 0.000, attributes 0.000, top 20 model 0.000, attributes 0.000, top 30 model 0.000, attributes 0.000, top 50 model 0.000, attributes 0.000, top 75 model 0.000, attributes 0.013, top 100 model 0.010, attributes 0.010, top 150 model 0.013, attributes 0.013, top 200 model 0.010, attributes 0.010, top 300 model 0.007, attributes 0.007, chance 0.003. US to UK: top 10 model 0.050, recency 0.000, top 20 model 0.025, recency 0.000, top 30 model 0.017, recency 0.017, top 50 model 0.010, recency 0.020, top 75 model 0.007, recency 0.013, top 100 model 0.005, recency 0.010, top 150 model 0.010, recency 0.007, top 200 model 0.010, recency 0.007, top 300 model 0.007, recency 0.015, chance 0.005. US to UK or EU: top 10 model 0.050, recency 0.000, top 20 model 0.025, recency 0.000, top 30 model 0.017, recency 0.033, top 50 model 0.020, recency 0.030, top 75 model 0.020, recency 0.020, top 100 model 0.020, recency 0.015, top 150 model 0.020, recency 0.010, top 200 model 0.015, recency 0.015, top 300 model 0.015, recency 0.020, chance 0.008.</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to EU: precision in the top k</text>
+<line x1="36.0" y1="96.0" x2="600.0" y2="96.0" stroke-width="1" style="stroke:var(--rs)"/>
+<line x1="36.0" y1="26.0" x2="600.0" y2="26.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="31.0" y="30.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0.1</text>
+<text x="31.0" y="100.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0</text>
+<polyline points="36.0,96.0 149.7,96.0 216.2,96.0 300.0,96.0 366.6,96.0 413.8,89.0 480.3,86.7 527.5,89.0 594.0,91.3" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<polyline points="36.0,96.0 149.7,96.0 216.2,96.0 300.0,96.0 366.6,86.7 413.8,89.0 480.3,86.7 527.5,89.0 594.0,91.3" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<line x1="36.0" y1="93.9" x2="600.0" y2="93.9" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="36.0" y="108.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">10</text>
+<text x="300.0" y="108.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">50</text>
+<text x="413.8" y="108.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">100</text>
+<text x="594.0" y="108.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">300</text>
+<text x="0.0" y="138.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to UK: precision in the top k</text>
+<line x1="36.0" y1="220.0" x2="600.0" y2="220.0" stroke-width="1" style="stroke:var(--rs)"/>
+<line x1="36.0" y1="150.0" x2="600.0" y2="150.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="31.0" y="154.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0.1</text>
+<text x="31.0" y="224.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0</text>
+<polyline points="36.0,185.0 149.7,202.5 216.2,208.3 300.0,213.0 366.6,215.3 413.8,216.5 480.3,213.0 527.5,213.0 594.0,215.3" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<polyline points="36.0,220.0 149.7,220.0 216.2,208.3 300.0,206.0 366.6,210.7 413.8,213.0 480.3,215.3 527.5,214.8 594.0,209.5" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<line x1="36.0" y1="216.7" x2="600.0" y2="216.7" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="36.0" y="232.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">10</text>
+<text x="300.0" y="232.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">50</text>
+<text x="413.8" y="232.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">100</text>
+<text x="594.0" y="232.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">300</text>
+<text x="0.0" y="262.0" text-anchor="start" font-size="12" style="fill:var(--ink)">US to UK or EU: precision in the top k</text>
+<line x1="36.0" y1="344.0" x2="600.0" y2="344.0" stroke-width="1" style="stroke:var(--rs)"/>
+<line x1="36.0" y1="274.0" x2="600.0" y2="274.0" stroke-width="1" style="stroke:var(--rule)"/>
+<text x="31.0" y="278.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0.1</text>
+<text x="31.0" y="348.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">0</text>
+<polyline points="36.0,309.0 149.7,326.5 216.2,332.3 300.0,330.0 366.6,330.0 413.8,330.0 480.3,330.0 527.5,333.5 594.0,333.5" fill="none" stroke-width="2" style="stroke:var(--rec)"/>
+<polyline points="36.0,344.0 149.7,344.0 216.2,320.7 300.0,323.0 366.6,330.0 413.8,333.5 480.3,337.0 527.5,333.5 594.0,330.0" fill="none" stroke-width="2" style="stroke:var(--met)"/>
+<line x1="36.0" y1="338.7" x2="600.0" y2="338.7" stroke-width="1" style="stroke:var(--neu)"/>
+<text x="36.0" y="356.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">10</text>
+<text x="300.0" y="356.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">50</text>
+<text x="413.8" y="356.0" text-anchor="middle" font-size="10" style="fill:var(--ink2)">100</text>
+<text x="594.0" y="356.0" text-anchor="end" font-size="10" style="fill:var(--ink2)">300</text>
+<text x="0.0" y="372.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Gold: model. Green: best simple rule for the pair.</text>
+<text x="0.0" y="386.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Grey: chance. The k axis is on a log scale.</text>
+</svg>

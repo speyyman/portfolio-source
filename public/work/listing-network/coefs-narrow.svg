@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 372" width="320" height="372" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Standardised coefficients of the headline model</title>
+<desc>same action as a seed: -0.362 (-0.444 to -0.273). days since US listing: -0.224 (-0.295 to -0.141). links: -0.110 (-0.157 to -0.069). US programmes: 0.094 (0.000 to 0.163). size of its action: -0.075 (-0.131 to -0.021). address shared, any: -0.055 (-0.102 to 0.004). Adamic-Adar to seeds: -0.040 (-0.062 to -0.022). seeds 1 link away: -0.035 (-0.051 to -0.021). seeds 2 links away: -0.028 (-0.055 to -0.007). has an LEI: -0.027 (-0.098 to 0.052). personalised PageRank: -0.021 (-0.031 to -0.013). address shared, seed: -0.018 (-0.026 to -0.009). component size: 0.013 (-0.054 to 0.078). GLEIF parent is seed: -0.007 (-0.014 to 0.000). component has seed: 0.001 (-0.046 to 0.053).</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="12" style="fill:var(--ink)">What the score leans on</text>
+<line x1="232.0" y1="20.0" x2="232.0" y2="322.0" stroke-width="1" style="stroke:var(--rs)"/>
+<text x="0.0" y="37.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">same action as a seed</text>
+<line x1="150.0" y1="33.0" x2="181.6" y2="33.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="165.2" cy="33.0" r="3.5" style="fill:var(--rec)"/>
+<text x="0.0" y="57.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">days since US listing</text>
+<line x1="177.5" y1="53.0" x2="206.0" y2="53.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="190.7" cy="53.0" r="3.5" style="fill:var(--rec)"/>
+<text x="0.0" y="77.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">links</text>
+<line x1="202.9" y1="73.0" x2="219.3" y2="73.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="211.7" cy="73.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="97.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">US programmes</text>
+<line x1="232.1" y1="93.0" x2="262.2" y2="93.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="249.4" cy="93.0" r="3.5" style="fill:var(--rec)"/>
+<text x="0.0" y="117.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">size of its action</text>
+<line x1="207.7" y1="113.0" x2="228.2" y2="113.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="218.1" cy="113.0" r="3.5" style="fill:var(--rec)"/>
+<text x="0.0" y="137.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">address shared, any</text>
+<line x1="213.1" y1="133.0" x2="232.8" y2="133.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="221.8" cy="133.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="157.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Adamic-Adar to seeds</text>
+<line x1="220.5" y1="153.0" x2="227.9" y2="153.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="224.6" cy="153.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="177.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">seeds 1 link away</text>
+<line x1="222.7" y1="173.0" x2="228.2" y2="173.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="225.6" cy="173.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="197.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">seeds 2 links away</text>
+<line x1="221.9" y1="193.0" x2="230.6" y2="193.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="226.9" cy="193.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="217.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">has an LEI</text>
+<line x1="213.9" y1="213.0" x2="241.5" y2="213.0" stroke-width="2" style="stroke:var(--rec)"/>
+<circle cx="227.1" cy="213.0" r="3.5" style="fill:var(--rec)"/>
+<text x="0.0" y="237.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">personalised PageRank</text>
+<line x1="226.3" y1="233.0" x2="229.6" y2="233.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="228.2" cy="233.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="257.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">address shared, seed</text>
+<line x1="227.1" y1="253.0" x2="230.3" y2="253.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="228.7" cy="253.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="277.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">component size</text>
+<line x1="222.0" y1="273.0" x2="246.4" y2="273.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="234.4" cy="273.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="297.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">GLEIF parent is seed</text>
+<line x1="229.4" y1="293.0" x2="232.1" y2="293.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="230.7" cy="293.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="317.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">component has seed</text>
+<line x1="223.4" y1="313.0" x2="241.9" y2="313.0" stroke-width="2" style="stroke:var(--met)"/>
+<circle cx="232.1" cy="313.0" r="3.5" style="fill:var(--met)"/>
+<text x="0.0" y="338.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Gold: US-list attributes. Green: graph features.</text>
+<text x="0.0" y="352.0" text-anchor="start" font-size="10" style="fill:var(--ink2)">Bars: 95% interval of refits.</text>
+</svg>

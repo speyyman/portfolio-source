@@ -1,0 +1,688 @@
+{
+ "format": 1,
+ "protocol_hash": "f6b711ee1f1acf43911c2d96a61f72fadacfa4b8431c6cea81c3c4ee9fae19bc",
+ "headline_pair": "us-either",
+ "pairs_tested": [
+  "us-eu",
+  "us-uk",
+  "us-either"
+ ],
+ "pairs_not_possible": "Only US to UK, US to EU and the combined UK or EU label can be tested. The other four directions (UK to US, UK to EU, EU to US, EU to UK) are not possible with the data held, because the graph file holds US-listed organisations only and has no UK or EU entries, links or later US dates. They were not run.",
+ "dropped_test": "The held-out link test of plan 4 was dropped, so there is no plate for it.",
+ "graph": {
+  "listed_organisations": 10146,
+  "gleif_only_nodes": 49,
+  "links_owned_by": 1400,
+  "links_supports": 876,
+  "links_acts_for": 85,
+  "links_linked": 23,
+  "links_parent_gleif": 66,
+  "organisation_pairs_sharing_an_address": 6112,
+  "addresses_shared": 394,
+  "address_edges": 1244,
+  "links_dropped_to_non_organisations": 1877,
+  "links_dropped_unknown": 3
+ },
+ "cutoffs": {
+  "us-eu": [
+   {
+    "cutoff": "2023-01-01",
+    "kind": "development",
+    "candidates": 450,
+    "seeds": 3,
+    "positives": 6,
+    "candidates_next_to_seed": 0,
+    "candidates_with_link": 242
+   },
+   {
+    "cutoff": "2023-07-01",
+    "kind": "development",
+    "candidates": 777,
+    "seeds": 16,
+    "positives": 8,
+    "candidates_next_to_seed": 0,
+    "candidates_with_link": 337
+   },
+   {
+    "cutoff": "2024-01-01",
+    "kind": "development",
+    "candidates": 1346,
+    "seeds": 31,
+    "positives": 20,
+    "candidates_next_to_seed": 0,
+    "candidates_with_link": 466
+   },
+   {
+    "cutoff": "2024-07-01",
+    "kind": "development",
+    "candidates": 2205,
+    "seeds": 67,
+    "positives": 11,
+    "candidates_next_to_seed": 1,
+    "candidates_with_link": 541
+   },
+   {
+    "cutoff": "2025-01-01",
+    "kind": "development",
+    "candidates": 2757,
+    "seeds": 84,
+    "positives": 21,
+    "candidates_next_to_seed": 4,
+    "candidates_with_link": 587
+   },
+   {
+    "cutoff": "2025-07-01",
+    "kind": "final",
+    "candidates": 2944,
+    "seeds": 107,
+    "positives": 13,
+    "candidates_next_to_seed": 5,
+    "candidates_with_link": 620
+   },
+   {
+    "cutoff": "2026-01-01",
+    "kind": "final",
+    "candidates": 2968,
+    "seeds": 120,
+    "positives": 5,
+    "candidates_next_to_seed": 13,
+    "candidates_with_link": 627
+   }
+  ],
+  "us-uk": [
+   {
+    "cutoff": "2023-01-01",
+    "kind": "development",
+    "candidates": 440,
+    "seeds": 18,
+    "positives": 6,
+    "candidates_next_to_seed": 11,
+    "candidates_with_link": 238
+   },
+   {
+    "cutoff": "2023-07-01",
+    "kind": "development",
+    "candidates": 766,
+    "seeds": 33,
+    "positives": 3,
+    "candidates_next_to_seed": 29,
+    "candidates_with_link": 328
+   },
+   {
+    "cutoff": "2024-01-01",
+    "kind": "development",
+    "candidates": 1342,
+    "seeds": 41,
+    "positives": 7,
+    "candidates_next_to_seed": 31,
+    "candidates_with_link": 456
+   },
+   {
+    "cutoff": "2024-07-01",
+    "kind": "development",
+    "candidates": 2213,
+    "seeds": 64,
+    "positives": 5,
+    "candidates_next_to_seed": 32,
+    "candidates_with_link": 533
+   },
+   {
+    "cutoff": "2025-01-01",
+    "kind": "development",
+    "candidates": 2768,
+    "seeds": 78,
+    "positives": 51,
+    "candidates_next_to_seed": 35,
+    "candidates_with_link": 580
+   },
+   {
+    "cutoff": "2025-07-01",
+    "kind": "final",
+    "candidates": 2924,
+    "seeds": 132,
+    "positives": 12,
+    "candidates_next_to_seed": 36,
+    "candidates_with_link": 611
+   },
+   {
+    "cutoff": "2026-01-01",
+    "kind": "final",
+    "candidates": 2947,
+    "seeds": 149,
+    "positives": 16,
+    "candidates_next_to_seed": 40,
+    "candidates_with_link": 616
+   }
+  ],
+  "us-either": [
+   {
+    "cutoff": "2023-01-01",
+    "kind": "development",
+    "candidates": 437,
+    "seeds": 21,
+    "positives": 11,
+    "candidates_next_to_seed": 11,
+    "candidates_with_link": 238
+   },
+   {
+    "cutoff": "2023-07-01",
+    "kind": "development",
+    "candidates": 753,
+    "seeds": 46,
+    "positives": 8,
+    "candidates_next_to_seed": 29,
+    "candidates_with_link": 327
+   },
+   {
+    "cutoff": "2024-01-01",
+    "kind": "development",
+    "candidates": 1319,
+    "seeds": 65,
+    "positives": 24,
+    "candidates_next_to_seed": 31,
+    "candidates_with_link": 454
+   },
+   {
+    "cutoff": "2024-07-01",
+    "kind": "development",
+    "candidates": 2159,
+    "seeds": 120,
+    "positives": 13,
+    "candidates_next_to_seed": 33,
+    "candidates_with_link": 523
+   },
+   {
+    "cutoff": "2025-01-01",
+    "kind": "development",
+    "candidates": 2702,
+    "seeds": 146,
+    "positives": 70,
+    "candidates_next_to_seed": 37,
+    "candidates_with_link": 567
+   },
+   {
+    "cutoff": "2025-07-01",
+    "kind": "final",
+    "candidates": 2838,
+    "seeds": 221,
+    "positives": 22,
+    "candidates_next_to_seed": 39,
+    "candidates_with_link": 597
+   },
+   {
+    "cutoff": "2026-01-01",
+    "kind": "final",
+    "candidates": 2851,
+    "seeds": 247,
+    "positives": 21,
+    "candidates_next_to_seed": 51,
+    "candidates_with_link": 600
+   }
+  ]
+ },
+ "development": {
+  "selected": {
+   "model": {
+    "set": "all",
+    "penalty": 0.01
+   },
+   "attributes": {
+    "penalty": 0.01
+   }
+  },
+  "best_rule": {
+   "us-eu": "attributes",
+   "us-uk": "recency",
+   "us-either": "recency"
+  },
+  "mean_precision_at_20": {
+   "us-eu": {
+    "random": 0.009440122102681818,
+    "recency": 0.0,
+    "batch": 0.0125,
+    "link": 0.0,
+    "attributes": 0.0125,
+    "model": 0.025
+   },
+   "us-uk": {
+    "random": 0.0074541940924078565,
+    "recency": 0.1625,
+    "batch": 0.0125,
+    "link": 0.0,
+    "attributes": 0.0125,
+    "model": 0.0125
+   },
+   "us-either": {
+    "random": 0.015186953656903727,
+    "recency": 0.1625,
+    "batch": 0.025,
+    "link": 0.0,
+    "attributes": 0.05,
+    "model": 0.05
+   }
+  },
+  "mean_auc": {
+   "us-eu": {
+    "random": 0.5,
+    "recency": 0.42671739209582527,
+    "batch": 0.4407831956557106,
+    "link": 0.42641800179214695,
+    "attributes": 0.49078091738261914,
+    "model": 0.4995350224855528
+   },
+   "us-uk": {
+    "random": 0.5,
+    "recency": 0.7329326235547272,
+    "batch": 0.6034612069518983,
+    "link": 0.7139241718581482,
+    "attributes": 0.5970865918091673,
+    "model": 0.5870232514344793
+   },
+   "us-either": {
+    "random": 0.5,
+    "recency": 0.5705199520418864,
+    "batch": 0.4222407681588287,
+    "link": 0.5557746067179129,
+    "attributes": 0.5957567918739138,
+    "model": 0.6083724613568152
+   }
+  }
+ },
+ "final": {
+  "us-eu": {
+   "verdict": "too_few_positives",
+   "best_rule": "attributes",
+   "positives": 18,
+   "candidates": 5912,
+   "precision_at_20": {
+    "model": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "rule": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "random": 0.0030501984940818
+   },
+   "difference_at_20": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "auc": {
+    "attributes": {
+     "value": 0.5422540534411732,
+     "lo": 0.39537852674581897,
+     "hi": 0.6968122314379934
+    },
+    "model": {
+     "value": 0.5280055935598473,
+     "lo": 0.3699404761904762,
+     "hi": 0.6867192964924553
+    }
+   },
+   "auc_difference": {
+    "value": -0.014248459881325837,
+    "lo": -0.10146403818882699,
+    "hi": 0.04353382177543019
+   },
+   "later_listings_in_top_20": {
+    "recency": 0,
+    "batch": 0,
+    "link": 0,
+    "attributes": 0,
+    "model": 0
+   },
+   "label_sensitivity": {
+    "positives_strict": 18,
+    "positives_loose": 39,
+    "candidates_loose": 5638,
+    "precision_at_20": {
+     "model": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rule": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "difference_at_20": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "did_not_beat"
+   }
+  },
+  "us-uk": {
+   "verdict": "did_not_beat",
+   "best_rule": "recency",
+   "positives": 28,
+   "candidates": 5871,
+   "precision_at_20": {
+    "model": {
+     "value": 0.025,
+     "lo": 0.0,
+     "hi": 0.075
+    },
+    "rule": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.025
+    },
+    "random": 0.004766608626547344
+   },
+   "difference_at_20": {
+    "value": 0.025,
+    "lo": 0.0,
+    "hi": 0.075
+   },
+   "auc": {
+    "model": {
+     "value": 0.60202834799609,
+     "lo": 0.5045757213590575,
+     "hi": 0.6955474129941972
+    },
+    "recency": {
+     "value": 0.5806085043988269,
+     "lo": 0.4617498932991891,
+     "hi": 0.6970680145489319
+    }
+   },
+   "auc_difference": {
+    "value": 0.02141984359726301,
+    "lo": -0.07938465151782048,
+    "hi": 0.12820337030892215
+   },
+   "later_listings_in_top_20": {
+    "recency": 0,
+    "batch": 2,
+    "link": 2,
+    "attributes": 1,
+    "model": 1
+   },
+   "label_sensitivity": {
+    "positives_strict": 28,
+    "positives_loose": 30,
+    "candidates_loose": 5703,
+    "precision_at_20": {
+     "model": {
+      "value": 0.025,
+      "lo": 0.0,
+      "hi": 0.075
+     },
+     "rule": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.05
+     }
+    },
+    "difference_at_20": {
+     "value": 0.025,
+     "lo": -0.025,
+     "hi": 0.075
+    },
+    "verdict": "did_not_beat"
+   }
+  },
+  "us-either": {
+   "verdict": "did_not_beat",
+   "best_rule": "recency",
+   "positives": 43,
+   "candidates": 5689,
+   "precision_at_20": {
+    "model": {
+     "value": 0.025,
+     "lo": 0.0,
+     "hi": 0.075
+    },
+    "rule": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "random": 0.007558887266537785
+   },
+   "difference_at_20": {
+    "value": 0.025,
+    "lo": -0.05,
+    "hi": 0.075
+   },
+   "auc": {
+    "model": {
+     "value": 0.5782488342587863,
+     "lo": 0.48239704895031044,
+     "hi": 0.6727198176958075
+    },
+    "recency": {
+     "value": 0.5904417458931308,
+     "lo": 0.49410483321987747,
+     "hi": 0.6850355820201873
+    }
+   },
+   "auc_difference": {
+    "value": -0.01219291163434455,
+    "lo": -0.10964406760319079,
+    "hi": 0.08172318469309481
+   },
+   "later_listings_in_top_20": {
+    "recency": 0,
+    "batch": 2,
+    "link": 2,
+    "attributes": 1,
+    "model": 1
+   },
+   "label_sensitivity": {
+    "positives_strict": 43,
+    "positives_loose": 59,
+    "candidates_loose": 5342,
+    "precision_at_20": {
+     "model": {
+      "value": 0.025,
+      "lo": 0.0,
+      "hi": 0.075
+     },
+     "rule": {
+      "value": 0.025,
+      "lo": 0.0,
+      "hi": 0.1
+     }
+    },
+    "difference_at_20": {
+     "value": 0.0,
+     "lo": -0.1,
+     "hi": 0.075
+    },
+    "verdict": "did_not_beat"
+   }
+  }
+ },
+ "coefficients": {
+  "pair": "us-either",
+  "refits": 200,
+  "rows": [
+   {
+    "feature": "days_since_us",
+    "value": -0.2237796534966303,
+    "lo": -0.2950162723008457,
+    "hi": -0.1409428366344766
+   },
+   {
+    "feature": "n_programmes",
+    "value": 0.09444186597205624,
+    "lo": 0.00041089853253046805,
+    "hi": 0.1634288192111547
+   },
+   {
+    "feature": "batch_mate",
+    "value": -0.3618081796557348,
+    "lo": -0.44402998339910704,
+    "hi": -0.27295432927138874
+   },
+   {
+    "feature": "has_lei",
+    "value": -0.026583680190564545,
+    "lo": -0.09796276437883576,
+    "hi": 0.051613606075273884
+   },
+   {
+    "feature": "action_size",
+    "value": -0.07508202156783586,
+    "lo": -0.13139309079643718,
+    "hi": -0.02055993863735828
+   },
+   {
+    "feature": "degree",
+    "value": -0.10981250838081673,
+    "lo": -0.15736160019578985,
+    "hi": -0.06902654727417744
+   },
+   {
+    "feature": "seed_nbrs_1",
+    "value": -0.03462460896685846,
+    "lo": -0.050544592291425626,
+    "hi": -0.020791733773442195
+   },
+   {
+    "feature": "seed_nbrs_2",
+    "value": -0.027678691301597957,
+    "lo": -0.0545314189060395,
+    "hi": -0.0074439410467837495
+   },
+   {
+    "feature": "ppr",
+    "value": -0.020666189305017006,
+    "lo": -0.031118715061294298,
+    "hi": -0.013012082250905414
+   },
+   {
+    "feature": "adamic_adar",
+    "value": -0.040086679124854904,
+    "lo": -0.062112819683600946,
+    "hi": -0.022028734805474792
+   },
+   {
+    "feature": "addr_shares_seed",
+    "value": -0.017931672605954768,
+    "lo": -0.026457194162017306,
+    "hi": -0.00911360124908474
+   },
+   {
+    "feature": "addr_shares_any",
+    "value": -0.055369398705256555,
+    "lo": -0.10216222786055927,
+    "hi": 0.004216713278869761
+   },
+   {
+    "feature": "gleif_seed",
+    "value": -0.006797297223776167,
+    "lo": -0.014147393093463908,
+    "hi": 0.00046327069999059766
+   },
+   {
+    "feature": "wcc_has_seed",
+    "value": 0.0005073818994648132,
+    "lo": -0.04642367574271334,
+    "hi": 0.05334228192145061
+   },
+   {
+    "feature": "wcc_size",
+    "value": 0.01303141946133589,
+    "lo": -0.05419690971086906,
+    "hi": 0.07794179904145566
+   }
+  ],
+  "note": "Coefficients are for standardised inputs. Intervals are the 2.5th and 97.5th percentiles of refits on resampled development rows."
+ },
+ "verdict_phrase": {
+  "us-eu": "no verdict",
+  "us-uk": "did not beat the baseline",
+  "us-either": "did not beat the baseline"
+ },
+ "leakage": "OFAC links carry no date in the file. A link counts at a cutoff only if both organisations were on the US list before it, and an address counts the same way. A later change to a link between two older entries cannot be seen, so the leak is bounded by this rule and not measured. GLEIF parent records were read on 2026-12-15 and count at every cutoff, which is a small leak. Seeds and labels use list dates only. No archived copy of the US list was used.",
+ "label_note": "Labels match by tax number. UK and EU entries without a tax number count as negatives in the strict label.",
+ "downloaded": {
+  "lists": {
+   "us.xml": "2026-12-15",
+   "uk.xml": "2026-12-15",
+   "eu.csv": "2026-12-15"
+  },
+  "gleif": [
+   "2026-12-15"
+  ]
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20261215
+ },
+ "network_views_note": "The development cutoffs in network.json are scored by the final model, which was fitted on them, so they are not held out.",
+ "tool": {
+  "cli_pairs": [
+   "us-eu",
+   "us-uk"
+  ],
+  "note": "review.py has no option for the combined UK or EU label."
+ },
+ "neo4j_parity": true,
+ "neo4j": {
+  "neo4j_parity": true,
+  "tolerance": 1e-06,
+  "cutoffs_checked": [
+   {
+    "cutoff": "2023-01-01",
+    "candidates": 437,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2023-07-01",
+    "candidates": 753,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2024-01-01",
+    "candidates": 1319,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2024-07-01",
+    "candidates": 2159,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2025-01-01",
+    "candidates": 2702,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2025-07-01",
+    "candidates": 2838,
+    "match": true,
+    "differences": 0
+   },
+   {
+    "cutoff": "2026-01-01",
+    "candidates": 2851,
+    "match": true,
+    "differences": 0
+   }
+  ],
+  "differences": 0,
+  "compared_table": "headline label (seeds from the UK and the EU lists together)",
+  "versions": {
+   "neo4j": "2026.11.0",
+   "edition": "community",
+   "gds": "2026.11.0"
+  }
+ }
+}

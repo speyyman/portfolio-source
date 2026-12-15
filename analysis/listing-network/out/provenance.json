@@ -1,0 +1,340 @@
+[
+ {
+  "file": "gleif-0.json",
+  "url": "https://api.gleif.org/api/v1/lei-records?page%5Bsize%5D=200&filter%5Blei%5D=2138004OMEVX71IU7E09,21380068XRFK54K3Z159,2138006K8AF4JD339S40,213800CACNBGHWMQHO54,213800HY3Z8VE6A5MX68,213800J6SWA4WAIR6X45,213800JSZ2UUK4QQK694,213800LXUH73839MI315,213800NW35DTWHTMX505,213800R31DVGUYXLTE77,213800RRNJYQJMWRX112,213800SS45WKYIT4EP89,213800TWK2R9AGIQXV07,213800XGY151JV5B1E88,25340000QGMWTRG3X533,25340001RLM1RS3CX190,25340008GF2H0T8HKN44,2534000KL0PLD6KG7T76,2534000M10JE1UCFJ111,2534000PHLD27VN98Y03,25340011K39ECHPV7N75,25340019U0SFT4YC9G79,2534001F52UDT7V2KR58,2534001KM4BYJLLGW123,2534001TS0M7VRJK2567,2534001VHLQ1L34HNW95,25340021X4U05MWVZ818,25340027612MR0DNQ406,25340031R6A1E6TW7M44,25340038P8SYW80B9W34,2534003AVNMLD4D2KU43,2534003K6H2HYV034349,2534004K7RR0YWR1QL22,2534005803A5MMD61T78,2534005FGCP61AM3L807,2534006KGFLPAAXC1X76,2534006SJ05GGKETEY75,2534007K00A37GLA3D37,2534007UK6G30KDX1A47,2534007XNRQ38CWWDP74,25340080MLWXGXT26935,253400A1C30ARX8W0205,253400AU1YFUM0C4QG84,253400B6LCY3RVSUCZ86,253400B8Y0FNJP628S19,253400BCBR616MTH6594,253400BEVESMWQRXBQ11,253400BT1SKX0A889G06,253400C9GSPBSKERRP65,253400C9UUE0CK2K7D34,253400CM1NDPRTJUJQ96,253400CW8F4L53HWU734,253400D0R1WTEK19WM57,253400D214P5D31NSL16,253400D38E021531V531,253400D6K5L2K3M4R485,253400D9TTHM66P87109,253400DPF6NDJQ654T78,253400DYLWR5A6YAWJ69,253400ENFDC2JU84CJ30,253400ES6B5GGK2A4506,253400FBCYVAJS5W8Q06,253400GHQM8WGX9UET22,253400GMWZ0DBU6G0E87,253400GTA5PKPW4J0X50,253400HA6URWT39X2982,253400HTRLA4RF06MG88,253400HYBTF10T9XBR98,253400JX3PEQDBPL8052,253400K1TTC1FABJCE13,253400K8490BM0R69348,253400L5RQK7PU6R7J04,253400LTWKWWN6SQCF62,253400M18U5TB02TW421,253400M5M1222KPNWE87,253400MF70R9W1E92E58,253400NBDAA1ADSSA189,253400NT4MB307747N58,253400QBQPWTFL8FAS39,253400QH144H9FB5UK28,253400QMD7MRJ6LTSS76,253400QR501VVARKW142,253400R2XBUSENB00758,253400R9321UP8XXUB33,253400RP1GTPC8W8AT76,253400T8G8SXRUHTL526,253400TD5K0GYG98VH27,253400UEEJPNF0G35X65,253400UQS2QLH2209P60,253400URAPVQ3J1HQG33,253400USPWD55XXK2223,253400V0NM3W1NJVVD50,253400V1H6ART1UQ0N98,253400V4HY4PH2NE7E79,253400VTMVX2UE7XNN67,253400VYARQB5WNTUU06,253400W3H9DQ3UWGF192,253400WD8ULWSUGGXP64,253400WE18BBLQFEX189,253400WSS48YWMBUA688",
+  "accessed_utc": "2026-12-15T04:08:43Z",
+  "bytes": 447197,
+  "sha256": "91112032b65b65d49e9dd12dd62216328d4dcba1b314548401b6ad0ce7ced29e",
+  "note": "LEI records reused from ../ownership-control/raw"
+ },
+ {
+  "file": "gleif-1.json",
+  "url": "https://api.gleif.org/api/v1/lei-records?page%5Bsize%5D=200&filter%5Blei%5D=253400XEMNQ5WBPN5635,253400XGWKKNWUCF4147,253400XSDD336BT6BJ60,253400XSJ4C01YMCXG44,253400YGH90JM0RMLU50,253400YGMAHH3EQH3G74,253400YYHA5GJQB46R62,2549001T72VRU0W37E62,25490030TSITQ6QUJK75,2549003RJUBRHOOLBD62,25490097TSPULKFOF602,254900CSJGVBZ6CA9D24,254900ITGX90ZPLVYA65,254900KFJSAFNKNG2X74,254900MYMMKCN8E4GB42,254900SUTB0LEZ3DP246,300300F6NDTLFTB20270,300300OD0XCAZXQDEK71,335800637C8Q95WWO552,3358008I6IEH1VUCXE19,335800E8E3FMCOY7SJ51,335800LEZVRNP8EZA910,335800PDBJX6MG68EG15,335800VANQ3ETAVNHT54,391200PWMHBZMLPKTA05,485100GBI2SE0KIX8T70,5299007BJ0JWBN3WVQ35,5299007NTWCC3U23WM81,5299009TMR68KP3H7610,529900GOU6HP25LK7R63,529900I9DRT12XN43G84,529900JWVN1VFAI10U61,529900V5BDH8G1KWHI29,529900VVDOKMRRAHZ894,5493009YJ817TFZ7IY48,549300BYIOZP5U0LN442,549300EKQFUDEPZTLV86,549300F4ZEG3A9JDGZ08,549300FIJ3MYU0VX6Y72,549300GPZ1K88ECYWZ31,549300LCJ1UJXHYBWI24,549300S54HVJT5564C37,549300SBTBBLS3IWG738,655600CBSJ4ZQ7UW6B35,655600I0RTPZ3DFASH49,789000EY8H7UFLRVA902,789000J1YGZ3PLCXMQ38,789000LV7F75LALJ3F52,789000S50A0J8E8FKE55,8368003LAMDVF6NP0G67,836800F0JS2C5W7DP628,836800L3VBP3FOFDTP68,836800NDNIU7XUU8IS41,836800RBDPW3BRK2AR57,875500573TJOLWAOJL18,875500HOXPGEOJIZCR36,875500KMMBZ815XS0H29,8945002C2A9YOX2Y6M46,894500411FLFDQDDV988,8945007UJCY0G41L6C70,894500DKUWVBYZLLE651,894500H7QHLWL62ZKC38,894500IRS5HCYE71QL11,894500OIQ3CMTKB1PU89,98450011Y7MFRE84A381,9845002CDA0EA04BKA17,9845003D4BF65E039M32,9845004BE9Q5CDCL5846,9845004FD751Q7711C43,98450095XC85G0D9A130,984500A5CB6A11D49852,984500A7FAC8J779FC21,984500E975B997FA5E48,984500FA1DE840788E24,984500S390CDEA81G354,984500UF0E1A360BED45,984500Z6XE0C8OBC6018,HOXMZG026UQNRK6J0C60",
+  "accessed_utc": "2026-12-15T04:08:44Z",
+  "bytes": 237308,
+  "sha256": "1b10dd085213e06995fe46cf8008596c4c9ca5fb25948ba188844daddaa4e934",
+  "note": "LEI records reused from ../ownership-control/raw"
+ },
+ {
+  "file": "rel-25340021X4U05MWVZ818-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/25340021X4U05MWVZ818/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:20Z",
+  "bytes": 1701,
+  "sha256": "483c56a8e1df68c63ff4d3c9303f103da33ac1ebd4b9b8f493800fb6527a65eb"
+ },
+ {
+  "file": "rel-253400DYLWR5A6YAWJ69-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400DYLWR5A6YAWJ69/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:22Z",
+  "bytes": 1613,
+  "sha256": "36c5085a1749dc1b0fbea1006dd2c8abb0a1d864ef4a1e3bbada6f3b5e46661b"
+ },
+ {
+  "file": "rel-213800JSZ2UUK4QQK694-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/213800JSZ2UUK4QQK694/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:24Z",
+  "bytes": 4185,
+  "sha256": "b9dbb5ac4107309eec2c9feaab624c06c814230cf0d6aa2d42cd37119849437a"
+ },
+ {
+  "file": "rel-253400T8G8SXRUHTL526-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400T8G8SXRUHTL526/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:26Z",
+  "bytes": 1687,
+  "sha256": "c04a358e233014540504a13f1fb04258dc61418588d6759c7c4d5f7acff4ed91"
+ },
+ {
+  "file": "rel-253400M5M1222KPNWE87-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400M5M1222KPNWE87/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:28Z",
+  "bytes": 2829,
+  "sha256": "3f83b3705f7e1e0945d4d51949d7454f7d7831cdba4098f0ba4a3bb2ec4a47b6"
+ },
+ {
+  "file": "rel-253400L5RQK7PU6R7J04-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400L5RQK7PU6R7J04/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:30Z",
+  "bytes": 1691,
+  "sha256": "c497ed640e6014c8cdc43c3d1dd3e307d9c5d40bdad1b6eecba021ba74274289"
+ },
+ {
+  "file": "rel-253400D38E021531V531-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400D38E021531V531/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:32Z",
+  "bytes": 1618,
+  "sha256": "464dd4285d8320a67b4ffb9b90a1ecf86139be4538d2028253b86dfc9907db4c"
+ },
+ {
+  "file": "rel-2534000KL0PLD6KG7T76-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534000KL0PLD6KG7T76/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:34Z",
+  "bytes": 1331,
+  "sha256": "202a6428760fcfc7fdc83e21534e9d4e7af2b436ea90702ad41260626545c055"
+ },
+ {
+  "file": "rel-2534000KL0PLD6KG7T76-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534000KL0PLD6KG7T76/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:36Z",
+  "bytes": 1335,
+  "sha256": "7d4ea6581afe9c39f467ac17ae33574cf4f0b4b5b0a61a7fdec142e9db842b7f"
+ },
+ {
+  "file": "rel-2534000KL0PLD6KG7T76-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534000KL0PLD6KG7T76/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:38Z",
+  "bytes": 2859,
+  "sha256": "9ae6fab66e02b4a9929867f35a15041a65d9b6e9f44c3577e0f75e5368747687"
+ },
+ {
+  "file": "rel-25340008GF2H0T8HKN44-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/25340008GF2H0T8HKN44/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:40Z",
+  "bytes": 1318,
+  "sha256": "6a0bab008aefcc2d1054fe37e53c1f7b3f0984a06fc98f66239cfd16be9021bf"
+ },
+ {
+  "file": "rel-25340008GF2H0T8HKN44-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/25340008GF2H0T8HKN44/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:43Z",
+  "bytes": 1322,
+  "sha256": "8e417f6e14b6301d2ee285d25dd55a084b11e5b72b7b547b39fe29818d11816d"
+ },
+ {
+  "file": "rel-253400HA6URWT39X2982-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400HA6URWT39X2982/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:45Z",
+  "bytes": 1310,
+  "sha256": "e746059005016cb4e5ce874d10a2277ba4aba86edc9657ac26827d29475d3d76"
+ },
+ {
+  "file": "rel-253400MF70R9W1E92E58-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400MF70R9W1E92E58/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:47Z",
+  "bytes": 1620,
+  "sha256": "039137aebb148d3bfb0b63ca066643f31fd61034b4a4b652acc4453a6bf64302"
+ },
+ {
+  "file": "rel-253400V1H6ART1UQ0N98-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400V1H6ART1UQ0N98/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:49Z",
+  "bytes": 10169,
+  "sha256": "303df3dd312b3bfa376693fd1e6182643d89206ddedf08af48b4fb810e9e81e6"
+ },
+ {
+  "file": "rel-253400D6K5L2K3M4R485-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400D6K5L2K3M4R485/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:51Z",
+  "bytes": 1664,
+  "sha256": "c1b9a1d5699e90816a0987bc84836748c0cc335c17b93ff28c94a3329667443f"
+ },
+ {
+  "file": "rel-253400AU1YFUM0C4QG84-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400AU1YFUM0C4QG84/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:53Z",
+  "bytes": 1238,
+  "sha256": "e53ec00ae397cd099f1bc8b71f3b329ecf291fe00c786b3720ac89937536ece8"
+ },
+ {
+  "file": "rel-253400AU1YFUM0C4QG84-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400AU1YFUM0C4QG84/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:05:55Z",
+  "bytes": 1242,
+  "sha256": "b989c52786d9eafb508702a7bd6530b2929f1cda698f23012a1262f02ba95f2b"
+ },
+ {
+  "file": "rel-253400WSS48YWMBUA688-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400WSS48YWMBUA688/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:56Z",
+  "bytes": 5289,
+  "sha256": "8fce8e121c4b5e96148ccb1f0e1f834ce3cb6d42309dd31e32b62eec17d20766"
+ },
+ {
+  "file": "rel-253400WD8ULWSUGGXP64-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400WD8ULWSUGGXP64/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:05:58Z",
+  "bytes": 1738,
+  "sha256": "d5942630a78f35d85f25972d460173e290c2efefff083e6ce65e6294d68179d1"
+ },
+ {
+  "file": "rel-253400NT4MB307747N58-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400NT4MB307747N58/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:00Z",
+  "bytes": 1229,
+  "sha256": "cdcd163b100ddf66aa6609559d87e2eeeb1cf9dc373e707168e697953d250236"
+ },
+ {
+  "file": "rel-253400NT4MB307747N58-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400NT4MB307747N58/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:02Z",
+  "bytes": 1233,
+  "sha256": "6cad8ce305550c4b7c9ecac1d3d59d1bd4af6b9a3d6a900e401997d2a0908403"
+ },
+ {
+  "file": "rel-253400CW8F4L53HWU734-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400CW8F4L53HWU734/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:04Z",
+  "bytes": 1360,
+  "sha256": "fd50dc3c3fb859d2766431ecb9560027b9ce1576b863ac994f2aec58db949c6e"
+ },
+ {
+  "file": "rel-253400CW8F4L53HWU734-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400CW8F4L53HWU734/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:06Z",
+  "bytes": 1337,
+  "sha256": "6f9cba6b643f69c13af79ae1b02367f02e93a278aea8e76e6332ccb6898a0093"
+ },
+ {
+  "file": "rel-253400QBQPWTFL8FAS39-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400QBQPWTFL8FAS39/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:08Z",
+  "bytes": 1229,
+  "sha256": "7939dcbe5e7cea75dad9bbedec3795770294a8e46b69589ddd3da785e061a38e"
+ },
+ {
+  "file": "rel-253400QBQPWTFL8FAS39-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400QBQPWTFL8FAS39/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:10Z",
+  "bytes": 1232,
+  "sha256": "519a552f215e5d4ceeda186ca8b1d2fc318b1ac44f595b9f304d2b5dd2f28fa7"
+ },
+ {
+  "file": "rel-253400HYBTF10T9XBR98-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400HYBTF10T9XBR98/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:12Z",
+  "bytes": 1794,
+  "sha256": "b5a856d1eb03d297c5a727bb91ca212851d7eb8c0b70a96c834f0bf2af6812b2"
+ },
+ {
+  "file": "rel-2534005803A5MMD61T78-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534005803A5MMD61T78/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:14Z",
+  "bytes": 1238,
+  "sha256": "1acef31728a685708b00fd3aa082491f835d0ea4e232e800cc6f8693bd9d746c"
+ },
+ {
+  "file": "rel-253400M18U5TB02TW421-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400M18U5TB02TW421/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:16Z",
+  "bytes": 1261,
+  "sha256": "77d21eb1e27d871806684c53e317b93175715e0b31f68c439c7d29f4e91fe526"
+ },
+ {
+  "file": "rel-253400M18U5TB02TW421-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400M18U5TB02TW421/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:18Z",
+  "bytes": 1265,
+  "sha256": "3eba2e2450394fca043fbade95edb6dac5828426acdcacaa9eb8d60086e547f1"
+ },
+ {
+  "file": "rel-25340038P8SYW80B9W34-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/25340038P8SYW80B9W34/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:20Z",
+  "bytes": 1261,
+  "sha256": "14245467d7a3d8907366c421c7724d4c1085e72880202beb338230d0c91019a6"
+ },
+ {
+  "file": "rel-25340038P8SYW80B9W34-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/25340038P8SYW80B9W34/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:22Z",
+  "bytes": 1265,
+  "sha256": "e21f23a6401e80e9e4f05eccc5659cbaa31e22054588c8a6789e169d68491088"
+ },
+ {
+  "file": "rel-2534007UK6G30KDX1A47-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534007UK6G30KDX1A47/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:24Z",
+  "bytes": 1254,
+  "sha256": "bedba43c8a76811cef110e0309b917e1124ffdfd29d2633021fd5e8059b472a5"
+ },
+ {
+  "file": "rel-2534007UK6G30KDX1A47-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/2534007UK6G30KDX1A47/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:26Z",
+  "bytes": 1258,
+  "sha256": "205d9eb0860d1858124e8acf0bbe270723b22b0e6ca7d9000ff6d3bd64c2995e"
+ },
+ {
+  "file": "rel-789000J1YGZ3PLCXMQ38-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/789000J1YGZ3PLCXMQ38/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:28Z",
+  "bytes": 1233,
+  "sha256": "bb8c46a5839e68ed4d6c8e6f679eb0243cc5ba8a6d89f30718c024fd16902926"
+ },
+ {
+  "file": "rel-789000J1YGZ3PLCXMQ38-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/789000J1YGZ3PLCXMQ38/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:30Z",
+  "bytes": 1237,
+  "sha256": "0edd3342c702d68d3cfecbef889d4ef825d36b09008f57719594f20a7955978a"
+ },
+ {
+  "file": "rel-655600I0RTPZ3DFASH49-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/655600I0RTPZ3DFASH49/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:32Z",
+  "bytes": 1617,
+  "sha256": "c29a9eb02e896e026f4902398adab51d4e2665d7c7e7656f420f7fdf982859ca"
+ },
+ {
+  "file": "rel-789000LV7F75LALJ3F52-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/789000LV7F75LALJ3F52/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:34Z",
+  "bytes": 1616,
+  "sha256": "fcd4639a3ad3862501b562c8086e2053e33806e3ec34174debfd63fd845bdef8"
+ },
+ {
+  "file": "rel-3358008I6IEH1VUCXE19-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/3358008I6IEH1VUCXE19/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:36Z",
+  "bytes": 2986,
+  "sha256": "659e5c26d468d5e27e35dbcbd5384fa9112726a2b2bf489e25d87e1f170bec90"
+ },
+ {
+  "file": "rel-254900CSJGVBZ6CA9D24-direct-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/254900CSJGVBZ6CA9D24/direct-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:38Z",
+  "bytes": 1234,
+  "sha256": "460895d0ae8f70fa3eca1f7fdfc08289ebdb4bddbae8db7a79e65aa04b747fc1"
+ },
+ {
+  "file": "rel-254900CSJGVBZ6CA9D24-ultimate-parent.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/254900CSJGVBZ6CA9D24/ultimate-parent-relationship",
+  "accessed_utc": "2026-12-15T21:06:40Z",
+  "bytes": 1238,
+  "sha256": "d6b3e9ce6517d6cf523a344dc59b8ad1f8011631f49da45557ed42e3b1e4bb56"
+ },
+ {
+  "file": "rel-253400XSJ4C01YMCXG44-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400XSJ4C01YMCXG44/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:42Z",
+  "bytes": 1611,
+  "sha256": "806fc1338a6cb71f1bd3554006eabfa57c0de2c6bf25b919f915b9fc5ab73870"
+ },
+ {
+  "file": "rel-5493009YJ817TFZ7IY48-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/5493009YJ817TFZ7IY48/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:44Z",
+  "bytes": 7417,
+  "sha256": "4f7d6019e0596c1b85e217c2fae7653cce39150f96d29a20a8a50b882531af58"
+ },
+ {
+  "file": "rel-549300LCJ1UJXHYBWI24-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/549300LCJ1UJXHYBWI24/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:46Z",
+  "bytes": 7544,
+  "sha256": "3c3d45465781c2d389c1cbc7141536fa5431ac65cdf53d81776737fd44ac7d3c"
+ },
+ {
+  "file": "rel-253400YGMAHH3EQH3G74-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/253400YGMAHH3EQH3G74/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:48Z",
+  "bytes": 1691,
+  "sha256": "a84ad1b0b5602119de20115204d6ed7593056d8eb1de262f05bcb279ff346124"
+ },
+ {
+  "file": "rel-549300F4ZEG3A9JDGZ08-direct-children.json",
+  "url": "https://api.gleif.org/api/v1/lei-records/549300F4ZEG3A9JDGZ08/direct-child-relationships?page%5Bsize%5D=200",
+  "accessed_utc": "2026-12-15T21:06:50Z",
+  "bytes": 1689,
+  "sha256": "94ba2571c3fcaafd944147c0b52974b2ce6ab4632a9865b26c5a5722903ba013"
+ }
+]

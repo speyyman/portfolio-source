@@ -6,7 +6,6 @@ kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "listings from 24 February 2022 to 14 December 2026", "short": "2022–2026"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["sanctions-lag", "name-matching", "name-matching-threshold", "ownership-control", "sanctions-years", "sanctions-list"]
 order: 2

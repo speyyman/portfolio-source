@@ -194,6 +194,7 @@ th { font: var(--t-xs) / 1.6 var(--mono); color: var(--text-3); width: 30%; }
 /* ---- plates */
 figure { margin: 40px 0; }
 .plate { counter-increment: plate; min-width: 0; }
+.plate.plain { counter-increment: none; }
 .plate-label { display: flex; align-items: baseline; gap: 12px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule-strong); }
 .plate-label::before { content: 'Plate ' counter(plate); text-transform: uppercase; white-space: nowrap; }
 .plate-label span { font: 600 var(--t-sm) / 1.5 var(--sans); color: var(--text); letter-spacing: 0; }
@@ -260,6 +261,7 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
   .control label { grid-column: 1 / -1; }
   .plate-area { padding: 12px; }
   .plate-area table { font-size: var(--t-xs); }
+  .prose table { display: block; overflow-x: auto; }
   .plate-area th, .plate-area td { padding-right: 6px; }
   .lede { font-size: 1.5rem; }
 }

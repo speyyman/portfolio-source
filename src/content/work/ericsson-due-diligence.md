@@ -6,7 +6,6 @@ kind: "Desk review"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "fiscal 2015 to 2025, US cases 2019 to 2024", "short": "2015–2025"}
-updated: "December 2026"
 downloaded: "2026-12-14"
 code: ["ericsson-due-diligence", "ericsson-ratios", "ownership-screen", "ownership-control"]
 order: 1

@@ -6,7 +6,6 @@ kind: "System"
 status: "done"
 date: "2026-10-22"
 period: {"label": "Built", "value": "2026", "short": "2026"}
-updated: "December 2026"
 order: 1
 see: ["streaming-platform"]
 sources: []

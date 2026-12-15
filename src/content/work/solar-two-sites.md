@@ -7,7 +7,6 @@ kind: "Working paper"
 status: "done"
 date: "2026-10-23"
 period: {"label": "Covers", "value": "plants scored July 2024 to December 2025", "short": "2024–2025"}
-updated: "December 2026"
 order: 1
 path: "/research/solar-two-sites/"
 see: ["solar-yield-forecast"]

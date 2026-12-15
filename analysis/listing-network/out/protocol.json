@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "purpose": "Fixed before any final window was run. build.py --stage final reads it and changes nothing.",
+ "pairs": {
+  "tested": [
+   "us-eu",
+   "us-uk",
+   "us-either"
+  ],
+  "headline": "us-either",
+  "label_text": {
+   "us-eu": "US to EU",
+   "us-uk": "US to UK",
+   "us-either": "US to UK or EU"
+  },
+  "not_possible": "UK to US, UK to EU, EU to US, EU to UK: the graph file holds US-listed organisations only and gives no UK or EU entries, links or later US dates. These four directions are not run."
+ },
+ "development_cutoffs": [
+  "2023-01-01",
+  "2023-07-01",
+  "2024-01-01",
+  "2024-07-01",
+  "2025-01-01"
+ ],
+ "final_windows": [
+  [
+   "2025-07-01",
+   "2026-01-01"
+  ],
+  [
+   "2026-01-01",
+   "2026-07-01"
+  ]
+ ],
+ "label_months": 6,
+ "candidates": "Russian organisations with a valid tax number, US-listed on or after 2022-02-24 and before the cutoff, not on the other list before the cutoff.",
+ "label": "Listed by the other list (UK, EU, or either) in the six months from the cutoff, matched by tax number.",
+ "features": {
+  "model": [
+   "days_since_us",
+   "n_programmes",
+   "batch_mate",
+   "has_lei",
+   "action_size",
+   "degree",
+   "seed_nbrs_1",
+   "seed_nbrs_2",
+   "ppr",
+   "adamic_adar",
+   "addr_shares_seed",
+   "addr_shares_any",
+   "gleif_seed",
+   "wcc_has_seed",
+   "wcc_size"
+  ],
+  "model_set": "all",
+  "attributes": [
+   "days_since_us",
+   "n_programmes",
+   "batch_mate",
+   "has_lei",
+   "action_size"
+  ]
+ },
+ "model": {
+  "kind": "logistic regression",
+  "penalty_type": "L2",
+  "model_penalty": 0.01,
+  "attributes_penalty": 0.01,
+  "iterations": 300,
+  "seed": 20261215,
+  "fit_on": "all candidates at the five development cutoffs, pooled, one fit per pair"
+ },
+ "rules": {
+  "B0": "random, expected precision is the base rate",
+  "B1": "recency",
+  "B2": "batch",
+  "B3": "link",
+  "B4": "attributes"
+ },
+ "best_rule": {
+  "us-eu": "attributes",
+  "us-uk": "recency",
+  "us-either": "recency"
+ },
+ "best_rule_choice": "the highest mean precision at 20 over the four forward-chained development tests, then mean AUC",
+ "selection": {
+  "method": "forward chaining on the development cutoffs: fit on earlier cutoffs, score the next one, four tests",
+  "options_tried": {
+   "feature_sets": {
+    "all": 15,
+    "core": 12,
+    "lean": 8
+   },
+   "penalties": [
+    0.01,
+    0.1,
+    1.0
+   ]
+  },
+  "chosen_by": "highest mean precision at 20 over the three label definitions and four tests, then mean AUC"
+ },
+ "primary_metric": {
+  "name": "precision at k",
+  "k": 20,
+  "pooled": "hits in the top k of each final window over 2 k"
+ },
+ "second_metric": {
+  "name": "AUC",
+  "pooled": "pairs of one later-listed and one other candidate are compared inside a window, then added over both windows"
+ },
+ "also_reported_k": [
+  25,
+  50,
+  100
+ ],
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 20261215,
+  "unit": "candidates, resampled with replacement inside each final window, the two windows kept apart",
+  "paired": "one draw is used for the model and the rule in every difference",
+  "interval": "2.5th and 97.5th percentiles"
+ },
+ "success_rule": "The model beats the best simple rule for a pair only if the paired bootstrap 95% interval of the difference in precision at 20 (model minus rule) excludes zero on the high side. If it includes zero or lies below, the verdict is did_not_beat.",
+ "minimum_positives": 20,
+ "too_few_positives": "A pair with fewer than 20 later listings in the final windows is reported with its count and no verdict.",
+ "label_sensitivity": "Same orderings with a looser label. A later listing also counts when the other list holds an organisation with the same normalised name and no tax number.",
+ "data": {
+  "edges_sha256": "b3ec19d757a9dddda74cd7d6bcae8fb7d1ed942386f4bcd7c54541048ccaaf12"
+ },
+ "protocol_hash": "f6b711ee1f1acf43911c2d96a61f72fadacfa4b8431c6cea81c3c4ee9fae19bc"
+}

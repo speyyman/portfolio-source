@@ -26,7 +26,6 @@ const work = defineCollection({
     /** What the page covers or when it was built, for example { label: 'Covers', value: '1989 to 2025', short: '1989–2025' }. */
     period: period.optional(),
     /** The month of the last substantive change, such as "December 2026". */
-    updated: z.coerce.string().optional(),
     /** When the data was downloaded (ISO date, US Central time). Data pages only. */
     downloaded: z.coerce.string().optional(),
     /** Names of the analysis folders behind the page, linked from the Code row once the repository is public. */

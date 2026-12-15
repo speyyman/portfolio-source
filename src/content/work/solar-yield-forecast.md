@@ -6,7 +6,6 @@ kind: "Capstone"
 status: "done"
 date: "2026-10-22"
 period: {"label": "Team project", "value": "2022 to 2023, re-run 14 December 2026", "short": "2022–2023"}
-updated: "December 2026"
 code: ["solar-capstone"]
 order: 2
 see: ["solar-two-sites"]

@@ -1,0 +1,273 @@
+---
+title: "Sanctions lists as a network"
+navTitle: "Listing network"
+summary: "I built a graph of the organisations on the US sanctions list and tested whether their links predicted which ones the UK and the EU listed next. They did not beat a simple rule. The page also has the tool that prints its own backtest first."
+group: "Sanctions and due diligence"
+kind: "Tool and research"
+status: "done"
+date: "2026-12-15"
+period: {"label": "Covers", "value": "US listings from 24 February 2022, UK and EU listings to 14 December 2026", "short": "2022–2026"}
+downloaded: "2026-12-14"
+code: ["listing-network"]
+order: 3
+see: ["sanctions-lag"]
+plates: 6
+sources: ["OFAC Specially Designated Nationals list", "UK Sanctions List", "EU consolidated financial sanctions list", "GLEIF LEI and relationship records", "Neo4j Graph Data Science manual"]
+stats: [{"k": "later UK or EU listings in the final test", "v": "43"}, {"k": "candidates ranked in the final test", "v": "5,689"}, {"k": "differences between Neo4j and Python", "v": "0"}]
+facts: [{"k":"Screened","v":"Organisations only, no people"},{"k":"Test","v":"Strict time split, later UK and EU listings as labels"},{"k":"Built with","v":"Neo4j 2026.11.0 and Python"},{"k":"Tool","v":"Command line and browser view, Python standard library"}]
+---
+
+import NetworkFigure from '../../components/NetworkFigure.tsx'
+
+The US sanctions list links many organisations to each other. I wanted to know whether those links tell you anything about what the UK and the EU list next. So I built a graph of the listed organisations and tested it on past dates. At each date I ranked the US-listed companies the UK and EU had not listed yet. Then I counted how many of them the UK or EU listed in the following six months.
+
+The graph model did not beat the best simple rule in any pair. The US to EU pair has too few later listings for a verdict. The US to UK pair and the combined UK or EU pair both came out as "did not beat". The model did not beat the baseline, which is the best simple rule for the pair. So this graph signal is not shown to predict later listings. What I can offer is a test that was set up in advance, and a small tool that prints its own backtest before it prints a ranking.
+
+## Scope
+
+**What I read**
+
+- Organisations on the US list, with the links the list states between them.
+- Shared addresses, US action dates and programme codes.
+- GLEIF parent records for the companies that have an LEI.
+- The UK and EU lists, only to find out which US-listed companies they listed later.
+
+**What I left out**
+
+- People, vessels and aircraft. They are never loaded.
+- Companies with no valid Russian tax number. They cannot be matched across lists.
+- Names. The page and the tool show list IDs and counts only.
+- Whether any listing was right. A high score says nothing about that.
+
+**In short.** The graph model did not beat the best simple rule for any pair. The model found one later listing in the 40 places it had in the top 20, and the intervals are wide.
+
+## Why this question
+
+The US lists Russian organisations first, and the UK and EU follow for some of them.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> My [timing and matching page](/work/sanctions-lag/) measures how long they take. This page asks a different question. Can the structure of the US list say which companies come next?
+
+The idea is simple. If a company is linked to organisations the UK already listed, it may be a likely next listing. A link could be an owner, a company it acts for, a parent company or a shared address. That is a claim I can test on past dates, so I did.
+
+## What already exists
+
+I looked for earlier work before I wrote any of this. Each line below links to its source, and I accessed all of them on 15 December 2026.
+
+- OpenSanctions publishes code that loads its data into Neo4j.<sup><a href="#s9">9</a></sup> It stores the data and does not predict anything.
+- One open project builds an ownership graph in Neo4j from public registers and sanctions lists. It predicts undisclosed ownership links.<sup><a href="#s8">8</a></sup>
+- A commercial service backtests court, ownership, director and procurement ties against later designations.<sup><a href="#s7">7</a></sup> It measures how many designated entities its signals flagged in advance. I could not check whether it also compares with simple rules.
+- Two trackers show which entries one authority lists and another does not, on the day you look.<sup><a href="#s10">10</a></sup><sup><a href="#s11">11</a></sup> They describe the gap and do not rank anything.
+
+I did not find an open tool that ranks one list against another. I did not find one that shows its own backtest against simple rules first either. I searched on 15 December 2026, and I may have missed one. So the backtest idea is not new. What I add is the target, which is a follow-on listing by another authority, and the official lists as the only data. The code is open and it runs from one committed file.
+
+## Data and graph
+
+The graph holds 10,146 listed organisations from the US list.<sup><a href="#s1">1</a></sup> It adds 49 organisations that appear only in GLEIF records, as parents or children of listed ones.<sup><a href="#s4">4</a></sup> A listed organisation is a node. A shared address is a node too. Links between them are the edges.
+
+<figure class="plate" id="plate-1">
+<p class="plate-label"><span>Links between listed organisations</span></p>
+<div class="plate-area"><img src="/work/listing-network/links.svg" alt="Bars by link type. 1,400 owned or controlled, 876 provide support to, 85 act on behalf of, 23 own or are associates of, 66 are parent company links, and 6,112 pairs share an address." width="320" height="172" /></div>
+<figcaption>Organisation to organisation links in the graph, by type. The address bar counts pairs of organisations.</figcaption>
+<p class="source">Source: the US list and GLEIF.<sup><a href="#s1">1</a></sup><sup><a href="#s4">4</a></sup> Code: analysis/listing-network/.</p>
+</figure>
+
+The Neo4j model is small. An organisation node can be owned by another, support it, act for it or be linked to it, using the types the US list gives. A parent company link comes from GLEIF. An organisation can sit at an address. I counted 394 addresses held by more than one organisation. They make 1,244 address links and 6,112 pairs of organisations.
+
+I used Neo4j 2026.11.0 community edition with Graph Data Science 2026.11.0.<sup><a href="#s6">6</a></sup> It computes fifteen features for each company. Five come from the US list itself. They are how long ago it was listed, how many programmes it is under, whether it was listed in the same action as an organisation the UK or EU already listed, whether it has an LEI, and how big its action was. Ten come from the graph. They include its links, how many already-listed organisations sit one and two links away, personalised PageRank, Adamic-Adar, shared addresses, and the size of its connected component.
+
+The same features are also computed in plain Python. The two paths agree. I compared them at seven cutoffs with a tolerance of 1e-06 and found 0 differences. The Python path is what the tool and the published numbers use.
+
+**What the graph leaves out.** 1,877 links to people, vessels and aircraft were dropped. So a shared individual owner is invisible. The US list gives no date for a link, so I can only count a link once both organisations were listed. GLEIF records are as of the day I read them, not as of any cutoff. That is a small leak in the model's favour, and it did not help.
+
+## The test
+
+The test is a strict time split. At a cutoff date I use only what was dated before it. Then I look forward six months.
+
+- **Candidates.** Russian organisations with a valid tax number, listed by the US on or after 24 February 2022 and before the cutoff, and not yet on the other list.
+- **Seeds.** Organisations the other list had already listed before the cutoff.
+- **Label.** The other list lists the candidate in the six months after the cutoff, matched by tax number.
+
+I fitted and chose everything on five development cutoffs, from 1 January 2023 to 1 January 2025, six months apart. The model was fitted on earlier cutoffs and scored on the next one. That gave four forward tests. The final test used two cutoffs, 1 July 2025 and 1 January 2026, with the two six-month windows pooled.
+
+<figure class="plate" id="plate-2">
+<p class="plate-label"><span>Candidates and later listings at each date</span></p>
+<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/candidates-narrow.svg" width="320" /><img src="/work/listing-network/candidates.svg" alt="For each pair, bars of candidates at seven cutoffs, with the later-listed part marked. At 1 January 2025 the US to UK pair has 51 later listings and the UK or EU pair has 70. Most other cutoffs have between 3 and 24." width="600" /></picture></div>
+<figcaption>Grey bars are development cutoffs and gold bars are final. The darker part is the companies listed within six months.</figcaption>
+<p class="source">Source: the US, UK and EU lists.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> Code: analysis/listing-network/.</p>
+</figure>
+
+Later listings are rare. At the 1 July 2025 cutoff the combined pair had 2,838 candidates, and 22 were listed within six months. Only 597 of those candidates had any link, and 39 sat next to a seed. At the 1 January 2025 cutoff 70 were listed. In the US to UK pair, 51 of them came at that one cutoff, against 3 to 7 at the four other development cutoffs.
+
+**Fixed in advance.** I wrote the test down before I ran the final windows. The file `out/protocol.json` holds the cutoffs, the features, the penalty, the choice of simple rule and the success rule. It carries the hash f6b711ee1f1a. I committed it before the final run, and the final stage reads it and changes nothing. The code refuses to run the final stage a second time.
+
+**The simple rules.** Five orderings compete with the graph model. Random is the base rate. Recency puts the newest US listings first. Batch puts first the companies listed in the same US action as a seed. Link puts first the companies with a direct link to a seed. Attributes is a logistic regression on the five US-list features alone. For each pair, the best rule was picked on the development cutoffs only. It was attributes for US to EU, and recency for US to UK and for UK or EU.
+
+**The success rule.** The graph model beats the best simple rule for a pair only if the 95% bootstrap interval of the difference in precision in the top 20 lies wholly above zero. The bootstrap resamples candidates 10,000 times. A pair with fewer than 20 later listings gets its count and no verdict. The model is a logistic regression with an L2 penalty of 0.01.
+
+## Results
+
+<figure class="plate" id="plate-3">
+<p class="plate-label"><span>Precision in the top 20, final windows</span></p>
+<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/precision-narrow.svg" width="320" /><img src="/work/listing-network/precision.svg" alt="For each pair, one dot per method with a 95% interval. Every interval starts at zero. The model's best value is 0.025 and the best simple rules reach 0.050. Random is 0.003, 0.005 and 0.008." width="600" /></picture></div>
+<figcaption>Share of the top 20 that the other list listed within six months. Lines are 95% bootstrap intervals.</figcaption>
+<p class="source">Source: the US, UK and EU lists.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> Code: analysis/listing-network/.</p>
+</figure>
+
+| Pair | Later listings | Candidates | Graph model | Best simple rule | Verdict |
+|---|---|---|---|---|---|
+| US to EU | 18 | 5,912 | 0.000 (0.000 to 0.000) | attributes 0.000 (0.000 to 0.000) | no verdict, too few |
+| US to UK | 28 | 5,871 | 0.025 (0.000 to 0.075) | recency 0.000 (0.000 to 0.025) | did not beat |
+| US to UK or EU | 43 | 5,689 | 0.025 (0.000 to 0.075) | recency 0.000 (0.000 to 0.050) | did not beat |
+
+The table gives precision in the top 20 over both final windows. Candidates and later listings are counted across both windows together. Random picks reach the base rate, which is under 0.01 in every pair.
+
+The graph model's 0.025 is one hit in 40 places. The difference from the best rule is 0.025 for US to UK, with an interval of 0.000 to 0.075. For UK or EU it is 0.025 with an interval of -0.050 to 0.075. Both intervals include zero, so neither pair passes the rule I set. Other rules did as well or better. In the US to UK and UK or EU pairs, batch and link each put 2 later listings in the top 20, the model put 1 and recency put none. In the US to EU pair, nothing put one in.
+
+The top 20 is a short list, so I also looked at longer ones.
+
+<figure class="plate" id="plate-4">
+<p class="plate-label"><span>Precision as the list gets longer</span></p>
+<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/curve-narrow.svg" width="320" /><img src="/work/listing-network/curve.svg" alt="For each pair, precision in the top k from 10 to 300 for the model and the best simple rule, with chance as a line. The lines cross several times and stay close to chance." width="600" /></picture></div>
+<figcaption>Gold is the graph model and green is the best simple rule. Grey is chance. The k axis is on a log scale.</figcaption>
+<p class="source">Source: the US, UK and EU lists.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> Code: analysis/listing-network/.</p>
+</figure>
+
+The lines cross and stay low. In the UK or EU pair the model scored 0.050 in the top 10 and 0.020 in the top 100, where chance is under 0.01. At 100 the model's interval was 0.005 to 0.045, and the best rule's 0.015 sat inside it. I fixed k at 20 before the final run, so I don't read more into 100 than that.
+
+AUC points the same way. It measures how often a later-listed company outranks another candidate, and 0.5 is chance. Every AUC in the final windows sits close to 0.5. Adding the graph features gave a lower AUC than the five US-list features alone in all three pairs.
+
+<figure class="plate" id="plate-5">
+<p class="plate-label"><span>What the score leans on</span></p>
+<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/coefs-narrow.svg" width="320" /><img src="/work/listing-network/coefs.svg" alt="Standardised coefficients with 95% intervals for the UK or EU model. The largest are the same action as a seed at -0.362 and days since US listing at -0.224. The graph features are all 0.110 or smaller in size." width="600" /></picture></div>
+<figcaption>Standardised coefficients of the UK or EU model. Bars are 95% intervals over 200 refits on resampled development rows.</figcaption>
+<p class="source">Source: the US list and GLEIF.<sup><a href="#s1">1</a></sup><sup><a href="#s4">4</a></sup> Code: analysis/listing-network/.</p>
+</figure>
+
+The score leans on US-list attributes. The two largest coefficients are being in the same action as a seed and days since the US listing. Both are negative. The graph features are small, and most are negative too. That includes the number of links. A company with more links to listed organisations did not score higher. That is the opposite of the idea I set out to test.
+
+**The development evidence was already weak.** Over the four forward tests, the model's mean precision in the top 20 was 0.0125 for US to UK, 0.025 for US to EU and 0.05 for UK or EU. Random was under 0.02 in each pair. In the same tests recency scored 0.1625 for both US to UK and UK or EU. The cutoff of 1 January 2025 held 51 and 70 later listings, far more than the others. Mean AUC for the model was close to 0.5 for US to EU. In the final windows recency scored 0.000. So the rule that looked strongest in development did nothing later, and the model never looked strong.
+
+**Label sensitivity.** The strict label counts a later listing only when the tax number matches. A looser label also counts a same-name entry that has no tax number. It raises the later listings to 39, 30 and 59. The verdicts do not change. US to UK and UK or EU stay at "did not beat", and the US to EU pair also reads "did not beat" with the larger count.
+
+## The review tool
+
+I wrapped the method in a small tool called `review.py`, so anyone can rerun it. It needs Python and the graph file in the code folder. This command ranks the US-listed companies at 1 July 2025 against later UK listings.
+
+```powershell
+python -I review.py --from us --to uk --cutoff 2025-07-01 --k 5 --format table
+```
+
+This is its real output, run from the folder with the committed files.
+
+```listnet-example
+BACKTEST FOR THIS PAIR
+  pair: list US ranked against later listings by list UK
+  final windows: 2025-07-01 to 2026-01-01, 2026-01-01 to 2026-07-01
+  candidates 5871, later listings 28, base rate 0.0048
+  precision at 20: model 0.025 (0.000 to 0.075) | best rule (recency) 0.000 (0.000 to 0.025) | random 0.005
+  precision at 25: model 0.020 (0.000 to 0.060) | best rule (recency) 0.000 (0.000 to 0.060) | random 0.005
+  precision at 50: model 0.010 (0.000 to 0.030) | best rule (recency) 0.020 (0.000 to 0.050) | random 0.005
+  precision at 100: model 0.005 (0.000 to 0.020) | best rule (recency) 0.010 (0.000 to 0.025) | random 0.005
+  verdict: The model did NOT beat the best simple rule (recency). A request for the model is ordered by that rule.
+
+A ranking for review. It is not a finding about any organisation.
+
+listnet | list US to list UK | cutoff 2025-07-01 | showing 5 of 2924 candidates
+Inputs: links between organisations stated by the US list, shared addresses, US action dates and GLEIF parent records, all dated before the cutoff. Organisations only. 132 organisations already on list UK before the cutoff.
+Ordered by the simple rule 'recency' because the model did not beat it in the backtest for this pair.
+ordered by: recency
+
+ rank          id      score  later   top features (contribution to the log odds)                 seeds that drove it
+    1       53331          -  no      -                                                           -
+    2       53332          -  no      -                                                           -
+    3       53334          -  no      -                                                           -
+    4       52177          -  no      -                                                           -
+    5       52179          -  no      -                                                           -
+
+In this list: 0 of 5 rows were listed by list UK within 6 months after the cutoff (precision 0.000).
+
+A ranking for review. It is not a finding about any organisation.
+```
+
+The backtest comes first and cannot be hidden. Here it says the model did not beat the best simple rule, which is recency. So the tool ordered the list by recency and said so. That is why the score and feature columns are empty. None of these five rows was listed by the UK within six months.
+
+Only the US to UK and US to EU directions work. The graph file holds US-listed organisations and no UK or EU entries or links. So the UK or EU list cannot be ranked, and the combined label has no command. The tool also takes `--explain` with an OFAC ID to show one row in full, and `--format html` for a single file you can open in a browser. It writes IDs and numbers and never a name. The code and a short guide sit in the analysis folder `listing-network`.
+
+The plate below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Click a dot to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
+
+<figure class="plate plain" id="network-poster">
+<div class="plate-area"><img src="/work/listing-network/network-poster.svg" alt="Network of the top 25 candidates at 1 July 2025 for US to EU, 0 later-listed, 4 seeds shown." width="600" height="430" /></div>
+<figcaption>Static view for the first final cutoff, in case scripts are off.</figcaption>
+</figure>
+
+<NetworkFigure client:visible src="/work/listing-network/network.json" n={6} alt="Links around the selected organisation in the top 25 of the ranked list." caption="Each dot is an organisation on the US list. Lines are links the list states, shared addresses and parent companies. Pick a date to see the top 25 at that date. Click a dot to see why it scored as it did." />
+
+## What the method does not show
+
+- **That a link predicts a listing.** The graph model did not beat the best simple rule for any pair.
+- **A forecast for any company.** A high score is not a reason to list anyone.
+- **That a company without a later listing was missed.** Each authority has its own law and its own evidence.
+- **Anything about companies with no tax number on the list, or about people.** They are outside the test.
+- **Whether any listing was right.** The tool ranks. It does not judge.
+
+The risks are real, and I list them here.
+
+1. **Few later listings.** There are 18, 28 and 43 in the final windows. The intervals are wide, and one extra hit moves the top 20 by 0.025.
+2. **No dates on links.** The US list does not date its links. My rule bounds the leak and cannot measure it. A later change to an old link is invisible.
+3. **A strict label.** Matching by tax number misses real listings of companies that carry no number. The looser label shows this changes the counts and not the verdicts.
+4. **One day for each list.** I read the lists as published on one day. Entries removed before then are not counted.
+5. **GLEIF as of the download day.** Parent records count at every cutoff. That favours the model, and it still lost.
+6. **Package listings.** A package is a group of companies listed on one date. The same-action feature can pick up a package through one shared date, with nothing in the graph behind it.
+7. **Accusation risk.** A ranked list of named-by-ID companies can be misread as a list of suspects. The tool prints a fixed note on every output because of this.
+
+## What this adds up to
+
+The graph signal I tested is not shown to predict later UK or EU listings. The simple rules did as well or better, and the graph features pulled the score down slightly. What is worth keeping is the setup.
+
+**It supports**
+
+- The graph model did not beat the best simple rule in any pair. The UK or EU difference in the top 20 was 0.025, with an interval of -0.050 to 0.075.
+- The test is too small to rule a small effect out. With 18, 28 and 43 later listings, the intervals run from zero to about 0.075 or more.
+- A looser label gives the same verdicts.
+- The Neo4j and standard-library paths give the same feature tables, with 0 differences at seven cutoffs.
+- A fixed protocol with a stated success rule can report a null result without argument.
+
+**It does not support**
+
+- A claim that links between listed organisations lead to later listings.
+- A forecast for any company. A high score says nothing about whether any listing was right.
+- A claim about companies with no tax number on the list, about people, or about any list other than the US to UK and US to EU directions.
+- Legal or compliance advice.
+
+**What I would do next**
+
+- Rerun the test each time the UK or EU adds a package. The tool does it in under a minute.
+- Use dated archive copies of the US list to measure the link leak.
+- Test the other four directions once the UK and EU entries and their links are in the graph file.
+- Look at package listings on their own, since one date is shared by many companies.
+
+## Method notes
+
+- A list is not the full set of blocked parties.<sup><a href="#s5">5</a></sup> A company missing from a list may still be blocked.
+- Only entries for organisations are read. People, vessels and aircraft are dropped before anything is stored, and no name is written to any output.
+- A Russian tax number has ten digits and a check digit. Only numbers that pass the check are used.
+- I tried three feature sets, with 15, 12 and 8 features, and penalties of 0.01, 0.1 and 1.0. I used the development cutoffs only. The choice was the full set of 15 and 0.01.
+- All random draws use the seed 20261215. Same input gives the same output, byte for byte.
+- The US lists and the UK and EU files were downloaded on 14 December 2026. GLEIF records were read on 15 December 2026.
+- Neo4j 2026.11.0 and Graph Data Science 2026.11.0, community edition. Both paths use the same personalised PageRank, with 100 iterations at most.
+- The pairs US to UK, US to EU and the combined UK or EU label were tested. UK to US, UK to EU, EU to US and EU to UK were not, because the graph file holds no UK or EU entries.
+- I dropped the test of held-out link prediction I first planned, because another open project already works on it.<sup><a href="#s8">8</a></sup>
+
+## Sources
+
+1. <span id="s1"></span>US Treasury, Office of Foreign Assets Control, [Sanctions List Service](https://sanctionslist.ofac.treas.gov/Home/SdnList), enhanced XML, accessed 2026-12-14. US government work.
+2. <span id="s2"></span>Foreign, Commonwealth and Development Office, [UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list), accessed 2026-12-14. Open Government Licence v3.0.
+3. <span id="s3"></span>European Commission, [consolidated financial sanctions list](https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions), accessed 2026-12-14. Reuse allowed with acknowledgement.
+4. <span id="s4"></span>Global Legal Entity Identifier Foundation, [LEI records and relationship records](https://api.gleif.org/api/v1/lei-records), accessed 2026-12-15. Licence: [CC0](https://www.gleif.org/en/meta/lei-data-terms-of-use). GLEIF does not endorse this page.
+5. <span id="s5"></span>OFAC, [FAQ 91: What lists does OFAC maintain?](https://ofac.treasury.gov/faqs/91), accessed 2026-12-15. A list is not the full set of blocked parties.
+6. <span id="s6"></span>Neo4j, [Graph Data Science manual](https://neo4j.com/docs/graph-data-science/current/), accessed 2026-12-15.
+7. <span id="s7"></span>Linzalytics, [Backtesting the watchlist](https://linzalytics.com/intel/journal/backtesting-predictive-signals.html), published 2026-06-15, accessed 2026-12-15.
+8. <span id="s8"></span>BOIE, [open-source project on GitHub](https://github.com/m-wlod/boie), MIT licence, accessed 2026-12-15.
+9. <span id="s9"></span>OpenSanctions, [followthemoney-graph](https://github.com/opensanctions/followthemoney-graph), accessed 2026-12-15.
+10. <span id="s10"></span>Apolika, [Listed here, not there](https://apolika.com/sanctions/divergence), accessed 2026-12-15.
+11. <span id="s11"></span>Middle East Forum, [Sanctions Comparator method](https://sanctions.meforum.org/method), accessed 2026-12-15.
+
+Reuse: the US files are works of the US federal government, which are not subject to US copyright ([17 U.S.C. 105](https://www.law.cornell.edu/uscode/text/17/105), accessed 2026-12-14). No endorsement by the Treasury is implied.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 172" width="320" height="172" role="img" font-family="IBM Plex Mono, monospace" font-size="13" style="fill:var(--ink2)">
+<style>:root{--bg:#161615;--ink:#ECE7DC;--ink2:#BBB5A8;--rule:#33312C;--rs:#4D4A43;--band:#242321;--rec:#C9A362;--met:#94B3A2;--img:#BD8D91;--neu:#7B766B;}@media (prefers-color-scheme:light){:root{--bg:#E9E5DC;--ink:#141414;--ink2:#46423B;--rule:#D2CCBF;--rs:#9D968A;--band:#DFDACE;--rec:#8F6A1E;--met:#3F6F58;--img:#94545B;--neu:#77726A;}}</style><rect width="100%" height="100%" style="fill:var(--bg)"/>
+<title>Links between listed organisations by type</title>
+<desc>Owned or controlled: 1400. Provides support to: 876. Acts on behalf of: 85. Owns or associate of: 23. Parent company: 66. Shared address pairs: 6112.</desc>
+<text x="0.0" y="14.0" text-anchor="start" font-size="13" style="fill:var(--ink2)">Links between organisations</text>
+<text x="0.0" y="40.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Owned or controlled</text>
+<rect x="150.0" y="30.0" width="25.7" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="41.0" text-anchor="end" font-size="13" style="fill:var(--ink)">1,400</text>
+<text x="0.0" y="64.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Provides support to</text>
+<rect x="150.0" y="54.0" width="16.1" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="65.0" text-anchor="end" font-size="13" style="fill:var(--ink)">876</text>
+<text x="0.0" y="88.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Acts on behalf of</text>
+<rect x="150.0" y="78.0" width="1.6" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="89.0" text-anchor="end" font-size="13" style="fill:var(--ink)">85</text>
+<text x="0.0" y="112.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Owns or associate of</text>
+<rect x="150.0" y="102.0" width="1.0" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="113.0" text-anchor="end" font-size="13" style="fill:var(--ink)">23</text>
+<text x="0.0" y="136.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Parent company</text>
+<rect x="150.0" y="126.0" width="1.2" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="137.0" text-anchor="end" font-size="13" style="fill:var(--ink)">66</text>
+<text x="0.0" y="160.0" text-anchor="start" font-size="11" style="fill:var(--ink2)">Shared address pairs</text>
+<rect x="150.0" y="150.0" width="112.0" height="13.0" style="fill:var(--rec)"/>
+<text x="316.0" y="161.0" text-anchor="end" font-size="13" style="fill:var(--ink)">6,112</text>
+</svg>

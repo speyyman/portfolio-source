@@ -7,7 +7,6 @@ status: "done"
 see: ["plate"]
 date: "2026-10-24"
 period: {"label": "Built", "value": "October to November 2026", "short": "2026"}
-updated: "December 2026"
 order: 3
 sources: ["Leissa 1969","Ritz 1909","Narita 2022","Waller 1939","Faraday 1831","Rayleigh 1894"]
 links: [{"label":"Source and tests","href":"https://github.com/speyyman/chladni"}]

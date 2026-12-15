@@ -5,3 +5,4 @@ dist
 .vercel
 analysis/*/raw/
 __pycache__/
+analysis/listing-network/neo4j.env
