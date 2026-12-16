@@ -1,6 +1,6 @@
 ---
 title: "Asylum decisions for Afghans and Sudanese"
-summary: "Protection rates at first decision in each country that decided claims from Afghanistan and Sudan, from UNHCR's records. Caseloads differ, so the rates are not a test of fairness."
+summary: "Protection rates at first decision in each country that decided claims from Afghanistan and Sudan, from UNHCR's records."
 group: "Conflict, displacement and aid"
 kind: "Data analysis"
 status: "done"
@@ -11,7 +11,7 @@ code: ["asylum-decisions"]
 order: 5
 plates: 2
 sources: ["UNHCR Refugee Population Statistics Database, asylum decisions"]
-licence: "Data: CC BY 4.0, UNHCR. No endorsement by UNHCR is implied."
+licence: "Data: CC BY 4.0, UNHCR"
 stats: [{"k": "of Afghan first decisions granted protection, Germany, 2025", "v": "65.8%"}, {"k": "of the same, United Kingdom, 2025", "v": "38.3%"}, {"k": "of the same, Greece, 2025", "v": "97.4%"}]
 facts: [{"k":"Unit","v":"Persons, first decision only"}]
 ---
@@ -52,25 +52,13 @@ Germany and the United Kingdom both fell after a peak. Germany went from 99.5% i
 
 At first instance in 2025, the share of Afghans granted protection ranged from 38.3% in the United Kingdom to 100% in Pakistan, among countries that decided at least 1,000 cases. For Sudanese it ranged from 55.8% in France to 99.7% in Egypt. The rates say where decisions differ. They don't say why.
 
-**The evidence supports**
+**What stands out**
 
 - Where a claim is decided goes with very different first-instance outcomes.
 - Two large deciders fell after a peak. Germany went from 99.5% to 65.8% and the United Kingdom from 99.1% to 38.3%.
 - The form of protection differs. Switzerland protected 94.8% of Afghans and gave refugee status to 57.1%.
 
-**It does not support**
-
-- That the same person would be refused in one country and accepted in another. The rates don't control for age, family, route or backlog.
-- Whether any decision was right. Each case turns on its own facts.
-- Final outcomes, since appeals and other levels are excluded. Germany's 29,163 Afghans recognised at another level in 2025 show how much that can leave out.
-- Closed cases, which the rate leaves out and which are many in some places.
-- Equal systems, since some rates come from UNHCR's own decisions and others from governments.
-
-**What I would do with it**
-
-- Compare the same level and year.
-- Say "first instance, persons" when I quote a rate.
-- Look at appeal and repeat-application levels before judging a country's outcomes.
+These are first decisions, so appeals can change the picture. Germany's 29,163 Afghans recognised at another level in 2025 show by how much. Caseloads also differ between countries, so a gap in rates doesn't mean the same person would get a different answer.
 
 ## Method notes
 
@@ -81,6 +69,6 @@ At first instance in 2025, the share of Afghans granted protection ranged from 3
 
 ## Sources
 
-1. <span id="s1"></span>UNHCR, [Refugee Population Statistics Database](https://www.unhcr.org/refugee-statistics/), asylum decisions, accessed 2026-12-14.
+1. <span id="s1"></span>UNHCR, [Refugee Population Statistics Database](https://www.unhcr.org/refugee-statistics/), asylum decisions, accessed 2026-12-14. No endorsement by UNHCR is implied.
 2. <span id="s2"></span>UNHCR, [terms of use for datasets](https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets), accessed 2026-12-14.
 3. <span id="s3"></span>UNHCR, [Refugee Data Finder: data content](https://www.unhcr.org/refugee-statistics/methodology/data-content), which defines the stages of procedure (FI first instance, RA repeat or reopened applications, JR judicial review), accessed 2026-12-15.

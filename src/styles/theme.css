@@ -94,11 +94,10 @@ main { min-height: 60vh; counter-reset: plate; }
 
 /* ---- the wall */
 .page-title { margin: 0; padding: 40px var(--pad) 20px; font-size: clamp(3.25rem, 9vw, 8.5rem); font-stretch: 62%; line-height: 0.86; }
-.page-line { margin: 0; max-width: 46ch; padding: 0 var(--pad) 32px; font: 400 1.5rem / 1.3 var(--serif); }
+.page-line { margin: 0; max-width: 60ch; padding: 0 var(--pad) 32px; font: 400 1.5rem / 1.3 var(--serif); }
 .wall-band { margin-top: 24px; }
 .band-title { margin: 40px 0 8px; padding-inline: var(--pad); font-size: clamp(1.75rem, 3.4vw, 2.5rem); font-stretch: 62%; }
 .band-line { max-width: 60ch; margin: 0 0 20px; padding-inline: var(--pad); font: 400 1.25rem / 1.35 var(--serif); color: var(--text-2); }
-.page-line--small { max-width: 60ch; font-size: 1.25rem; color: var(--text-2); }
 .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); grid-auto-flow: dense; gap: 12px; padding: 0 var(--pad); }
 .cover, .cover:visited { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; min-height: 460px; min-width: 0; padding: 24px; background: var(--bg-cover); color: var(--ink-cover); text-decoration: none; }
 .cover:hover { opacity: 0.88; }
@@ -128,12 +127,6 @@ main { min-height: 60vh; counter-reset: plate; }
 .hero h1 { margin: 0; max-width: 16ch; font-size: clamp(3.25rem, 10vw, 9.5rem); }
 .hero h1.face-wide { font-size: clamp(2.5rem, 7vw, 6.5rem); }
 .hero-art { display: block; width: 100%; height: clamp(180px, 30vw, 380px); object-fit: contain; object-position: center bottom; padding: 32px 0; }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(calc(50% - 6px), 240px), 1fr)); gap: 12px; margin: 12px 0 0; padding: 0 var(--pad); }
-.stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 10px; padding: 24px; background: var(--surface-1); }
-.stats div:nth-child(2) { background: var(--accent-bg); color: var(--accent-ink); }
-.stats dt { font: 700 var(--t-sm) / 1.4 var(--sans); }
-@media (max-width: 599px) { .stats div { padding: 16px; } }
-.stats dd { margin: 0; font-weight: 900; font-stretch: 62%; font-size: clamp(2.25rem, 3.4vw, 3.5rem); line-height: 0.95; }
 .column { max-width: calc(var(--measure) + 2 * var(--pad)); margin-inline: auto; padding: 56px var(--pad) 0; min-width: 0; }
 .lede { font: 400 1.875rem / 1.25 var(--serif); color: var(--text); margin-bottom: 32px; }
 .about-entry { margin: 0 0 48px; font-size: var(--t-sm); line-height: 1.5; }

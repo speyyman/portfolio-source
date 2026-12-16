@@ -66,23 +66,13 @@ A day ahead, the model is only 5% better than the past week's average. Past read
 
 On a year the models never saw, the next-hour model earns its place and the day-ahead one barely does. The same-moment models do only a little better than a simple physical estimate.
 
-**The evidence supports**
+**What stands out**
 
 - Next hour: boosted trees cut the error of the better simple method by 22%, from 12.6% to 9.8% of the plant's rating.
 - Same moment: trained models beat the physical estimate by about 5%, from 16.0% to 15.2%.
 - Day ahead: the model is only 5% better than the past week's average, from 17.8% to 16.9%.
 
-**It does not support**
-
-- Other plants or other years. This is one plant and one test year that stops in October.
-- A real-use forecast for the next hour, since I kept hours where the measured sunlight in that hour was above 20 W/m², which a forecaster wouldn't know yet.
-- Any effect on the grid. That needs data about the grid itself.
-- A rerun by readers, since the raw plant data isn't mine to publish.
-- A long range estimate for investors, which we also wanted. Four years of readings are too few.
-
-**What I would do with it**
-
-- Add a weather forecast for day-ahead use, as the two-site study does.
+This is one plant and one test year, which stops in October. The next-hour scores keep hours where the measured sunlight was above 20 W/m², something a live forecaster wouldn't know yet. The next step would be adding a weather forecast for the day ahead, as the two-site study does. The raw plant data isn't mine to share.
 
 ## My part
 

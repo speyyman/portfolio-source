@@ -2,7 +2,7 @@ export type Band = { id: string; title: string; line: string; /** Listed on the 
 
 export const site = {
   name: 'Saeed Peyman',
-  line: "I'm a data scientist and software developer. I take a question from raw data to a working tool or a written study.",
+  line: "I'm a data scientist and software developer. I take a question from raw data to a working tool or a research paper.",
   links: [
     { label: 'GitHub', href: 'https://github.com/speyyman' },
     { label: 'Email', href: 'mailto:saeeeed@duck.com' },
@@ -30,10 +30,10 @@ export const site = {
   themeColors: { dark: '#0c0c0c', light: '#f4f1ea' },
   /** The four bands of the home page, in order. A work entry's `group` is its band's title. */
   bands: [
-    { id: 'conflict', title: 'Conflict, displacement and aid', line: 'Public records on violence, displacement, asylum, aid and rights. Most of it is about Sudan.', research: true },
+    { id: 'conflict', title: 'Conflict, displacement and aid', line: 'Violence, displacement, asylum, aid and rights, from public records.', research: true },
     { id: 'forecasting', title: 'Forecasting research', line: 'Solar power forecasts, scored against simple baselines.', research: true },
     { id: 'sanctions', title: 'Sanctions and due diligence', line: 'What public filings and sanctions lists show about companies.', research: true },
-    { id: 'builds', title: 'Things I built', line: 'Tools and simulations, and a backend that never launched.', research: false },
+    { id: 'builds', title: 'Things I built', line: 'Tools, simulations and a streaming backend.', research: false },
   ] satisfies Band[] as Band[],
   /** Groups from before the bands, still shown on the Research page until the content is moved. */
   legacyResearchGroups: ['Data & research'],

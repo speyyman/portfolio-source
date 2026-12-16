@@ -14,10 +14,11 @@ plates: 16
 sources: ["UCDP GED 26.1", "UCDP Candidate Events", "UNHCR Refugee Population Statistics Database", "OCHA Financial Tracking Service", "OCHA Humanitarian Programme Cycle data"]
 licence: "Data: CC BY 4.0. Figures and derived data CC BY 4.0"
 stats: [{"k": "deaths recorded since 15 April 2023, best estimate", "v": "96,993"}, {"k": "low to high", "v": "41,574–119,978"}, {"k": "displaced at the end of 2025", "v": "12,900,343"}, {"k": "reported against the 2025 plan", "v": "$1.66 of $4.16 billion"}]
+links: [{"label":"Kaggle notebook: violence and counts","href":"https://www.kaggle.com/code/saeedpeyman/sudan-recorded-violence-and-how-counts-change"},{"label":"Kaggle notebook: displacement","href":"https://www.kaggle.com/code/saeedpeyman/displacement-from-sudan-2015-to-2025"}]
 facts: [{"k":"Units","v":"Recorded events, people at year end, and US dollars reported"}]
 ---
 
-I put this together to understand the war in Sudan from the public record. It has four parts, and each uses its own source and its own unit, so I don't add them to one another.
+I put this together to understand the war in Sudan from the public record. It has four parts, each with its own source and its own way of counting.
 
 - [Violence](#violence-recorded-in-sudan): what has been recorded, and how uncertain it is.
 - [Death counts](#preliminary-and-final-death-counts): how far the first counts for 2025 moved, in Sudan and elsewhere.
@@ -219,7 +220,7 @@ I keep three groups apart: **internally displaced people (IDPs)**, who are displ
 <p class="plate-label"><span>People from Sudan displaced, end of each year</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/displacement/plate-1-narrow.svg" width="320" height="400" /><img src="/work/displacement/plate-1.svg" alt="Stacked bars for the end of each year from 2015 to 2025, showing internally displaced people, refugees and asylum-seekers. The total rises steeply in 2023 and 2024 and is lower at the end of 2025." width="520" height="380" /></picture></div>
 <figcaption>Stacked year-end stocks. The legend carries the values for the last bar. Internally displaced people are the largest group in every year.</figcaption>
-<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. No endorsement by UNHCR is implied. Code: analysis/displacement/.</p>
+<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. Code: analysis/displacement/.</p>
 </figure>
 
 At the end of 2022 the total was 4,476,743. A year later it was 10,803,647, and at the end of 2024 it was 14,336,878. By the end of 2025 it was 1,436,535 lower. The lower total doesn't mean things simply got better. Internally displaced people fell by 2,420,661, while refugees rose by 726,364 and asylum-seekers by 257,762. The same data also record 2,913,113 returns of internally displaced people and 651,456 returns of refugees in 2025.
@@ -230,7 +231,7 @@ At the end of 2022 the total was 4,476,743. A year later it was 10,803,647, and 
 <p class="plate-label"><span>Where refugees and asylum-seekers from Sudan lived, end-2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/displacement/plate-2-narrow.svg" width="320" height="508" /><img src="/work/displacement/plate-2.svg" alt="Figures of people, one per 50,000, for each host country. Chad has the most, followed by Egypt, Libya and South Sudan." width="520" height="491" /></picture></div>
 <figcaption>Each figure is 50,000 people. A cut figure is a remainder. The eight largest host countries, then all others together.</figcaption>
-<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. No endorsement by UNHCR is implied. Code: analysis/displacement/.</p>
+<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. Code: analysis/displacement/.</p>
 </figure>
 
 There were 3,761,034 refugees and asylum-seekers from Sudan. Chad hosted 1,334,595 of them, or 35.5%. Chad, Egypt and Libya together hosted 2,807,962, or 74.7%. The mix differs by country. In Chad nearly all are recorded as refugees. In Egypt 796,517 are recorded as asylum-seekers and 37,684 as refugees. That depends on how each country registers and decides claims, so it doesn't tell you who needs more help.
@@ -250,7 +251,7 @@ There were 3,761,034 refugees and asylum-seekers from Sudan. Chad hosted 1,334,5
 </table>
 </div>
 <figcaption>The war years. Earlier years are in the chart above. A change in a stock is not the number of people who fled, because returns, births, deaths, recognition of claims and data revisions move it too.</figcaption>
-<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. No endorsement by UNHCR is implied. Code: analysis/displacement/.</p>
+<p class="source">Source: <a href="https://www.unhcr.org/refugee-statistics/">UNHCR Refugee Population Statistics Database</a> (<a href="https://data.humdata.org/dataset/unhcr-population-data-for-sdn">UNHCR's Sudan dataset on HDX</a>). Licence: <a href="https://www.unhcr.org/what-we-do/data-and-publications/data-and-statistics/terms-use-datasets">CC BY 4.0</a>. Totals and charts are derived from the data. Code: analysis/displacement/.</p>
 </figure>
 
 <!-- /part:displacement -->
@@ -326,9 +327,9 @@ Sudan's plan asked for US$198.8 for each person it aimed to reach, and US$79.5 w
 
 ## What this adds up to
 
-UCDP records a best estimate of 96,993 direct deaths in Sudan from 15 April 2023 to the end of 2025, within a range of 41,574 to 119,978. UNHCR counts 12,900,343 people from Sudan as displaced at the end of 2025. The 2025 response plan asked for $4.16 billion and $1.66 billion was reported, 40% of it. Each figure is a floor or a partial record in its own way, and none of them measures the whole cost of the war.
+UCDP records a best estimate of 96,993 direct deaths in Sudan from 15 April 2023 to the end of 2025, within a range of 41,574 to 119,978. UNHCR counts 12,900,343 people from Sudan as displaced at the end of 2025. The 2025 response plan asked for $4.16 billion and $1.66 billion was reported, 40% of it. Each one shows part of the war, and the whole cost is larger than any of them.
 
-**The evidence supports**
+**What stands out**
 
 - 2025 is the deadliest year recorded since 1989, at 75,174 (20,890 to 90,837).
 - 58.4% of the best estimate since April 2023 is in two El Fasher summary records.
@@ -337,19 +338,7 @@ UCDP records a best estimate of 96,993 direct deaths in Sudan from 15 April 2023
 - Chad, Egypt and Libya together host 74.7% of refugees and asylum-seekers from Sudan.
 - UN agencies were the first recipient of 65.3% of the money reported to the 2025 plan. National and local NGOs appear for 1.4%.
 
-**It does not support**
-
-- A death toll of the war, since hunger and disease are outside the definition.
-- A general bias in preliminary counts. Across the world some countries rose, some fell and the largest hardly moved.
-- Reading the 2025 fall in displacement as recovery.
-- Judging what reached people from reported funding.
-
-**What I would do with it**
-
-- Quote every death figure as a range and call it recorded direct deaths.
-- Label preliminary counts as preliminary, and treat an early count as a floor where access is cut off.
-- Quote internal and cross-border displacement separately, as year-end stocks.
-- Quote the 40% together with the money per person in need.
+If you quote these, give deaths as a range, since they count direct deaths in recorded events. Hunger and disease come on top. The fall in displacement during 2025 doesn't by itself mean recovery.
 
 ## Method notes
 

@@ -1,6 +1,6 @@
 ---
 title: "Ericsson: a public-filings review"
-summary: "What Ericsson's filings and the US Justice Department's releases show: eleven years of results, two US bribery resolutions, what is still open, and a sanctions check of its registered subsidiaries. Filings only. This isn't legal or investment advice."
+summary: "What Ericsson's filings and the US Justice Department's releases show: eleven years of results, two US bribery resolutions, what is still open, and a sanctions check of its registered subsidiaries."
 group: "Sanctions and due diligence"
 kind: "Desk review"
 status: "done"
@@ -13,10 +13,10 @@ see: ["sanctions-lag"]
 plates: 4
 sources: ["SEC XBRL company facts for Ericsson and Nokia", "SEC filing list", "Form 20-F for 2025", "US Department of Justice releases", "GLEIF LEI records", "OFAC SDN and alias files", "UK Sanctions List", "UN Security Council Consolidated List", "EU Consolidated Financial Sanctions List"]
 stats: [{"k": "additional US criminal penalty after the 2019 agreement was breached, 2023", "v": "$206,728,848"}, {"k": "matters the 2025 annual report lists as open", "v": "4"}, {"k": "shareholders suing in Sweden", "v": "93"}, {"k": "peak revenue, 2022 (SEK billion)", "v": "271.5"}]
-facts: [{"k":"Subject","v":"Telefonaktiebolaget LM Ericsson"},{"k":"Coverage","v":"Fiscal 2015 to 2025"},{"k":"Screened","v":"Organisation names only, no people"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
+facts: [{"k":"Subject","v":"Telefonaktiebolaget LM Ericsson"},{"k":"Coverage","v":"Fiscal 2015 to 2025"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
 ---
 
-I picked Ericsson to see what public filings and press releases can tell you on their own. The company is Telefonaktiebolaget LM Ericsson, which the US Department of Justice describes as a multinational telecommunications company headquartered in Stockholm.<sup><a href="#s3">3</a></sup> Below is what its filing data, its latest annual report and the department's releases show. This isn't legal or investment advice.
+I picked Ericsson to see what public filings and press releases can tell you on their own. The company is Telefonaktiebolaget LM Ericsson, which the US Department of Justice describes as a multinational telecommunications company headquartered in Stockholm.<sup><a href="#s3">3</a></sup> Below is what its filing data, its latest annual report and the department's releases show.
 
 ## Scope
 
@@ -167,7 +167,7 @@ How often this kind of matching finds a company that is listed is tested on [the
 
 Ericsson has two US criminal resolutions on record, from 2019 and 2023. In the second, the Justice Department said the company had breached the first. The company's own 2025 annual report lists four matters as still open. Its subsidiaries in the public register don't match four sanctions lists by name.
 
-**The evidence supports**
+**What stands out**
 
 - According to the 2019 releases, a criminal penalty of $520,650,432 and $539,920,000 to the SEC, with a stated total of $1,060,570,432.
 - According to the March 2023 release, a plea after breach, adding $206,728,848. The company says the monitorship and the plea agreement ended on 2 June 2024.
@@ -175,18 +175,7 @@ Ericsson has two US criminal resolutions on record, from 2019 and 2023. In the s
 - According to the filings, revenue was SEK 236.7 billion in 2025 against a peak of SEK 271.5 billion in 2022. There were losses in 2017, 2018 and 2023. The 2023 loss goes with a SEK 31.9 billion Vonage goodwill write-down, and a further SEK 14.7 billion was written down in 2024. The 2025 operating margin was 16.3%, against Nokia's 4.4%.
 - The screen covers 40 subsidiaries in the register and found no name match. The registration of the Russian one has lapsed.
 
-**It does not support**
-
-- Any finding that misconduct continues, or any view on the open suits. The company says none has been decided on its merits and that it is defending them.
-- Sanctions clearance. The screen compares names only, applies no ownership rules and covers only companies in the register. A company can be blocked without being listed ([OFAC FAQ 91](https://ofac.treasury.gov/faqs/91)). Joint ventures, minority holdings and people are not screened.
-- Anything about owners, directors, court dockets or press coverage, which I didn't check.
-- Anything about the lists after 14 December 2026. They change often.
-
-**What I would do with it**
-
-- A full review would add court dockets, beneficial ownership and the board, and press in several languages.
-- Watch the Justice Department's Iraq investigation and the rulings on the motions to dismiss.
-- Run the screen again before relying on it.
+The open suits haven't been decided, and the company says it is defending them. The name check is a first pass and not a sanctions clearance, because a company can be blocked without being listed ([OFAC FAQ 91](https://ofac.treasury.gov/faqs/91)). A fuller review would add court dockets, ownership, the board and press in several languages. This page isn't investment advice.
 
 ## Method notes
 

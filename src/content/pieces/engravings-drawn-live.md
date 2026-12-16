@@ -1,7 +1,7 @@
 ---
 title: "Engravings, drawn live"
 lede: "I drew a fern, a sunflower and the moon from their rules, one step at a time. The film is one minute and forty-six seconds, silent, with captions."
-description: "A short silent film that draws a fern from four rules and a die, a sunflower from one angle, and the moon from one rule for light, step by step, in three-tone engraving."
+description: "A short silent film that draws a fern from four rules and a dice, a sunflower from one angle, and the moon from one rule for light, step by step, in three-tone engraving."
 kind: "film"
 project: "plate"
 date: "2026-10-23"
@@ -13,7 +13,7 @@ video: {"webm":"/media/engravings-drawn-live/engravings-drawn-live-1920x1080.web
 
 The film shows three plates. Each one is drawn by a program from a few rules, and you watch while the rule runs.
 
-The fern is Barnsley’s: four affine maps and a loaded die. The film plots the first points one at a time, with the chosen map lit in the readout, then speeds up until 334,176 points have landed and the fern is there.
+The fern is Barnsley’s: four affine maps and a loaded dice. The film plots the first points one at a time, with the chosen map lit in the readout, then speeds up until 334,176 points have landed and the fern is there.
 
 The sunflower is Vogel’s model: each seed turns 137.508 degrees from the last and steps out a little. The first seeds go down one by one, then the rest, 619 in all. Then the angle changes to 135 degrees, which makes eight straight rows, and to 137, which tears the head into arms, before going back.
 

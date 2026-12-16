@@ -58,18 +58,6 @@ const ld = paper
         {cover.caption && <p class="hero-meta">{cover.caption}</p>}
       </div>
     </header>
-    {
-      d.stats && (
-        <dl class="stats">
-          {d.stats.map((x) => (
-            <div>
-              <dt>{x.k}</dt>
-              <dd>{x.v}</dd>
-            </div>
-          ))}
-        </dl>
-      )
-    }
     <div class="column">
       <p class="lede">{d.summary}</p>
       <Infobox item={item} />

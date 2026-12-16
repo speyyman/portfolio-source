@@ -14,7 +14,7 @@ see: ["sanctions-lag"]
 plates: 6
 sources: ["OFAC Specially Designated Nationals list", "UK Sanctions List", "EU consolidated financial sanctions list", "GLEIF LEI and relationship records", "Neo4j Graph Data Science manual"]
 stats: [{"k": "later UK or EU listings in the final test", "v": "43"}, {"k": "candidates ranked in the final test", "v": "5,689"}, {"k": "differences between Neo4j and Python", "v": "0"}]
-facts: [{"k":"Screened","v":"Organisations only, no people"},{"k":"Test","v":"Strict time split, later UK and EU listings as labels"},{"k":"Built with","v":"Neo4j 2026.11.0 and Python"},{"k":"Tool","v":"Command line and browser view, Python standard library"}]
+facts: [{"k":"Test","v":"Strict time split, later UK and EU listings as labels"},{"k":"Built with","v":"Neo4j 2026.11.0 and Python"},{"k":"Tool","v":"Command line and browser view, Python standard library"}]
 ---
 
 import NetworkFigure from '../../components/NetworkFigure.tsx'
@@ -200,42 +200,23 @@ The figure below uses the same data. It shows the network around the top of the 
 
 <NetworkFigure client:visible src="/work/listing-network/network.json" n={6} alt="Links around the selected organisation in the top 25 of the ranked list." caption="Each dot is an organisation on the US list. Lines are links the list states, shared addresses and parent companies. Pick a date to see the top 25 at that date. Click a dot to see why it scored as it did." />
 
-## What the method does not show
+## Reading the scores
 
-- **That a link predicts a listing.** The graph model did not beat the best simple rule for any pair.
-- **A forecast for any company.** A high score is not a reason to list anyone.
-- **That a company without a later listing was missed.** Each authority has its own law and its own evidence.
-- **Anything about companies with no tax number on the list, or about people.** They are outside the test.
-- **Whether any listing was right.** The tool ranks. It does not judge.
+A high score means a company looks connected to the list in the ways I measured. It isn't a reason to list anyone, and the tool says so on every output.
 
-The risks are real, and I list them here.
-
-1. **Few later listings.** There are 18, 28 and 43 in the final windows. The intervals are wide, and one extra hit moves the top 20 by 0.025.
-2. **No dates on links.** The US list does not date its links. My rule bounds the leak and cannot measure it. A later change to an old link is invisible.
-3. **A strict label.** Matching by tax number misses real listings of companies that carry no number. The looser label shows this changes the counts and not the verdicts.
-4. **One day for each list.** I read the lists as published on one day. Entries removed before then are not counted.
-5. **GLEIF as of the download day.** Parent records count at every cutoff. That favours the model, and it still lost.
-6. **Package listings.** A package is a group of companies listed on one date. The same-action feature can pick up a package through one shared date, with nothing in the graph behind it.
-7. **Accusation risk.** A ranked list of named-by-ID companies can be misread as a list of suspects. The tool prints a fixed note on every output because of this.
+The test is small, with 18, 28 and 43 later listings in the final windows, so one extra hit moves the top 20 by 0.025. The US list also doesn't date its links, which my rule limits but can't measure. Matching by tax number misses companies that have none, though a looser label gave the same verdicts.
 
 ## What this adds up to
 
 The graph signal I tested is not shown to predict later UK or EU listings. The simple rules did as well or better, and the graph features pulled the score down slightly. What is worth keeping is the setup.
 
-**It supports**
+**What stands out**
 
 - The graph model did not beat the best simple rule in any pair. The UK or EU difference in the top 20 was 0.025, with an interval of -0.050 to 0.075.
 - The test is too small to rule a small effect out. With 18, 28 and 43 later listings, the intervals run from zero to about 0.075 or more.
 - A looser label gives the same verdicts.
 - The Neo4j and standard-library paths give the same feature tables, with 0 differences at seven cutoffs.
-- A fixed protocol with a stated success rule can report a null result without argument.
-
-**It does not support**
-
-- A claim that links between listed organisations lead to later listings.
-- A forecast for any company. A high score says nothing about whether any listing was right.
-- A claim about companies with no tax number on the list, about people, or about any list other than the US to UK and US to EU directions.
-- Legal or compliance advice.
+- Fixing the protocol and the success rule first made a null result easy to report.
 
 **What I would do next**
 

@@ -58,7 +58,7 @@ Nicaragua fell the most, from 0.676 to 0.077. The Gambia rose the most, from 0.3
 <p class="source">Source: <a href="https://v-dem.net/data/the-v-dem-dataset/">V-Dem dataset v16</a>, Licence: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Code: analysis/civil-liberties/.</p>
 </figure>
 
-## Why I don't publish a league table
+## Why there's no league table
 
 <figure class="plate" id="figure-4">
 <p class="plate-label"><span>The ranks each country could hold, 2025</span></p>
@@ -73,25 +73,14 @@ A rank looks exact. I worked out the best and worst place each of the 179 countr
 
 Of 179 countries and territories, 42 clearly fell between 2015 and 2025 and 12 clearly rose. For the other 125 the ranges overlap, so this test can't tell whether anything changed.
 
-**The evidence supports**
+**What stands out**
 
 - Clear falls outnumber clear rises, 42 to 12.
 - The largest moves were Nicaragua, down from 0.676 to 0.077, and the Gambia, up from 0.327 to 0.880.
 - The single values alone would show a looser picture, with 126 lower and 51 higher.
-- Rank tables overstate precision. The middle country's possible rank covers 34 places, only 6 countries are pinned within 10, and 58 have a range wider than 50.
+- Rank tables look more exact than they are. The middle country's possible rank covers 34 places, only 6 countries are pinned within 10, and 58 have a range wider than 50.
 
-**It does not support**
-
-- Why any score changed. The index is a set of expert judgements combined by a statistical model, and it doesn't measure events directly.
-- "No change" for overlapping ranges. They mean this test can't tell.
-- Movement within the decade, since I compare only the two end years. A country that fell and recovered in between may show no change.
-- A league table. A 68% range is a fairly loose bar, and a stricter one would call fewer changes clear.
-
-**What I would do with it**
-
-- Report a change together with its range.
-- Avoid ranking countries.
-- Use the per-country file for any one country.
+I compare the two end years only, so a fall and recovery in between won't show. For any one country, the per-country file below is the place to look.
 
 ## Method notes
 

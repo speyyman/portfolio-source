@@ -13,7 +13,7 @@ see: ["ericsson-due-diligence"]
 plates: 6
 sources: ["OFAC Specially Designated Nationals list", "UK Sanctions List", "EU consolidated financial sanctions list", "GLEIF LEI records"]
 stats: [{"k": "Russian organisations with a tax number, on all three lists", "v": "29"}, {"k": "median days an EU listing came after the US one, for companies the EU did list", "v": "525"}, {"k": "Cyrillic names that found nothing", "v": "287 of 668"}, {"k": "listed companies found when every register name is used", "v": "161 of 177"}]
-facts: [{"k":"Coverage","v":"Listings from 24 February 2022"},{"k":"Matching","v":"By Russian tax number, then by name"},{"k":"Screened","v":"Organisations only, no people"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
+facts: [{"k":"Coverage","v":"Listings from 24 February 2022"},{"k":"Matching","v":"By Russian tax number, then by name"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
 ---
 
 A company that screens its partners often checks more than one sanctions list, and the lists don't move together. To compare them I first need to know which entry on one list is the same organisation as an entry on another. I match on the Russian tax number first, and the second half of this page tests how far names can do the same job.
@@ -115,7 +115,7 @@ With the other names on each record, including transliterations, 161 matched exa
 
 The US usually lists Russian companies first. The UK and EU list fewer of them, and later. Matching by name, especially across alphabets, misses many that a tax number or the list's own spelling would catch.
 
-**The evidence supports**
+**What stands out**
 
 - The overlap is small. 29 of 3,409 organisations are on all three lists, and 2,801 are on the US list only. That is a minimum, since the UK gives tax numbers for 352 and the EU for 300, against the US's 3,085.
 - When the EU came after the US, the median wait was 525 days. When the UK came after the US, it was 180 days.
@@ -123,18 +123,7 @@ The US usually lists Russian companies first. The UK and EU list fewer of them, 
 - Cyrillic names found their own Latin entry 32.8% of the time by spelling alone and 57% with all four rules. Loosening to 70% similarity brought 97 wrong entries for every 100 right ones.
 - With only legal names, 54 of 177 listed companies were found exactly (31%). With every register name, 161 were (91%).
 
-**It does not support**
-
-- A typical EU delay for any US-listed company. The 525 days covers only companies the EU went on to list. 2,933 organisations the US listed since 24 February 2022 have no dated EU entry with the same tax number on 14 December 2026. For them the wait is still open, or there will be none. The same holds for 2,924 on the UK list.
-- That a later listing is an error. Each authority works under its own law and needs its own evidence.
-- Real-world match rates. The tests use names that are known to be listed, so they are kinder than real screening.
-- Legal or compliance advice.
-
-**What I would do with it**
-
-- Screen on identifiers first.
-- Search every name a register holds, and the list's own Cyrillic names.
-- Treat a US listing as a reason to watch UK and EU exposure, without forecasting it.
+In practice I would screen on tax numbers and other identifiers first, then search every name a register holds, including the lists' own Cyrillic names. The waits above cover companies that did get listed later, and real screening is harder than these tests, which start from names known to be listed.
 
 ## Method notes
 

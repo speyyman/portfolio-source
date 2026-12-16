@@ -20,7 +20,7 @@ const links = [...site.links, ...(code ? [{ label: 'Code for this site', href: c
   <div class="about-topo">
   <header class="page-head">
     <h1>About</h1>
-    <p class="lede">I'm {site.name}, a data scientist and software developer. I take a question from raw data to a working tool or a written study.</p>
+    <p class="lede">I'm {site.name}, a data scientist and software developer. I take a question from raw data to a working tool or a research paper.</p>
   </header>
   <div class="column">
     <div class="prose">
@@ -32,10 +32,8 @@ const links = [...site.links, ...(code ? [{ label: 'Code for this site', href: c
       </p>
       <h2>What this site is</h2>
       <p>
-        Each data page starts from a public source, says what it covers, and ends with what the numbers support and what they don't.
-        The forecasting work is a working paper with its own archive record. The builds are things I made and still use or keep online.
-        Each data page has a check script that fails if a number in the text isn't in the computed results.
-        {code ? <> The <a href={code}>code is public</a>, so you can see how every number was made.</> : null}
+        It's where I keep my data work, a forecasting paper and things I've built. The data work starts from public sources.
+        {code ? <> The <a href={code}>code is public</a>, if you want to see how it was done.</> : null}
       </p>
       <h2>Contact</h2>
     </div>

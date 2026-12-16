@@ -1,7 +1,7 @@
 ---
 title: "Four rules and a fern"
-lede: "A whole fern comes out of four small rules and a die, and a sunflower comes out of one angle. Where does the detail come from, if not from the rules?"
-description: "How a fern grows from four affine maps and a loaded die, a sunflower from one angle, and a bush from a rewriting rule, with live figures you can break. Barnsley’s fern, the golden angle and L-systems, with sources."
+lede: "A whole fern comes out of four small rules and a dice, and a sunflower comes out of one angle. Where does the detail come from, if not from the rules?"
+description: "How a fern grows from four affine maps and a loaded dice, a sunflower from one angle, and a bush from a rewriting rule, with live figures you can break. Barnsley’s fern, the golden angle and L-systems, with sources."
 kind: "essay"
 ownPage: true
 project: "plate"
@@ -11,9 +11,9 @@ meta: [{"k":"Essay","v":"23 October 2026"},{"k":"Figures","v":"Live, drawn with 
 
 import LiveFigure from '../../components/LiveFigure.tsx'
 
-### A plant from a die
+### A plant from a dice
 
-Here is a way to draw a fern. Put a point on a page. Roll a die. Depending on the roll, move the point by one of four rules, and mark where it lands. Roll again and move the new point. Do this sixty thousand times.
+Here is a way to draw a fern. Put a point on a page. Roll a dice. Depending on the roll, move the point by one of four rules, and mark where it lands. Roll again and move the new point. Do this sixty thousand times.
 
 A fern appears, made only of the dots. Nothing in the four rules mentions a leaflet, a stalk or the curl at the tip. Each rule only says how to shrink, turn and shift a point.
 
@@ -37,15 +37,15 @@ There is a theorem behind this. In 1981 John Hutchinson showed that any finite s
 
 A shape defined as “the thing equal to four copies of itself” sounds hard to draw. One way is to start with any picture at all, apply all four maps, keep the four copies, and repeat. The picture converges on the fern whatever you start with. But the number of pieces multiplies by four each round, and after ten rounds there are more than a million.
 
-The other way is the one the die is for, usually called the chaos game. Keep a single point. At each step, choose one map at random and move the point with it. Plot every position.
+The other way is the one the dice is for, usually called the chaos game. Keep a single point. At each step, choose one map at random and move the point with it. Plot every position.
 
 It works because every map shrinks distances. The frond map shrinks least, by a factor of 0.851. So whatever the starting point, after 20 steps it is at most 4% of its starting distance away from the fern, and the next steps only bring it closer. The figure throws away those first 20 points and keeps the rest. From then on the point wanders over the fern and never leaves it.
 
-In 1987 John Elton proved what makes this trustworthy: over a long run, the share of time the point spends in each part of the fern settles to one fixed pattern, whatever the starting point, for all but a vanishingly unlucky run of the die.
+In 1987 John Elton proved what makes this trustworthy: over a long run, the share of time the point spends in each part of the fern settles to one fixed pattern, whatever the starting point, for all but a vanishingly unlucky run of the dice.
 
 ### Why the weights matter
 
-The die is loaded. Barnsley’s weights pick the frond map 85 times in 100, each leaflet map 7 times, and the stem map once. Here is the fern with those weights, and with sliders for all four.
+The dice is loaded. Barnsley’s weights pick the frond map 85 times in 100, each leaflet map 7 times, and the stem map once. Here is the fern with those weights, and with sliders for all four.
 
 <LiveFigure client:visible n={2} spec={{"kind":"fern","alt":"Barnsley’s fern drawn from 60,000 points with weights 1, 85, 7 and 7.","caption":"The chaos game, 60,000 points every time. The sliders set each map’s weight; the readout shows the weights as probabilities. Try equal weights, then a weight of zero."}} />
 
@@ -57,7 +57,7 @@ Press Equal weights. Same maps, same 60,000 points. The bottom of the plant is t
 
 The reason is in the climb. Each frond step moves the point one rung up the fern, so reaching the tip takes the frond map many times in a row. With Barnsley’s weights, ten frond steps in a row happen about one time in five. With equal weights, about one time in a million. The upper fern is there, in the mathematics. The dots just almost never get to it.
 
-There is a sensible way to load the die: give each map a share in proportion to how much area it keeps, which is the absolute value of its determinant, ad − bc. The frond keeps 72% of the area, the leaflets about 10% and 11%. Shared out, that is 77, 11 and 12, and nothing at all for the stem, which flattens everything to a line and so keeps no area. With a weight of zero the stalk would never be drawn. Barnsley’s 85, 7, 7 and 1 lean further towards the frond and keep a little for the stem. Paul Bourke’s notes on the fern, dated 1988, put it simply: with the right probabilities it emerges much faster and more evenly than with equal chances.
+There is a sensible way to load the dice: give each map a share in proportion to how much area it keeps, which is the absolute value of its determinant, ad − bc. The frond keeps 72% of the area, the leaflets about 10% and 11%. Shared out, that is 77, 11 and 12, and nothing at all for the stem, which flattens everything to a line and so keeps no area. With a weight of zero the stalk would never be drawn. Barnsley’s 85, 7, 7 and 1 lean further towards the frond and keep a little for the stem. Paul Bourke’s notes on the fern, dated 1988, put it simply: with the right probabilities it emerges much faster and more evenly than with equal chances.
 
 Now set one weight to zero. With the left leaflet at zero, the left leaflets do not just lose the bottom one. They vanish at every scale, on every frond, because every left leaflet anywhere is made by that one map. With the stem at zero, every stalk disappears and the leaflets float. A rule in this system applies at every scale at once.
 
@@ -127,7 +127,7 @@ J. H. Elton, “An ergodic theorem for iterated maps”, Ergodic Theory and Dyna
 
 P. Bourke, “How to create the IFS fern”, paulbourke.net/fractals/ifs/.
 
-A. Hurwitz, “Ueber die angenäherte Darstellung der Irrationalzahlen durch rationale Brüche”, Mathematische Annalen 39 (1891) 279–284, doi:10.1007/BF01206656.
+A. Hurwitz, “Ueber dice angenäherte Darstellung der Irrationalzahlen durch rationale Brüche”, Mathematische Annalen 39 (1891) 279–284, doi:10.1007/BF01206656.
 
 H. Vogel, “A better way to construct the sunflower head”, Mathematical Biosciences 44 (1979) 179–189, doi:10.1016/0025-5564(79)90080-4.
 

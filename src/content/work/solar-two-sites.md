@@ -11,8 +11,8 @@ order: 1
 path: "/research/solar-two-sites/"
 see: ["solar-yield-forecast"]
 sources: ["NREL PVDAQ","Open-Meteo (GFS, ECMWF)","ERA5"]
-links: [{"label":"PDF","href":"/research/solar-two-sites/solar-two-sites-v1.pdf"},{"label":"Code","href":"https://github.com/speyyman/solar-two-sites"},{"label":"Zenodo","href":"https://doi.org/10.5281/zenodo.23604923"}]
-facts: [{"k":"Status","v":"Working paper, version 1.0, not peer reviewed"},{"k":"Author","v":"Saeed Peyman, independent researcher"},{"k":"DOI","v":"10.5281/zenodo.23604923"}]
+links: [{"label":"PDF","href":"/research/solar-two-sites/solar-two-sites-v1.pdf"},{"label":"Code","href":"https://github.com/speyyman/solar-two-sites"},{"label":"Kaggle notebook","href":"https://www.kaggle.com/code/saeedpeyman/how-much-of-a-solar-forecast-is-skill"},{"label":"Zenodo","href":"https://doi.org/10.5281/zenodo.23604923"}]
+facts: [{"k":"Status","v":"Working paper, version 1.0"},{"k":"Author","v":"Saeed Peyman, independent researcher"},{"k":"DOI","v":"10.5281/zenodo.23604923"}]
 citation: {"title":"How much of a solar forecast is skill? A two-site day-ahead study with public data","version":"1.0","doi":"10.5281/zenodo.23604923","pdf":"/research/solar-two-sites/solar-two-sites-v1.pdf"}
 ---
 
@@ -93,7 +93,7 @@ I read those days one at a time in [Where the forecast failed](/writing/where-th
 
 A physical model with two fitted numbers gets most of the skill. Boosted trees add a little at Arbuckle (+0.25 against +0.19) and nothing I could measure at Kersey. The rest of the error is mostly in how weather becomes power at one plant, and in the plants themselves.
 
-**The evidence supports**
+**What stands out**
 
 - Boosted trees beat smart persistence by about a quarter at both plants: +0.25 and +0.22.
 - Better weather would help Kersey (+0.22 to +0.29) and hardly Arbuckle (+0.25 to +0.26).
@@ -101,23 +101,13 @@ A physical model with two fitted numbers gets most of the skill. Boosted trees a
 - The nominal 80% intervals held 59% and 65% of hours, so they are too narrow.
 - Many of the worst days were plant problems. Leaving out the days flagged as plant anomalies raises skill to +0.29 and +0.25.
 
-**It does not support**
-
-- Any claim about cloudy or humid climates, since neither plant is one.
-- Diagnoses of plant faults. I had no maintenance logs, so the failure categories are descriptions.
-- Tuned performance, since I fixed the hyperparameters in advance.
-
-**What I would do with it**
-
-- Score a forecast against smart persistence and a calibrated physical model, not against persistence alone.
-- Check the plant data before blaming the weather forecast.
-- Recalibrate the intervals before anyone relies on them.
+If I were using this, I would score forecasts against smart persistence and a calibrated physical model, check the plant data before blaming the weather, and recalibrate the intervals.
 
 ## Limitations
 
 I used two plants, and neither is a cloudy, humid site. They were the public plants I found with data in the years the forecast archive covers. Kersey has 16 months, ten of them scored. The first test month has about five and a half months of training history. Weather is hourly at a single grid point. Plant faults are inferred from power, power factor and weather. Without maintenance logs the failure categories are descriptions, not diagnoses. Hyperparameters were fixed in advance and not tuned.
 
-This is a new, independent study of my own. My earlier [team capstone on solar yield](/work/solar-yield-forecast/) prompted it, and it shares no code, data or analysis with that work.
+The study grew out of my earlier [team capstone on solar yield](/work/solar-yield-forecast/).
 
 ## Read and reuse
 

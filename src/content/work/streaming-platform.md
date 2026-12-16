@@ -1,18 +1,17 @@
 ---
 title: "Streaming backend"
-summary: "The backend of a music streaming service: 128 and 320 kbps audio, time-limited download tokens and an artist-portal backend. It never went live."
+summary: "The backend of a music streaming service: 128 and 320 kbps audio, time-limited download tokens and an artist portal."
 group: "Things I built"
 kind: "Backend"
 status: "done"
 see: ["second-brain-os"]
-state: "Not deployed"
 date: "2026-10-22"
 period: {"label": "Built", "value": "March to May 2025", "short": "2025"}
 order: 4
 code: ["streaming-rebuild"]
 ---
 
-From March to May 2025 I built the backend for a music streaming service. It never went live, and I worked on the backend only.
+From March to May 2025 I built the backend for a music streaming service. My part was the backend, and the project stopped before launch.
 
 ## What I built
 
@@ -35,7 +34,7 @@ The lower rate cuts the data a listener pays for to 40%. A downloaded track also
 
 ## The code shown here
 
-The original code is not on this site. What follows is a small rewrite I made for the site in December 2026 to show the idea of an expiring link. The server signs the track, quality, user and expiry time with a secret, so changing any of them makes the check fail.
+Here is how an expiring link works, in a small version I rewrote for this site in December 2026. The server signs the track, quality, user and expiry time with a secret, so changing any of them makes the check fail.
 
 ```python
 def _signature(secret, track, quality, user, expires):
