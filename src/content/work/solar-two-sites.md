@@ -41,7 +41,7 @@ Against smart persistence, gradient-boosted trees on GFS forecasts reach a skill
 
 Errors are root-mean-square errors as fractions of each plant’s AC rating, so 0.2 means a typical miss of roughly a fifth of the plant’s full output. Skill is the share of the baseline’s error a forecaster removes: zero is no better than the baseline, one is perfect.
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Skill against smart persistence</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/skill.svg"><img src="/research/solar-two-sites/skill.svg" alt="Dot-and-whisker chart of skill against smart persistence for seven forecasters at Arbuckle and Kersey. Boosted trees on GFS reach +0.25 and +0.22; persistence is below zero at both sites." width="520" height="211" loading="lazy" /></a></div>
 <figcaption>Skill against smart persistence, with 95% block-bootstrap intervals. One is perfect, zero is no better than the baseline.</figcaption>
@@ -67,7 +67,7 @@ Better weather would help Kersey somewhat and Arbuckle hardly at all. Giving the
 
 What does not travel is the relation between one site’s forecasts and one plant’s behaviour. Trained at the other plant, the trees keep less than half their gain at Arbuckle and about three quarters at Kersey. That part of the result is about one place.
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Error by clearness of the day</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/by_sky.svg"><img src="/research/solar-two-sites/by_sky.svg" alt="Error by the day’s measured clearness at both plants. Every forecaster is best on clear days and worst on overcast ones." width="514" height="181" loading="lazy" /></a></div>
 <figcaption>Error by how clear the day turned out to be. The classes use the outcome, so they say where error falls, not what a forecaster could know.</figcaption>
@@ -77,7 +77,7 @@ What does not travel is the relation between one site’s forecasts and one plan
 
 Arbuckle’s summers are easy for everything: from June to August the baseline’s error is 0.121 and the trees reach only +0.13. Winter and spring are where forecasting pays, at +0.27 and +0.28. Kersey’s record holds one of each season, and two of them are partial. Its strongest is spring (+0.35, March and April 2025 only) and its weakest is autumn (+0.05).
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Error month by month</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/monthly.svg"><img src="/research/solar-two-sites/monthly.svg" alt="Monthly error for smart persistence, the calibrated physical model and the boosted trees. Arbuckle’s summers are low for all three. Arbuckle’s error rises again from mid-2025." width="513" height="175" loading="lazy" /></a></div>
 <figcaption>Monthly error for the baseline, the calibrated physical model and the boosted trees, all on GFS forecasts.</figcaption>

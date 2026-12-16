@@ -196,7 +196,7 @@ figure { margin: 40px 0; }
 .plate { counter-increment: plate; min-width: 0; }
 .plate.plain { counter-increment: none; }
 .plate-label { display: flex; align-items: baseline; gap: 12px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule-strong); }
-.plate-label::before { content: 'Plate ' counter(plate); text-transform: uppercase; white-space: nowrap; }
+.plate-label::before { content: 'Figure ' counter(plate); text-transform: uppercase; white-space: nowrap; }
 .plate-label span { font: 600 var(--t-sm) / 1.5 var(--sans); color: var(--text); letter-spacing: 0; }
 .plate-area { background: var(--surface-1); padding: 16px; min-width: 0; }
 figcaption { margin-top: 8px; font-size: var(--t-sm); line-height: 1.5; color: var(--text-2); }
@@ -271,3 +271,9 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---- contour lines behind the About page */
+main:has(.about-topo) { overflow-x: clip; }
+.about-topo { position: relative; isolation: isolate; }
+.about-topo::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--text); opacity: .06; pointer-events: none;
+  -webkit-mask: url(/topo.svg) top center / max(100%, 1600px) auto repeat-y; mask: url(/topo.svg) top center / max(100%, 1600px) auto repeat-y; }

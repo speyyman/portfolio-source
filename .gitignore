@@ -6,3 +6,4 @@ dist
 analysis/*/raw/
 __pycache__/
 analysis/listing-network/neo4j.env
+kaggle/*/kernel-metadata.json

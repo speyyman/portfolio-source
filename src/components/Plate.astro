@@ -1,5 +1,5 @@
 ---
-// A numbered plate. Numbers follow document order (the label counts itself); `n` sets the anchor.
+// A numbered figure. Numbers follow document order (the label counts itself); `n` sets the anchor.
 interface Props {
   n?: number
   title: string
@@ -13,8 +13,8 @@ interface Props {
 const { n, title, caption, source, licence, src, alt = '', wide } = Astro.props
 ---
 
-<figure class:list={['plate', { 'plate--wide': wide }]} id={n ? `plate-${n}` : undefined}>
-  <p class="plate-label" id={n ? `plate-${n}-title` : undefined}><span>{title}</span></p>
+<figure class:list={['plate', { 'plate--wide': wide }]} id={n ? `figure-${n}` : undefined}>
+  <p class="plate-label" id={n ? `figure-${n}-title` : undefined}><span>{title}</span></p>
   <div class="plate-area">
     {src ? <img src={src} alt={alt} /> : <slot />}
   </div>

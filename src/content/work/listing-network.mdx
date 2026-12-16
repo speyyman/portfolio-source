@@ -62,7 +62,7 @@ I did not find an open tool that ranks one list against another. I did not find 
 
 The graph holds 10,146 listed organisations from the US list.<sup><a href="#s1">1</a></sup> It adds 49 organisations that appear only in GLEIF records, as parents or children of listed ones.<sup><a href="#s4">4</a></sup> A listed organisation is a node. A shared address is a node too. Links between them are the edges.
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Links between listed organisations</span></p>
 <div class="plate-area"><img src="/work/listing-network/links.svg" alt="Bars by link type. 1,400 owned or controlled, 876 provide support to, 85 act on behalf of, 23 own or are associates of, 66 are parent company links, and 6,112 pairs share an address." width="320" height="172" /></div>
 <figcaption>Organisation to organisation links in the graph, by type. The address bar counts pairs of organisations.</figcaption>
@@ -87,7 +87,7 @@ The test is a strict time split. At a cutoff date I use only what was dated befo
 
 I fitted and chose everything on five development cutoffs, from 1 January 2023 to 1 January 2025, six months apart. The model was fitted on earlier cutoffs and scored on the next one. That gave four forward tests. The final test used two cutoffs, 1 July 2025 and 1 January 2026, with the two six-month windows pooled.
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Candidates and later listings at each date</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/candidates-narrow.svg" width="320" /><img src="/work/listing-network/candidates.svg" alt="For each pair, bars of candidates at seven cutoffs, with the later-listed part marked. At 1 January 2025 the US to UK pair has 51 later listings and the UK or EU pair has 70. Most other cutoffs have between 3 and 24." width="600" /></picture></div>
 <figcaption>Grey bars are development cutoffs and gold bars are final. The darker part is the companies listed within six months.</figcaption>
@@ -104,7 +104,7 @@ Later listings are rare. At the 1 July 2025 cutoff the combined pair had 2,838 c
 
 ## Results
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Precision in the top 20, final windows</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/precision-narrow.svg" width="320" /><img src="/work/listing-network/precision.svg" alt="For each pair, one dot per method with a 95% interval. Every interval starts at zero. The model's best value is 0.025 and the best simple rules reach 0.050. Random is 0.003, 0.005 and 0.008." width="600" /></picture></div>
 <figcaption>Share of the top 20 that the other list listed within six months. Lines are 95% bootstrap intervals.</figcaption>
@@ -123,7 +123,7 @@ The graph model's 0.025 is one hit in 40 places. The difference from the best ru
 
 The top 20 is a short list, so I also looked at longer ones.
 
-<figure class="plate" id="plate-4">
+<figure class="plate" id="figure-4">
 <p class="plate-label"><span>Precision as the list gets longer</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/curve-narrow.svg" width="320" /><img src="/work/listing-network/curve.svg" alt="For each pair, precision in the top k from 10 to 300 for the model and the best simple rule, with chance as a line. The lines cross several times and stay close to chance." width="600" /></picture></div>
 <figcaption>Gold is the graph model and green is the best simple rule. Grey is chance. The k axis is on a log scale.</figcaption>
@@ -134,7 +134,7 @@ The lines cross and stay low. In the UK or EU pair the model scored 0.050 in the
 
 AUC points the same way. It measures how often a later-listed company outranks another candidate, and 0.5 is chance. Every AUC in the final windows sits close to 0.5. Adding the graph features gave a lower AUC than the five US-list features alone in all three pairs.
 
-<figure class="plate" id="plate-5">
+<figure class="plate" id="figure-5">
 <p class="plate-label"><span>What the score leans on</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/coefs-narrow.svg" width="320" /><img src="/work/listing-network/coefs.svg" alt="Standardised coefficients with 95% intervals for the UK or EU model. The largest are the same action as a seed at -0.362 and days since US listing at -0.224. The graph features are all 0.110 or smaller in size." width="600" /></picture></div>
 <figcaption>Standardised coefficients of the UK or EU model. Bars are 95% intervals over 200 refits on resampled development rows.</figcaption>
@@ -191,7 +191,7 @@ The backtest comes first and cannot be hidden. Here it says the model did not be
 
 Only the US to UK and US to EU directions work. The graph file holds US-listed organisations and no UK or EU entries or links. So the UK or EU list cannot be ranked, and the combined label has no command. The tool also takes `--explain` with an OFAC ID to show one row in full, and `--format html` for a single file you can open in a browser. It writes IDs and numbers and never a name. The code and a short guide sit in the analysis folder `listing-network`.
 
-The plate below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Click a dot to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
+The figure below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Click a dot to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
 
 <figure class="plate plain" id="network-poster">
 <div class="plate-area"><img src="/work/listing-network/network-poster.svg" alt="Network of the top 25 candidates at 1 July 2025 for US to EU, 0 later-listed, 4 seeds shown." width="600" height="430" /></div>

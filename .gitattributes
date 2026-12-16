@@ -1,0 +1,2 @@
+# The check scripts compare these files byte for byte.
+analysis/**/out/** -text

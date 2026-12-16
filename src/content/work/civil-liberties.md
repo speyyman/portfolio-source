@@ -12,7 +12,7 @@ order: 6
 see: ["sudan-conflict"]
 plates: 4
 sources: ["V-Dem dataset v16"]
-licence: "Plates and derived figures CC BY-SA 4.0"
+licence: "Figures and derived data CC BY-SA 4.0"
 stats: [{"k": "countries and territories", "v": "179"}, {"k": "clearly fell", "v": "42"}, {"k": "clearly rose", "v": "12"}, {"k": "ranges overlap", "v": "125"}]
 facts: [{"k":"Measure","v":"Expert-based index from 0 to 1 (most rights), with a range for each score"}]
 ---
@@ -29,7 +29,7 @@ Experts do not agree exactly, so V-Dem gives each score a range as well as a sin
 
 ## How many moved
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Countries by change in civil liberties, 2015 to 2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/civil-liberties/plate-1-narrow.svg" width="320" height="291" /><img src="/work/civil-liberties/plate-1.svg" alt="Unit chart of 179 squares: 42 countries and territories clearly fell, 125 have overlapping ranges and 12 clearly rose." width="520" height="291" /></picture></div>
 <figcaption>One square is one country or territory. Compare the first and last groups: clear falls outnumber clear rises.</figcaption>
@@ -40,7 +40,7 @@ Without the ranges the picture is looser. The single value was lower in 2025 in 
 
 ## Where it fell most
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>The 12 largest clear falls</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/civil-liberties/plate-2-narrow.svg" width="320" height="548" /><img src="/work/civil-liberties/plate-2.svg" alt="The 12 largest clear falls, each with its 2015 and 2025 values and ranges. Nicaragua falls furthest, followed by Afghanistan, Burkina Faso, Belarus and Myanmar." width="520" height="548" /></picture></div>
 <figcaption>The open circle is 2015 and the filled one 2025. The line through each is its range.</figcaption>
@@ -51,7 +51,7 @@ Nicaragua fell the most, from 0.676 to 0.077. The Gambia rose the most, from 0.3
 
 ## The whole spread
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Distribution of change, 2015 to 2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/civil-liberties/plate-3-narrow.svg" width="320" height="292" /><img src="/work/civil-liberties/plate-3.svg" alt="Dot strip of the change in the index for 179 countries and territories. Most dots sit close to zero; the tail of falls is larger than the tail of rises." width="520" height="238" /></picture></div>
 <figcaption>One dot per country or territory, coloured by whether its ranges overlap.</figcaption>
@@ -60,7 +60,7 @@ Nicaragua fell the most, from 0.676 to 0.077. The Gambia rose the most, from 0.3
 
 ## Why I don't publish a league table
 
-<figure class="plate" id="plate-4">
+<figure class="plate" id="figure-4">
 <p class="plate-label"><span>The ranks each country could hold, 2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/civil-liberties/ranks-narrow.svg" width="320" height="426" /><img src="/work/civil-liberties/ranks.svg" alt="For twenty countries, a bar from the best to the worst rank the uncertainty allows. Most bars are wide, especially near the top and middle." width="600" height="486" /></picture></div>
 <figcaption>Every ninth country in order of score. The dot is its place by the middle estimate.</figcaption>

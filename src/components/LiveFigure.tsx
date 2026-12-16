@@ -96,7 +96,7 @@ export default function LiveFigure({ spec, n: plate }: { spec: LiveFigureSpec; n
   const readout = readoutFor(state)
 
   return (
-    <figure ref={box} id={plate ? `plate-${plate}` : undefined} className="plate live" aria-labelledby={`${id}-caption`}>
+    <figure ref={box} id={plate ? `figure-${plate}` : undefined} className="plate live" aria-labelledby={`${id}-caption`}>
       <p className="plate-label"><span>{TITLES[kind]}</span></p>
       <div className="plate-area">
       <div className="stage" style={{ aspectRatio: `${w} / ${h}` }}>

@@ -20,7 +20,7 @@ Two people can flee the same country and ask for protection for the same kind of
 
 ## 2025 at first decision
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Protection rate at first decision in 2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/asylum-decisions/latest-narrow.svg" width="320" height="480" /><img src="/work/asylum-decisions/latest.svg" alt="Bars of the share of first decisions granting protection in 2025, by host country, for people from Afghanistan and from Sudan. Afghan rates run from 38.3 percent in the United Kingdom to 100 percent in Pakistan. Sudanese rates run from 55.8 percent in France to 99.7 percent in Egypt." width="560" height="480" /></picture></div>
 <figcaption>Gold is refugee status. Green is another kind of protection. Countries with at least 1,000 decisions.</figcaption>
@@ -37,7 +37,7 @@ First-instance decisions are not the whole record. UNHCR's file also lists 29,16
 
 ## How the Afghan rates moved
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Protection rate for people from Afghanistan, by year</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/asylum-decisions/trend-narrow.svg" width="320" height="450" /><img src="/work/asylum-decisions/trend.svg" alt="Six small line charts of the yearly protection rate for Afghans from 2019 to 2025. Germany and the United Kingdom fall sharply after 2023. Greece and Switzerland stay high. Belgium stays low." width="600" height="300" /></picture></div>
 <figcaption>The six countries that decided the most Afghan cases in 2025. The upright line marks 2021.</figcaption>

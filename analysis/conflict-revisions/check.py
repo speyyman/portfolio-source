@@ -19,7 +19,7 @@ check(all(r["final_deaths"] - r["candidate_deaths"] == r["added_deaths"] - r["dr
 check(sum(r["final_deaths"] for r in by.values()) == world["final_deaths"], "countries add up to the world")
 check(by["Sudan"]["final_deaths"] == 75174, "Sudan's final figure matches the Sudan page")
 names = check.out["summary"]["large_up_names"]
-page = (HERE.parents[1] / "src" / "content" / "work" / "conflict-revisions.md").read_text(encoding="utf-8")
+page = plate_kit.part(HERE.parents[1] / "src" / "content" / "work" / "sudan-conflict.md", "revisions")
 check(all(n in page for n in names) and len(names) == check.out["summary"]["large_up"], "the page names every country that rose by more than 25%")
-check.page(HERE.parents[1] / "src" / "content" / "work" / "conflict-revisions.md", extra=(32505, 24173, 1000, 25))
+check.page(HERE.parents[1] / "src" / "content" / "work" / "sudan-conflict.md", extra=(32505, 24173, 1000, 25), only="revisions")
 check.done()

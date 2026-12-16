@@ -77,8 +77,12 @@ const code = codeUrl()
     </footer>
 
     <script>
-      // Plates are numbered in document order; give each its anchor.
-      document.querySelectorAll('figure.plate').forEach((f, i) => (f.id ||= `plate-${i + 1}`))
+      // Figures are numbered in document order; give each its anchor.
+      document.querySelectorAll('figure.plate').forEach((f, i) => (f.id ||= `figure-${i + 1}`))
+      // Older links said #plate-N.
+      const old = location.hash.match(/^#plate-(\d+)$/)
+      if (old && document.getElementById(`figure-${old[1]}`)) location.replace(`#figure-${old[1]}`)
+      else if (/^#figure-\d+$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView()
     </script>
   </body>
 </html>

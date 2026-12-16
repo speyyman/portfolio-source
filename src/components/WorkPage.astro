@@ -111,5 +111,5 @@ const ld = paper
       }
     </div>
   </article>
-  {moved && <script is:inline set:html={`const h = location.hash; if (h === '#essay' || (/^#plate-\\d+$/.test(h) && !document.querySelector(h))) location.replace(${JSON.stringify(pieceBase(moved))} + (h === '#essay' ? '' : h))`} />}
+  {moved && <script is:inline set:html={`const h = location.hash; if (h === '#essay' || (/^#(plate|figure)-\\d+$/.test(h) && !document.querySelector(h))) location.replace(${JSON.stringify(pieceBase(moved))} + (h === '#essay' ? '' : h))`} />}
 </Layout>

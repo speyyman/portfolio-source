@@ -2,10 +2,9 @@ export type Band = { id: string; title: string; line: string; /** Listed on the 
 
 export const site = {
   name: 'Saeed Peyman',
-  line: 'I work with public data on conflict, displacement, aid and sanctions, and I build small tools.',
+  line: "I'm a data scientist and software developer. I take a question from raw data to a working tool or a written study.",
   links: [
     { label: 'GitHub', href: 'https://github.com/speyyman' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/saeed-peyman/' },
     { label: 'Email', href: 'mailto:saeeeed@duck.com' },
   ],
   /**

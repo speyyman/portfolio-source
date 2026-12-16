@@ -9,7 +9,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))  # python -I leaves the script folder off the path
 import build  # noqa: E402
 
-MD = HERE.parents[1] / "src" / "content" / "work" / "displacement.md"
+MD = HERE.parents[1] / "src" / "content" / "work" / "sudan-conflict.md"
 KEYS = [k for k, _, _ in build.PARTS]
 failures = []
 
@@ -60,7 +60,7 @@ def main():
           and max(y["year"] for y in years) == hosts["year"] == 2025 and not any("idmc" in u for u in urls),
           "only end-year population queries; nothing after 2025; no IDMC endpoint")
 
-    md = MD.read_text(encoding="utf-8")
+    md = MD.read_text(encoding="utf-8").split("<!-- part:displacement -->")[1].split("<!-- /part:displacement -->")[0]
     known = set().union(*[numbers_in(v) for k, v in out.items() if k != "provenance"])
     missing = sorted(prose_numbers(md) - known)
     check(not missing, f"every number in the .md is in out/*.json (missing: {missing})")

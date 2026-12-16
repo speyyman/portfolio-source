@@ -20,7 +20,7 @@ A company that screens its partners often checks more than one sanctions list, a
 
 ## How much the lists overlap
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Russian organisations by list</span></p>
 <div class="plate-area"><img src="/work/sanctions-lag/overlap.svg" alt="Bars for each combination of lists. Most matched organisations are on the US list only. Far fewer are on two lists, and 29 are on all three." width="320" height="194" /></div>
 <figcaption>Organisations with a tax number, listed since 24 February 2022.</figcaption>
@@ -33,7 +33,7 @@ Part of that is the data. The US list gives a tax number for 3,085 of the organi
 
 ## Who came later
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Days between the first and second listing</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/sanctions-lag/lags-narrow.svg" width="320" /><img src="/work/sanctions-lag/lags.svg" alt="Three rows of dots, one for each of the US-UK, US-EU and UK-EU pairs, placed by the number of days between the two listings. Most dots sit to the right of zero, meaning the second list named in the pair was later." width="600" /></picture></div>
 <figcaption>Each dot is one organisation on both lists of a pair. Dots to the right mean the second list was later.</figcaption>
@@ -52,7 +52,7 @@ The US was usually first. Where the EU came after the US, half of those companie
 
 ## When the lists grew
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Organisations listed each month</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/sanctions-lag/months-narrow.svg" width="320" /><img src="/work/sanctions-lag/months.svg" alt="Monthly bars of organisations added to the US, UK and EU lists since February 2022. The US adds them in larger batches." width="600" /></picture></div>
 <figcaption>All organisations on each list, with or without a tax number.</figcaption>
@@ -76,7 +76,7 @@ Each rule adds to the one before.
 3. Also accept names that share 80 percent of their words, in any order.
 4. Also accept names whose spelling is 85 percent alike.
 
-<figure class="plate" id="plate-4">
+<figure class="plate" id="figure-4">
 <p class="plate-label"><span>Cyrillic names that found their Latin spelling</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/name-matching/plate-1-narrow.svg" width="320" height="264" /><img src="/work/name-matching/plate-1.svg" alt="Four steps of matching rules. The share of names found rises from 32.8 percent to 57 percent. The number of names that also matched another entry rises from 10 to 28." width="520" height="264" /></picture></div>
 <figcaption>The wide bar is the share of names that found the right entry. The thin bar is the number of names that also matched a different one.</figcaption>
@@ -85,7 +85,7 @@ Each rule adds to the one before.
 
 Spelling alone found 32.8%. Dropping the legal forms took it to 40.1%. Word order added very little, at 40.4%. Allowing close spellings reached 57%, and it also nearly tripled the number of names that matched another entry, from 10 to 28.
 
-<figure class="plate" id="plate-5">
+<figure class="plate" id="figure-5">
 <p class="plate-label"><span>Right and wrong matches at each spelling threshold</span></p>
 <div class="plate-area"><img src="/work/name-matching/threshold.svg" alt="As the threshold drops from 95 to 70 percent alike, the share of right entries found rises slowly while wrong matches rise very fast." width="320" height="170" /></div>
 <figcaption>Each row loosens the fourth rule. The number on the right is wrong entries returned for every 100 right ones.</figcaption>
@@ -100,7 +100,7 @@ Even the loosest rules left gaps. 287 of the 668 names (43%) found nothing. For 
 
 A screen that finds nothing is only useful if it can find something. The US list gives a register code for 178 organisations. I fetched those records from GLEIF, 177 of them, and searched the list with the names the register holds.<sup><a href="#s5">5</a></sup> The right answer was known each time.
 
-<figure class="plate" id="plate-6">
+<figure class="plate" id="figure-6">
 <p class="plate-label"><span>Listed companies found again from the register's names</span></p>
 <div class="plate-area"><img src="/work/ownership-screen/control.svg" alt="Two sets of bars. With the legal name only, most listed companies are missed. With the other names the register holds, most are found exactly." width="320" height="172" /></div>
 <figcaption>The same 177 companies, searched two ways.</figcaption>

@@ -72,7 +72,8 @@ def main():
     check(max(int(r["year"]) for r in sudan) == 2025 and sum(y["events"] for y in out["yearly"]) == len(sudan),
           "candidate rows are not added into GED totals")
 
-    md = MD.read_text(encoding="utf-8")
+    whole = MD.read_text(encoding="utf-8")
+    md = whole.split("<!-- part:violence -->")[1].split("<!-- /part:violence -->")[0]
     known = set().union(*[numbers_in(v) for k, v in out.items() if k != "provenance"])
     # Figures quoted from the Khartoum mortality study (The Lancet Global Health, September 2025), not computed here.
     known |= {61202.0, 22286.0, 209151.0, 26024.0, 12570.0, 58704.0, 20178.0, 95.0}
@@ -83,6 +84,12 @@ def main():
         known |= numbers_in(json.loads(p.read_text(encoding="utf-8")))
     missing = sorted(prose_numbers(md) - known)
     check(not missing, f"every number in the .md is in out/*.json (missing: {missing})")
+    shared = re.sub(r"(?s)<!-- part:(\w+) -->.*?<!-- /part:\1 -->", " ", whole).split("\n## Method notes")[0]
+    for folder in ("conflict-revisions", "displacement", "sudan-funding", "sudan-funding-flows", "appeals-per-person"):
+        for p in (HERE.parent / folder / "out").glob("*.json"):
+            known |= numbers_in(json.loads(p.read_text(encoding="utf-8")))
+    missing = sorted(prose_numbers(shared) - known)
+    check(not missing, f"every number outside the four parts is in an output file (missing: {missing})")
 
     published = md + "".join(p.read_text(encoding="utf-8") for p in (HERE / "out").glob("plate-*.svg"))
     texts = set()

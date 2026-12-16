@@ -27,7 +27,7 @@ The comparisons do most of the work. If the forecast said bright, the reanalysis
 
 Then I picked a threshold. A day counts as a failure if the forecast of its energy missed by more than one rated hour, the energy the plant makes in an hour at full output. Arbuckle had 181 such days out of 549. Kersey had 91 out of 298. Fixed rules sort them by how the three skies compare. The thresholds are round numbers, not tuned. I revised the rules twice after reading cases: once to split a group that turned out to hold two different things, and once to drop a rule that turned out to be wrong. More on that one below.
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Large misses by cause</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/categories.svg"><img src="/research/solar-two-sites/categories.svg" alt="Bar charts of days with an energy error above one rated hour, by cause. Arbuckle: 181 days, the largest bins clear dry sky with low output (44) and under-forecast with no clear cause (41). Kersey: 91 days, the largest bin under-forecast with no clear cause (38)." width="430" height="326" loading="lazy" /></a></div>
 <figcaption>Days the forecast missed by more than one rated hour, sorted by fixed rules.</figcaption>
@@ -45,7 +45,7 @@ Kersey runs on two large inverters, the machines that turn the panels’ direct 
 
 Those days are easy to find if the data includes each inverter’s output, and Kersey’s does. Its plant-level meter, by contrast, reported impossible values from August to December 2024, so the study adds up the two inverters instead. Without inverter-level data, this whole week would have looked like weather.
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Four failures, hour by hour</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/cases.svg"><img src="/research/solar-two-sites/cases.svg" alt="Four panels of hourly power. Arbuckle, October 2024: a clear day with zero output. Kersey, September 2024: output cut to about a quarter while the forecast expects full sun. Arbuckle, December 2025: still days at a fraction of forecast. Kersey, August 2024: heavy cloud, then cloud no source saw." width="514" height="355" loading="lazy" /></a></div>
 <figcaption>Four failures: measured power, the forecast with its 80% band, and a physical model run on the reanalysis sky.</figcaption>
@@ -65,7 +65,7 @@ The biggest group at Arbuckle is the hardest to explain. On 44 days, both weathe
 
 Soiling, equipment trouble and wildfire smoke would all look like this from where I sit. Telling them apart needs a measurement on site. The plant has an irradiance sensor, but I did not use it for any result: its 2025 file is labelled with one clock and keeps another.
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Error month by month</span></p>
 <div class="plate-area box"><a href="/research/solar-two-sites/monthly.svg"><img src="/research/solar-two-sites/monthly.svg" alt="Monthly error for smart persistence, the calibrated physical model and the boosted trees. Arbuckle’s summers are low for all three; Arbuckle’s error rises again from mid-2025." width="513" height="175" loading="lazy" /></a></div>
 <figcaption>Monthly error for the baseline, the calibrated physical model and the boosted trees, all on GFS forecasts.</figcaption>

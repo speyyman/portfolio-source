@@ -19,6 +19,6 @@ sudan = check.out["summary"]["sudan"]
 flows = json.loads((HERE.parent / "sudan-funding" / "out" / "summary.json").read_text(encoding="utf-8")) if (HERE.parent / "sudan-funding" / "out" / "summary.json").exists() else None
 check(round(sudan["funded"] / 1e9, 2) == 1.66 and round(sudan["asked"] / 1e9, 2) == 4.16, "Sudan matches the figures on the Sudan funding page")
 # The appeals comparison is now the section "Sudan beside other appeals" of the funding page.
-check.page(HERE.parents[1] / "src" / "content" / "work" / "sudan-funding.md", extra=(10, 46, 36, 200),
+check.page(HERE.parents[1] / "src" / "content" / "work" / "sudan-conflict.md", only="funding", extra=(10, 46, 36, 200),
            also=("sudan-funding", "sudan-funding-flows"))
 check.done()

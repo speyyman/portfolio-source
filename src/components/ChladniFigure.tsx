@@ -127,7 +127,7 @@ export default function ChladniFigure({ spec, n: plate }: { spec: ChladniSpec; n
 
   const off = !ready
   return (
-    <figure ref={box} id={plate ? `plate-${plate}` : undefined} className="plate live" aria-labelledby={`${id}-caption`}>
+    <figure ref={box} id={plate ? `figure-${plate}` : undefined} className="plate live" aria-labelledby={`${id}-caption`}>
       <p className="plate-label"><span>{spec.shape === 'disc' ? 'A driven steel disc' : 'A driven square plate'}</span></p>
       <div className="plate-area">
       <div className="stage" style={{ aspectRatio: '1' }}>

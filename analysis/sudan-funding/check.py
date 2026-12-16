@@ -7,7 +7,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RAW, OUT = HERE / "raw", HERE / "out"
-MD = HERE.parents[1] / "src" / "content" / "work" / "sudan-funding.md"
+MD = HERE.parents[1] / "src" / "content" / "work" / "sudan-conflict.md"
 failures = []
 
 
@@ -46,14 +46,15 @@ def main():
     check(sum(s["required"] for s in sectors["rows"]) == plan["required"], "sector requirements add up to the plan")
     check(donors["top_funded"] == sum(d["funded"] for d in donors["rows"]) <= donors["total"], "top sources add up")
 
-    md = MD.read_text(encoding="utf-8").split("---", 2)
+    whole = MD.read_text(encoding="utf-8")
+    md = ["", whole.split("---", 2)[1], whole.split("<!-- part:funding -->")[1].split("<!-- /part:funding -->")[0]]
     stats = re.search(r"^stats: (.*)$", md[1], re.M).group(1)
     flows = load(HERE.parent / "sudan-funding-flows" / "out" / "summary.json")
     appeals = load(HERE.parent / "appeals-per-person" / "out" / "summary.json")
-    check([s["v"] for s in json.loads(stats)] == [f"{flows['national_and_local_percent']}%",
-          f"${summary['plan_2025_funded_busd']} of ${summary['plan_2025_required_busd']} billion",
-          str(appeals["sudan"]["funded_per_need"]), str(donors["donor_count"])],
-          "headline boxes match the data")
+    check(f"${summary['plan_2025_funded_busd']} of ${summary['plan_2025_required_busd']} billion" in [s["v"] for s in json.loads(stats)],
+          "the funding headline box matches the data")
+    check(all(x in md[2] for x in (f"{flows['national_and_local_percent']}%", str(appeals["sudan"]["funded_per_need"]), str(donors["donor_count"]))),
+          "the section states the local share, money per person and number of sources")
     check(f"{plan['percent']:.0f}%" in md[2] and summary["accessed"] == "2026-12-14",
           "the page's 40% matches the plan and the download date is the US Central one")
     dates = set(re.findall(r"\d{4}-\d{2}-\d{2}", md[2]))

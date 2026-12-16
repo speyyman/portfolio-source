@@ -158,13 +158,13 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
   }, [view, row])
 
   return (
-    <figure id={plate ? `plate-${plate}` : undefined} className="plate live nf" aria-labelledby={`${id}-caption`}>
+    <figure id={plate ? `figure-${plate}` : undefined} className="plate live nf" aria-labelledby={`${id}-caption`}>
       <style>{CSS}</style>
       <p className="plate-label"><span>The network around the top of the list</span></p>
       <div className="plate-area">
         <p className="nf-note">{data?.note ?? FIXED_NOTE}</p>
         <noscript>
-          <p className="nf-msg">This plate needs JavaScript. It shows a ranked table of organisation IDs and the links around the selected one. The ranking is also in the review tool&apos;s output. {FIXED_NOTE}</p>
+          <p className="nf-msg">This figure needs JavaScript. It shows a ranked table of organisation IDs and the links around the selected one. The ranking is also in the review tool&apos;s output. {FIXED_NOTE}</p>
         </noscript>
         {!data && !failed && <p className="nf-msg" role="status">Loading the ranking…</p>}
         {failed && <p className="nf-msg" role="status">The ranking file could not be loaded. The review tool writes the same table. {FIXED_NOTE}</p>}

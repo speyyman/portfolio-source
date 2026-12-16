@@ -97,7 +97,7 @@ def prose_numbers(md):
     md = re.sub(r"<sup>.*?</sup>|<[^>]+>|\]\([^)]*\)|https?://\S+|analysis/\S+|`[^`]*`", " ", md)
     months = "January|February|March|April|May|June|July|August|September|October|November|December"
     md = re.sub(rf"\b\d{{1,2}} (?:{months})\b|\d{{4}}-\d{{2}}-\d{{2}}|\b(?:19|20)\d{{2}}\b", " ", md)
-    md = re.sub(r"(?i)\bplate[- ]\d+|CC BY(?: |-)\d\.\d(?: IGO)?|\b20-F(?:/A)?|\b9303\b", " ", md)
+    md = re.sub(r"(?i)\b(?:plate|figure)[- ]\d+|CC BY(?: |-)\d\.\d(?: IGO)?|\b20-F(?:/A)?|\b9303\b", " ", md)
     return numbers(md)
 
 
@@ -112,6 +112,12 @@ def values(obj):
     if isinstance(obj, (int, float)):
         return {float(abs(obj))}
     return numbers(obj)
+
+
+def part(md_path, name):
+    """The text of one marked part of a merged page."""
+    text = md_path.read_text(encoding="utf-8")
+    return text.split(f"<!-- part:{name} -->")[1].split(f"<!-- /part:{name} -->")[0]
 
 
 class Checks:
@@ -129,9 +135,9 @@ class Checks:
             if path.exists():
                 self(hashlib.sha256(path.read_bytes()).hexdigest() == p["sha256"], f"checksum {p['file']}")
 
-    def page(self, md_path, extra=(), also=()):
+    def page(self, md_path, extra=(), also=(), only=None):
         """also: names of sibling analysis folders whose outputs this page may quote (for merged pages)."""
-        md = md_path.read_text(encoding="utf-8")
+        md = part(md_path, only) if only else md_path.read_text(encoding="utf-8")
         known = values([v for k, v in self.out.items() if k != "provenance"]) | {float(x) for x in extra}
         folders = [self.here / "out"]
         for name in also:

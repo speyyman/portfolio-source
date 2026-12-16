@@ -41,7 +41,7 @@ I picked Ericsson to see what public filings and press releases can tell you on 
 
 Revenue was SEK 246.9 billion in fiscal 2015 and SEK 236.7 billion in 2025. Revenue was highest in 2022, at SEK 271.5 billion.<sup><a href="#s1">1</a></sup> The company made a loss in 2017 (SEK 32.4 billion), 2018 (SEK 6.3 billion) and 2023 (SEK 26.1 billion). It made a profit of SEK 0.4 billion in 2024 and SEK 28.7 billion in 2025.<sup><a href="#s1">1</a></sup>
 
-<figure class="plate" id="plate-1">
+<figure class="plate" id="figure-1">
 <p class="plate-label"><span>Revenue and net result, fiscal years 2015-2025 (SEK bn)</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/ericsson-due-diligence/plate-1-narrow.svg" width="320" height="400" /><img src="/work/ericsson-due-diligence/plate-1.svg" alt="Paired bars per fiscal year from 2015 to 2025. Revenue stays between about 200 and 270 billion kronor. The net result falls below zero in 2017, 2018 and 2023." width="520" height="360" /></picture></div>
 <figcaption>Revenue beside the net result for each year. Bars below the zero line are losses.</figcaption>
@@ -50,7 +50,7 @@ Revenue was SEK 246.9 billion in fiscal 2015 and SEK 236.7 billion in 2025. Reve
 
 Cash and cash equivalents were SEK 40.2 billion at the end of 2015. They reached SEK 54.0 billion at the end of 2021, fell to SEK 35.2 billion at the end of 2023 and stood at SEK 43.9 billion at the end of 2025.<sup><a href="#s1">1</a></sup>
 
-<figure class="plate" id="plate-2">
+<figure class="plate" id="figure-2">
 <p class="plate-label"><span>Cash and cash equivalents at year end (SEK bn)</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/ericsson-due-diligence/plate-2-narrow.svg" width="320" height="292" /><img src="/work/ericsson-due-diligence/plate-2.svg" alt="Chart of cash and cash equivalents at each year end from 2015 to 2025, in billions of kronor. The high point is 2021 and the low point 2023." width="520" height="280" /></picture></div>
 <figcaption>Year-end balances only. The line says nothing about movements within a year.</figcaption>
@@ -71,7 +71,7 @@ On 2 March 2023 the department announced that Ericsson had agreed to plead guilt
 
 Under the plea agreement the company would plead guilty to the two charges deferred in 2019, pay an additional criminal penalty of $206,728,848, serve probation through June 2024 and extend the monitor by one year. The release states that the court still had to accept the agreement.<sup><a href="#s5">5</a></sup>
 
-<figure class="plate" id="plate-3">
+<figure class="plate" id="figure-3">
 <p class="plate-label"><span>Two US resolutions</span></p>
 <div class="plate-area"><img src="/work/ericsson-due-diligence/plate-3.svg" alt="Timeline. December 2019, deferred prosecution agreement: criminal penalty 520,650,432 dollars, payment to the SEC 539,920,000 dollars, stated total 1,060,570,432 dollars. March 2023, plea agreement after breach: additional criminal penalty 206,728,848 dollars." width="360" height="342" /></div>
 <figcaption>Amounts exactly as the releases state them. No total across the two dates is computed here.</figcaption>
@@ -112,7 +112,7 @@ The loss of 2023 goes with a write-down of SEK 31.9 billion of goodwill from buy
 
 Totals don't say much without a comparison, so I set four measures beside Nokia's. Both companies sell mobile network equipment and both file with the SEC. I compare shares of revenue only, so no currency is converted.<sup><a href="#s10">10</a></sup>
 
-<figure class="plate" id="plate-4">
+<figure class="plate" id="figure-4">
 <p class="plate-label"><span>Ericsson and Nokia, four measures as a share of revenue</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/ericsson-due-diligence/ratios-narrow.svg" width="320" height="786" /><img src="/work/ericsson-due-diligence/ratios.svg" alt="Four line charts from 2015 to 2025 comparing Ericsson and Nokia: gross margin, research spending, operating margin and operating cash flow, each as a share of revenue." width="600" height="406" /></picture></div>
 <figcaption>Gross margin, research and development, operating margin and operating cash flow.</figcaption>
