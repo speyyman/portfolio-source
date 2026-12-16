@@ -275,5 +275,7 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
 /* ---- contour lines behind the About page */
 main:has(.about-topo) { overflow-x: clip; }
 .about-topo { position: relative; isolation: isolate; }
-.about-topo::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--text); opacity: .06; pointer-events: none;
-  -webkit-mask: url(/topo.svg) top center / max(100%, 1600px) auto repeat-y; mask: url(/topo.svg) top center / max(100%, 1600px) auto repeat-y; }
+.about-topo::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--text); opacity: .14; pointer-events: none;
+  -webkit-mask: url(/topo.svg) center / cover no-repeat; mask: url(/topo.svg) center / cover no-repeat; }
+.topo-credit { max-width: calc(var(--measure) + 2 * var(--pad)); margin: 40px auto 0; padding: 0 var(--pad); }
+.topo-credit p { margin: 0; font-size: .75rem; opacity: .7; }

@@ -97,6 +97,42 @@ for d in lag:
     b=round((40+720*(d-lo)/(hi-lo))/16); n=stack.get(b,0); stack[b]=n+1
     s.append(circ(b*16,300+((n+1)//2*(1 if n%2 else -1))*15,6.5))
 out['lag']=''.join(s)
+# network: the larger groups of linked organisations on the US list, laid out by forces (no names drawn)
+g=J('listing-network/out/edges.json'); adj={}
+for e in g['edges']:
+    adj.setdefault(e['src'],set()).add(e['dst']); adj.setdefault(e['dst'],set()).add(e['src'])
+seen=set(); groups=[]
+for k in sorted(adj):
+    if k in seen: continue
+    todo=[k]; part=[]; seen.add(k)
+    while todo:
+        a=todo.pop(); part.append(a)
+        for b in sorted(adj[a]):
+            if b not in seen: seen.add(b); todo.append(b)
+    groups.append(part)
+nodes=[]
+for part in sorted(groups,key=len,reverse=True):
+    if len(nodes)+len(part)<=420: nodes+=part
+rnd=random.Random(3); pos={k:[rnd.uniform(-1,1),rnd.uniform(-1,1)] for k in nodes}; K=.09
+for step in range(300):
+    move={k:[-.12*pos[k][0],-.12*pos[k][1]] for k in nodes}
+    for i,a in enumerate(nodes):
+        for b in nodes[i+1:]:
+            dx,dy=pos[a][0]-pos[b][0],pos[a][1]-pos[b][1]; q=dx*dx+dy*dy+1e-6
+            if q<.25:
+                f=K*K/q; move[a][0]+=dx*f; move[a][1]+=dy*f; move[b][0]-=dx*f; move[b][1]-=dy*f
+    for a in nodes:
+        for b in adj[a]:
+            if b in pos:
+                dx,dy=pos[b][0]-pos[a][0],pos[b][1]-pos[a][1]; f=math.hypot(dx,dy)/K*.5
+                move[a][0]+=dx*f; move[a][1]+=dy*f
+    cap=.1*(1-step/300)+.002
+    for a in nodes:
+        mx_,my_=move[a]; n=math.hypot(mx_,my_) or 1; t=min(n,cap)/n
+        pos[a][0]+=mx_*t; pos[a][1]+=my_*t
+xs=[p[0] for p in pos.values()]; ys=[p[1] for p in pos.values()]
+at={k:(40+720*(p[0]-min(xs))/(max(xs)-min(xs)),40+520*(p[1]-min(ys))/(max(ys)-min(ys))) for k,p in pos.items()}
+out['network']=''.join(line(*at[a],*at[b],1.8,.6) for a in nodes for b in sorted(adj[a]) if b in at and a<b)+''.join(circ(*at[k],min(3.2+len(adj[k])*.45,13)) for k in nodes)
 # perhead: ranked bars of money per person in need, one per 2025 appeal
 pp=[r['funded_per_need'] for r in J('appeals-per-person/out/plans.json')]
 bw=720/len(pp)

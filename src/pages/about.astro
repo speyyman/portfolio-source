@@ -41,5 +41,6 @@ const links = [...site.links, ...(code ? [{ label: 'Code for this site', href: c
     </div>
   </div>
   <ul class="links">{links.map((l) => <li><a href={l.href}>{l.label === 'Email' ? l.href.slice(7) : l.label}</a></li>)}</ul>
+  <div class="topo-credit"><p>Background: Kabul, contour lines every 50 m. Heights produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Rivers © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div>
   </div>
 </Layout>

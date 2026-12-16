@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TITLES = {
-    "sudan-violence-and-counts": "Sudan recorded violence and how death counts change",
+    "sudan-violence-and-counts": "Sudan recorded violence and how counts change",
     "displacement-from-sudan": "Displacement from Sudan 2015 to 2025",
     "solar-forecast-skill": "How much of a solar forecast is skill",
 }
