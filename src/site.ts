@@ -13,6 +13,8 @@ export const site = {
    * everything that links to code then shows plain text, and links itself once this is set.
    */
   code: 'https://github.com/speyyman/portfolio-source',
+  /** GoatCounter site code, the part before .goatcounter.com. Empty turns visit counting off. */
+  analytics: 'speyyman',
   /** The header, after the brand. Email is added after these. */
   nav: [
     { label: 'Work', href: '/#index' },

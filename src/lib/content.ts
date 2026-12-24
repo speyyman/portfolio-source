@@ -48,3 +48,19 @@ export async function pieceHref(p: Piece): Promise<string> {
   if (!host || p.data.ownPage) return pieceBase(p)
   return `${workPath(host)}#${p.data.kind === 'film' ? 'film' : 'essay'}`
 }
+
+/** The "Writing and films" list: every piece, and the films that are projects of their own. Newest first. */
+export async function getWriting() {
+  const pieces = await Promise.all(
+    (await getPieces()).map(async (p) => {
+      const href = await pieceHref(p)
+      const host = await hostOf(p)
+      const where = host && href !== pieceBase(p) ? ` · on the ${host.data.navTitle ?? host.data.title} page` : ''
+      return { href, title: p.data.title, summary: p.data.lede, date: p.data.date, note: `${p.data.kind === 'film' ? 'Film' : 'Essay'} · ${longDate(p.data.date)}${where}` }
+    }),
+  )
+  const films = (await getWork())
+    .filter((w) => w.data.kind === 'Film')
+    .map((w) => ({ href: workPath(w), title: w.data.title, summary: w.data.summary, date: w.data.date, note: `Film · ${longDate(w.data.date)}` }))
+  return [...films, ...pieces].sort((a, b) => b.date.localeCompare(a.date))
+}

@@ -8,7 +8,8 @@ export type CoverSpec = { bg: string; ink: 'light' | 'dark'; face: Face; art?: s
 
 export const covers: Record<string, CoverSpec> = {
   'sudan-conflict': { bg: '#2e6670', ink: 'light', face: 'condensed', art: 'sudan', wide: true, caption: 'Deaths per year in Sudan, best estimate, 1989 to 2025', blurb: 'Recorded deaths since 1989, and in the war since 2023' },
-  'asylum-decisions': { bg: '#6a7f8c', ink: 'light', face: 'condensed', art: 'asylum', blurb: 'Protection rates for two nationalities, by country' },
+  'sudan-film': { bg: '#4a3b2f', ink: 'light', face: 'condensed', art: 'filmsudan', blurb: 'A captioned film in four chapters' },
+  'asylum-decisions': { bg: '#566975', ink: 'light', face: 'condensed', art: 'asylum', blurb: 'Protection rates for two nationalities, by country' },
   'civil-liberties': { bg: '#1d1d1d', ink: 'light', face: 'condensed', art: 'liberties', blurb: 'Which countries clearly rose or fell in ten years' },
   'solar-two-sites': { bg: '#c9a362', ink: 'dark', face: 'condensed', art: 'sun', wide: true, blurb: 'Day-ahead forecasts tested at two US solar plants' },
   'solar-yield-forecast': { bg: '#446555', ink: 'light', face: 'condensed', art: 'stripes', blurb: 'Next-hour and next-day output of a plant in Jordan' },

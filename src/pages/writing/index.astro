@@ -1,19 +1,12 @@
 ---
 import Listing from '../../components/Listing.astro'
 import Layout from '../../layouts/Layout.astro'
-import { getPieces, hostOf, longDate, pieceBase, pieceHref } from '../../lib/content'
+import { getWriting } from '../../lib/content'
 
-const items = await Promise.all(
-  (await getPieces()).map(async (p) => {
-    const href = await pieceHref(p)
-    const host = await hostOf(p)
-    const where = host && href !== pieceBase(p) ? ` · on the ${host.data.navTitle ?? host.data.title} page` : ''
-    return { href, title: p.data.title, summary: p.data.lede, note: `${p.data.kind === 'film' ? 'Film' : 'Essay'} · ${longDate(p.data.date)}${where}` }
-  }),
-)
+const items = await getWriting()
 ---
 
-<Layout title="Writing and films" description="Essays and short films on solar forecasting, notes, plants drawn from rules, and sound.">
+<Layout title="Writing and films" description="Essays and short films on the war in Sudan, solar forecasting, notes, plants drawn from rules, and sound.">
   <header class="page-head">
     <h1>Writing and films</h1>
   </header>

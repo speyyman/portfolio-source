@@ -30,7 +30,7 @@ const actions = [...(d.tool ? [d.tool] : []), ...d.links]
 const code = d.code ?? []
 ---
 
-<aside class="about-entry">
+<section class="about-entry" aria-label="Details">
   <dl>
     {rows.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
     {d.sources.length > 0 && <div><dt>Sources</dt><dd>{d.sources.map((s) => <span class="line">{s}</span>)}</dd></div>}
@@ -50,4 +50,4 @@ const code = d.code ?? []
     }
   </dl>
   {actions.length > 0 && <p class="actions">{actions.map((a) => <a class="button" href={a.href}><span>{a.label}</span><span aria-hidden="true">→</span></a>)}</p>}
-</aside>
+</section>

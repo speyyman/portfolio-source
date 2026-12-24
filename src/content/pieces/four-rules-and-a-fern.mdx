@@ -11,7 +11,7 @@ meta: [{"k":"Essay","v":"23 October 2026"},{"k":"Figures","v":"Live, drawn with 
 
 import LiveFigure from '../../components/LiveFigure.tsx'
 
-### A plant from a dice
+## A plant from a dice
 
 Here is a way to draw a fern. Put a point on a page. Roll a dice. Depending on the roll, move the point by one of four rules, and mark where it lands. Roll again and move the new point. Do this sixty thousand times.
 
@@ -21,7 +21,7 @@ I drew the plates on the first version of this site from rules like these: the f
 
 The figures below are live. Each one is drawn by plate-engine, the library behind those plates, and has a slider for the rule it is about. Move it and the plant redraws. Breaking the plants turns out to be the quickest way to see what each rule does.
 
-### Four maps
+## Four maps
 
 Each of the four rules is an affine map: the new x is a·x + b·y + e, the new y is c·x + d·y + f. A map like this can shrink a shape, turn it, slant it, flip it and move it, and straight lines stay straight. The fern is four such maps, six numbers each, from Michael Barnsley’s book Fractals Everywhere.
 
@@ -33,7 +33,7 @@ That is why it looks like a fern all the way down. Each leaflet is a copy of the
 
 There is a theorem behind this. In 1981 John Hutchinson showed that any finite set of maps that each pull points closer together has exactly one shape that equals the union of its own copies under those maps. So the four maps do not suggest a fern. They define one, completely. In 1985 Barnsley and Stephen Demko called such sets of maps iterated function systems and showed how to draw the shapes they define.
 
-### The chaos game
+## The chaos game
 
 A shape defined as “the thing equal to four copies of itself” sounds hard to draw. One way is to start with any picture at all, apply all four maps, keep the four copies, and repeat. The picture converges on the fern whatever you start with. But the number of pieces multiplies by four each round, and after ten rounds there are more than a million.
 
@@ -43,13 +43,13 @@ It works because every map shrinks distances. The frond map shrinks least, by a 
 
 In 1987 John Elton proved what makes this trustworthy: over a long run, the share of time the point spends in each part of the fern settles to one fixed pattern, whatever the starting point, for all but a vanishingly unlucky run of the dice.
 
-### Why the weights matter
+## Why the weights matter
 
 The dice is loaded. Barnsley’s weights pick the frond map 85 times in 100, each leaflet map 7 times, and the stem map once. Here is the fern with those weights, and with sliders for all four.
 
 <LiveFigure client:visible n={2} spec={{"kind":"fern","alt":"Barnsley’s fern drawn from 60,000 points with weights 1, 85, 7 and 7.","caption":"The chaos game, 60,000 points every time. The sliders set each map’s weight; the readout shows the weights as probabilities. Try equal weights, then a weight of zero."}} />
 
-### Shape and ink
+## Shape and ink
 
 The maps decide the shape. The weights only decide where the ink goes. As long as every weight is above zero, the point visits every part of the fern eventually. But eventually is the catch, and ink is all you can see.
 
@@ -61,7 +61,7 @@ There is a sensible way to load the dice: give each map a share in proportion to
 
 Now set one weight to zero. With the left leaflet at zero, the left leaflets do not just lose the bottom one. They vanish at every scale, on every frond, because every left leaflet anywhere is made by that one map. With the stem at zero, every stalk disappears and the leaflets float. A rule in this system applies at every scale at once.
 
-### One angle
+## One angle
 
 A sunflower head is another plant that looks complicated and is not. The seeds sit in two families of spirals, one turning each way. Count the spirals in one family and the number is usually a Fibonacci number: 21, 34, 55 and so on.
 
@@ -69,7 +69,7 @@ In 1979 Helmut Vogel described a model that draws such a head with one rule. See
 
 <LiveFigure client:visible n={3} spec={{"kind":"phyllotaxis","alt":"A sunflower head of 619 seeds placed at the golden angle, packed in crossing spirals.","caption":"Vogel’s model as plate-engine draws it, 619 seeds. The slider sets the turn between one seed and the next. The buttons jump to the golden angle and to three angles that fail."}} />
 
-### Why 137.5 degrees
+## Why 137.5 degrees
 
 Press 135°. That is three eighths of a full turn, so every eighth seed comes back to the same direction, and the head collapses into eight straight spokes with empty wedges between them. 144° is two fifths of a turn and makes five spokes. Any angle that is a simple fraction p/q of a turn gives q spokes.
 
@@ -79,7 +79,7 @@ The golden angle is 0.381966 of a full turn, which is one over the golden ratio 
 
 That explains both halves of the picture. Because no fraction is exact, no two seeds ever line up on the same ray, and there are no wedges and no wasted space. Because those Fibonacci fractions are each nearly right for a while, the eye picks out near-spokes that curve into spirals, and the spirals you count come in Fibonacci numbers. Near the centre one fraction is the best fit, further out the next one is, which is why the count changes as you move outwards.
 
-### What the plant actually does
+## What the plant actually does
 
 Vogel’s model describes a sunflower. It does not explain one. A sunflower does not measure angles.
 
@@ -89,7 +89,7 @@ Plants have a mechanism of the same shape. In 2003 Didier Reinhardt and colleagu
 
 And real sunflowers are not perfect. In a 2016 citizen science study, Jonathan Swinton, Erinma Ochu and the MSI Turing’s Sunflower Consortium counted spirals on 657 sunflowers. In their most reliable data, 565 of 768 spiral counts were Fibonacci numbers and another 67 had a Fibonacci structure of a predefined kind. The other 136 did not, and some heads had no clear count at all. The rule is a good description. It is not a law.
 
-### Rewriting
+## Rewriting
 
 The third plant on those plates is a branching tree. In 1968 the biologist Aristid Lindenmayer published rules for how strings of cells develop, each cell replaced at each step. These are now called L-systems. In The Algorithmic Beauty of Plants (1990), Przemysław Prusinkiewicz and Lindenmayer read the strings as drawing instructions for a turtle: F means draw a line forward, + and − mean turn by a fixed angle, [ means remember where you are, ] means go back there.
 
@@ -101,13 +101,13 @@ The rule for a bud is 12 symbols long, so after one rewrite the string is 12 sym
 
 The angle slider shows how little the rule cares about the angle. At 20° you get the book’s bush. Wider and it sprawls, and narrower and it closes into a broom. The branching and the proportions stay the same, because they are in the rewriting.
 
-### Where the complexity comes from
+## Where the complexity comes from
 
 Three plants, three kinds of rule: four maps chosen at random, one angle repeated, one rewrite applied to every bud at once. In each case the rule is short, and the complexity is in the repetition. A small rule is applied to its own output again and again, and every application leaves something behind.
 
 The fern and the bush are copies of themselves at smaller scales, by construction. The sunflower is not. Its complexity comes from a different place: an angle that can never be written as a fraction, used on a finite number of seeds.
 
-It would be easy to stop there and say nature runs on simple rules. That is not what these figures show. Each rule was written after someone looked at a plant. Barnsley chose numbers that look like a fern, Vogel wrote a rule that draws a sunflower, and the L-system was picked because it draws a convincing bush. A rule that copies a shape is not evidence that the shape grew that way. Ferns don't play the chaos game. What links the sunflower’s rule to a cause are separate experiments, with drops of fluid and with a plant hormone, not from the drawing.
+It would be easy to stop there and say nature runs on simple rules. That is not what these figures show. Each rule was written after someone looked at a plant. Barnsley chose numbers that look like a fern, Vogel wrote a rule that draws a sunflower, and the L-system was picked because it draws a convincing bush. A rule that copies a shape is not evidence that the shape grew that way. Ferns don't play the chaos game. What links the sunflower’s rule to a cause is a set of separate experiments, with drops of fluid and with a plant hormone, not the drawing.
 
 What the figures do show is how much a short rule can carry, and how easily it breaks. Give the four rules equal weights and most of the fern goes missing. Move the angle half a degree and the sunflower tears open. Set one weight to zero and part of the plant vanishes at every scale at once. So when something looks complicated, I look for the short rule under it and then change it to see what happens. That is what the sliders are for.
 
@@ -115,7 +115,7 @@ The film [Engravings, drawn live](/work/plate/#film) shows the fern, the sunflow
 
 [plate-engine on npm](https://www.npmjs.com/package/plate-engine)
 
-### Sources
+## Sources
 
 M. F. Barnsley, Fractals Everywhere, 2nd ed., Academic Press, 1993. The fern’s four maps and weights as given there, checked against two independent reproductions of the table: Brown University course notes (dam.brown.edu/people/mchb/la/fractals.pdf) and the Wikipedia article “Barnsley fern”.
 

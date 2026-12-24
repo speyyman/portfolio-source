@@ -3,21 +3,14 @@ import Cover from '../components/Cover.astro'
 import Layout from '../layouts/Layout.astro'
 import { site } from '../site'
 import { getEntries } from '../data/order'
-import { getPieces, hostOf, longDate, pieceBase, pieceHref } from '../lib/content'
+import { getWriting } from '../lib/content'
 
 const entries = await getEntries()
 const bands = site.bands.map((b) => ({ ...b, entries: entries.filter((e) => e.entry.data.group === b.title) }))
 // Pages whose group is not one of the four bands still show, after them, until their group is set.
 const known = new Set(site.bands.map((b) => b.title))
 const strays = [...new Set(entries.map((e) => e.entry.data.group).filter((g) => !known.has(g)))].map((title) => ({ id: `group-${title.toLowerCase().replace(/\W+/g, '-')}`, title, line: '', entries: entries.filter((e) => e.entry.data.group === title) }))
-const pieces = await Promise.all(
-  (await getPieces()).map(async (p) => {
-    const href = await pieceHref(p)
-    const host = await hostOf(p)
-    const where = host && href !== pieceBase(p) ? ` · on the ${host.data.navTitle ?? host.data.title} page` : ''
-    return { title: p.data.title, href, note: `${p.data.kind === 'film' ? 'Film' : 'Essay'} · ${longDate(p.data.date)}${where}` }
-  }),
-)
+const pieces = await getWriting()
 let n = 0
 ---
 

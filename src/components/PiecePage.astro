@@ -27,7 +27,7 @@ const ld = v
     </header>
     <div class="column">
       {host && <p class="meta">Part of <a href={workPath(host)}>{host.data.navTitle ?? host.data.title}</a></p>}
-      <Contents headings={headings} body={piece.body} depth={3} />
+      <Contents headings={headings} body={piece.body} />
       {v && <Film video={v} title={d.title} n={1} />}
       <PieceBody piece={piece} />
     </div>

@@ -42,6 +42,7 @@ const code = codeUrl()
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title={site.name} href="/rss.xml" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
     <meta property="og:type" content={type} />
     <meta property="og:url" content={url} />
@@ -83,6 +84,34 @@ const code = codeUrl()
       const old = location.hash.match(/^#plate-(\d+)$/)
       if (old && document.getElementById(`figure-${old[1]}`)) location.replace(`#figure-${old[1]}`)
       else if (/^#figure-\d+$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView()
+      // A table that scrolls sideways on a narrow screen can be reached and scrolled with the keyboard.
+      const tables = [...document.querySelectorAll<HTMLElement>('main table')].filter((t) => !t.hasAttribute('tabindex'))
+      const reach = () => tables.forEach((t) => (t.scrollWidth > t.clientWidth && getComputedStyle(t).overflowX === 'auto' ? (t.tabIndex = 0) : t.removeAttribute('tabindex')))
+      reach()
+      addEventListener('resize', reach)
+    </script>
+    {site.analytics && (
+      <script
+        is:inline
+        async
+        src="https://gc.zgo.at/count.v5.js"
+        crossorigin="anonymous"
+        integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"
+        data-goatcounter={`https://${site.analytics}.goatcounter.com/count`}
+      />
+    )}
+    <script>
+      // Visit counting: also count clicks on email, files, Plate Studio and links to other sites.
+      const countClick = (e: MouseEvent) => {
+        const a = e.target instanceof Element ? e.target.closest<HTMLAnchorElement>('a[href]') : null
+        const count = (window as any).goatcounter?.count
+        if (!a || !count || e.button > 1) return
+        const file = a.host === location.host && /\.(pdf|csv|json|zip)$|^\/lab\//i.test(a.pathname)
+        const path = a.protocol === 'mailto:' ? 'email' : file ? `file: ${a.pathname}` : /^https?:$/.test(a.protocol) && a.host !== location.host ? `link: ${a.host}${a.pathname}` : ''
+        if (path) count({ path, title: a.textContent?.trim().slice(0, 100) || path, referrer: location.pathname, event: true })
+      }
+      document.addEventListener('click', countClick)
+      document.addEventListener('auxclick', countClick)
     </script>
   </body>
 </html>
