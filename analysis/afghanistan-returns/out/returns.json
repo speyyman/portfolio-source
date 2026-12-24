@@ -1,0 +1,417 @@
+{
+ "note": "Border totals count crossings, so one person can be counted twice. The monthly series counts only registered refugees returning with UNHCR help, a small part of all returns.",
+ "border_2026": {
+  "from": "2026-01-01",
+  "to": "2026-11-28",
+  "countries": [
+   {
+    "country": "Iran",
+    "total": 730400,
+    "deported": 624300,
+    "not_deported": 106100,
+    "deported_percent": 85
+   },
+   {
+    "country": "Pakistan",
+    "total": 736200,
+    "deported": 75600,
+    "not_deported": 660600,
+    "deported_percent": 10
+   }
+  ],
+  "unhcr_total_all_countries": 1468120,
+  "other": 1520
+ },
+ "iran_2025": {
+  "total": 1900000,
+  "deported": 1260000,
+  "deported_percent": 66
+ },
+ "pakistan_2026_two_counts": {
+  "pakistan_side_to_5_december": 846041,
+  "unhcr": 738100,
+  "gap": 107941,
+  "gap_percent": 15
+ },
+ "iom_2025_to_7_november_2026": 4290152,
+ "since_15_september_2023": 6750000,
+ "assisted_monthly": [
+  {
+   "month": "2025-01",
+   "total": 689,
+   "Pakistan": 546,
+   "Iran": 110,
+   "other": 33
+  },
+  {
+   "month": "2025-02",
+   "total": 831,
+   "Pakistan": 670,
+   "Iran": 113,
+   "other": 48
+  },
+  {
+   "month": "2025-03",
+   "total": 708,
+   "Pakistan": 462,
+   "Iran": 167,
+   "other": 79
+  },
+  {
+   "month": "2025-04",
+   "total": 11921,
+   "Pakistan": 11562,
+   "Iran": 294,
+   "other": 65
+  },
+  {
+   "month": "2025-05",
+   "total": 15121,
+   "Pakistan": 14815,
+   "Iran": 245,
+   "other": 61
+  },
+  {
+   "month": "2025-06",
+   "total": 7674,
+   "Pakistan": 7226,
+   "Iran": 338,
+   "other": 110
+  },
+  {
+   "month": "2025-07",
+   "total": 9105,
+   "Pakistan": 7768,
+   "Iran": 985,
+   "other": 352
+  },
+  {
+   "month": "2025-08",
+   "total": 54614,
+   "Pakistan": 49047,
+   "Iran": 4989,
+   "other": 578
+  },
+  {
+   "month": "2025-09",
+   "total": 132052,
+   "Pakistan": 126501,
+   "Iran": 5489,
+   "other": 62
+  },
+  {
+   "month": "2025-10",
+   "total": 126170,
+   "Pakistan": 124273,
+   "Iran": 1836,
+   "other": 61
+  },
+  {
+   "month": "2025-11",
+   "total": 115280,
+   "Pakistan": 115013,
+   "Iran": 234,
+   "other": 33
+  },
+  {
+   "month": "2025-12",
+   "total": 20280,
+   "Pakistan": 19904,
+   "Iran": 354,
+   "other": 22
+  },
+  {
+   "month": "2026-01",
+   "total": 17597,
+   "Pakistan": 17454,
+   "Iran": 143,
+   "other": 0
+  },
+  {
+   "month": "2026-02",
+   "total": 23834,
+   "Pakistan": 23552,
+   "Iran": 257,
+   "other": 25
+  },
+  {
+   "month": "2026-03",
+   "total": 684,
+   "Pakistan": 608,
+   "Iran": 75,
+   "other": 1
+  },
+  {
+   "month": "2026-04",
+   "total": 44154,
+   "Pakistan": 43956,
+   "Iran": 198,
+   "other": 0
+  },
+  {
+   "month": "2026-05",
+   "total": 45851,
+   "Pakistan": 45428,
+   "Iran": 186,
+   "other": 237
+  },
+  {
+   "month": "2026-06",
+   "total": 29240,
+   "Pakistan": 28985,
+   "Iran": 226,
+   "other": 29
+  },
+  {
+   "month": "2026-07",
+   "total": 25074,
+   "Pakistan": 24801,
+   "Iran": 162,
+   "other": 111
+  },
+  {
+   "month": "2026-08",
+   "total": 11428,
+   "Pakistan": 11171,
+   "Iran": 220,
+   "other": 37
+  },
+  {
+   "month": "2026-09",
+   "total": 4366,
+   "Pakistan": 4090,
+   "Iran": 242,
+   "other": 34
+  },
+  {
+   "month": "2026-10",
+   "total": 2972,
+   "Pakistan": 2722,
+   "Iran": 194,
+   "other": 56
+  },
+  {
+   "month": "2026-11",
+   "total": 3445,
+   "Pakistan": 3231,
+   "Iran": 179,
+   "other": 35
+  },
+  {
+   "month": "2026-12",
+   "total": 1057,
+   "Pakistan": 923,
+   "Iran": 101,
+   "other": 33
+  }
+ ],
+ "assisted_total": {
+  "2025": 494445,
+  "2026": 209702
+ },
+ "assisted_by_province": {
+  "2025": {
+   "Badakhshan": 447,
+   "Badghis": 134,
+   "Baghlan": 41917,
+   "Balkh": 38098,
+   "Bamyan": 303,
+   "Daykundi": 558,
+   "Farah": 1027,
+   "Faryab": 2613,
+   "Ghazni": 3011,
+   "Ghor": 107,
+   "Hilmand": 30269,
+   "Hirat": 18551,
+   "Jawzjan": 15128,
+   "Kabul": 70226,
+   "Kandahar": 49918,
+   "Kapisa": 639,
+   "Khost": 5537,
+   "Kunar": 2838,
+   "Kunduz": 87416,
+   "Laghman": 16069,
+   "Logar": 7643,
+   "Maidan Wardak": 1140,
+   "Nangarhar": 65511,
+   "Nimroz": 2552,
+   "Nuristan": 18,
+   "Paktika": 925,
+   "Paktya": 6218,
+   "Panjsher": 92,
+   "Parwan": 2518,
+   "Samangan": 3157,
+   "Sar-e-Pul": 4865,
+   "Takhar": 10611,
+   "Uruzgan": 163,
+   "Zabul": 4226
+  },
+  "2026": {
+   "Badakhshan": 109,
+   "Badghis": 13,
+   "Baghlan": 6472,
+   "Balkh": 4536,
+   "Bamyan": 78,
+   "Daykundi": 101,
+   "Farah": 304,
+   "Faryab": 281,
+   "Ghazni": 985,
+   "Ghor": 37,
+   "Hilmand": 2189,
+   "Hirat": 1034,
+   "Jawzjan": 443,
+   "Kabul": 52662,
+   "Kandahar": 2905,
+   "Kapisa": 202,
+   "Khost": 6252,
+   "Kunar": 7120,
+   "Kunduz": 8286,
+   "Laghman": 9336,
+   "Logar": 18889,
+   "Maidan Wardak": 1075,
+   "Nangarhar": 73910,
+   "Nimroz": 169,
+   "Nuristan": 8,
+   "Paktika": 1659,
+   "Paktya": 6881,
+   "Panjsher": 90,
+   "Parwan": 2201,
+   "Samangan": 439,
+   "Sar-e-Pul": 108,
+   "Takhar": 766,
+   "Uruzgan": 17,
+   "Zabul": 145
+  }
+ },
+ "assisted_table_mismatches": [
+  {
+   "month": "2026-12",
+   "month_row": 614,
+   "country_rows": 1057
+  }
+ ],
+ "policy_dates": [
+  {
+   "month": "2025-03",
+   "label": "20 March 2025: temporary papers expire in Iran"
+  },
+  {
+   "month": "2025-04",
+   "label": "1 April 2025: second phase of Pakistan's plan"
+  },
+  {
+   "month": "2025-06",
+   "label": "June 2025: war between Iran and Israel"
+  },
+  {
+   "month": "2025-07",
+   "label": "4 July 2025: about 40,000 cross in one day"
+  }
+ ],
+ "assisted_pakistan_around_april_2025": {
+  "mean_jan_to_mar": 559,
+  "mean_apr_to_jun": 11201
+ },
+ "registered_refugee_returns_by_year": [
+  {
+   "year": 2002,
+   "people": 1957955
+  },
+  {
+   "year": 2003,
+   "people": 645862
+  },
+  {
+   "year": 2004,
+   "people": 879780
+  },
+  {
+   "year": 2005,
+   "people": 752086
+  },
+  {
+   "year": 2006,
+   "people": 387912
+  },
+  {
+   "year": 2007,
+   "people": 373855
+  },
+  {
+   "year": 2008,
+   "people": 278483
+  },
+  {
+   "year": 2009,
+   "people": 57577
+  },
+  {
+   "year": 2010,
+   "people": 118031
+  },
+  {
+   "year": 2011,
+   "people": 71145
+  },
+  {
+   "year": 2012,
+   "people": 98611
+  },
+  {
+   "year": 2013,
+   "people": 39665
+  },
+  {
+   "year": 2014,
+   "people": 17815
+  },
+  {
+   "year": 2015,
+   "people": 61381
+  },
+  {
+   "year": 2016,
+   "people": 383950
+  },
+  {
+   "year": 2017,
+   "people": 60541
+  },
+  {
+   "year": 2018,
+   "people": 16218
+  },
+  {
+   "year": 2019,
+   "people": 8404
+  },
+  {
+   "year": 2020,
+   "people": 2311
+  },
+  {
+   "year": 2021,
+   "people": 1429
+  },
+  {
+   "year": 2022,
+   "people": 6506
+  },
+  {
+   "year": 2023,
+   "people": 57530
+  },
+  {
+   "year": 2024,
+   "people": 364443
+  },
+  {
+   "year": 2025,
+   "people": 1947183
+  },
+  {
+   "year": 2026,
+   "people": 396477
+  }
+ ]
+}

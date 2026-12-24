@@ -1,0 +1,1307 @@
+{
+ "year": 2025,
+ "total": {
+  "first_events": 162,
+  "first_deaths": 338,
+  "final_events": 153,
+  "final_deaths": 332,
+  "kept": 153,
+  "kept_by_id": 153,
+  "added_events": 0,
+  "added_deaths": 0,
+  "dropped_events": 9,
+  "dropped_deaths": 10,
+  "recounted_events": 1,
+  "recounted_deaths": 4,
+  "change_percent": -1.8
+ },
+ "events": [
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 4,
+   "final": 4,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 20,
+   "final": 20,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 7,
+   "final": 7,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 18,
+   "final": 18,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 7,
+   "final": 7,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 8,
+   "final": 8,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-06",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 8,
+   "final": 8,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 4,
+   "final": 4,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-07",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "One-sided",
+   "first": 5,
+   "final": 5,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 3,
+   "final": 3,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 3,
+   "final": 3,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 4,
+   "final": 4,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 2,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 5,
+   "final": 5,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 5,
+   "final": 5,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 1,
+   "final": 1,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 5,
+   "final": 9,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 8,
+   "final": 8,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 11,
+   "final": 11,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 12,
+   "final": 12,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 17,
+   "final": 17,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 40,
+   "final": 40,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 48,
+   "final": 48,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-11",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-11",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 2,
+   "final": 2,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 9,
+   "final": 9,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 10,
+   "final": 10,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-12",
+   "type": "Non-state",
+   "first": 1,
+   "final": null,
+   "status": "dropped"
+  },
+  {
+   "month": "2025-12",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-12",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-12",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-12",
+   "type": "State-based",
+   "first": 0,
+   "final": 0,
+   "status": "kept",
+   "matched_by": "id"
+  },
+  {
+   "month": "2025-12",
+   "type": "State-based",
+   "first": 6,
+   "final": 6,
+   "status": "kept",
+   "matched_by": "id"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "note": "IPC winter projections, people in crisis or worse (phase 3 and above). Projections are not outcomes.",
+ "winters": [
+  {
+   "winter": "2020 to 2021",
+   "from": "2020-11",
+   "people": 16900000,
+   "share": null,
+   "population": null,
+   "phase4": null,
+   "source": "Food security cluster slides"
+  },
+  {
+   "winter": "2021 to 2022",
+   "from": "2021-11",
+   "to": "2022-03",
+   "people": 22813658,
+   "population": 41727304,
+   "share": 54.7,
+   "phase4": 8739775,
+   "analysis": "Oct 2021",
+   "source": "IPC"
+  },
+  {
+   "winter": "2022 to 2023",
+   "from": "2022-11",
+   "to": "2023-03",
+   "people": 19903995,
+   "population": 43100596,
+   "share": 46.2,
+   "phase4": 6080130,
+   "analysis": "Sep 2022",
+   "source": "IPC"
+  },
+  {
+   "winter": "2023 to 2024",
+   "from": "2023-11",
+   "to": "2024-03",
+   "people": 15823679,
+   "population": 44532600,
+   "share": 35.5,
+   "phase4": 3570083,
+   "analysis": "Oct 2023",
+   "source": "IPC"
+  },
+  {
+   "winter": "2024 to 2025",
+   "from": "2024-11",
+   "to": "2025-03",
+   "people": 14764724,
+   "population": 46024354,
+   "share": 32.1,
+   "phase4": 3122238,
+   "analysis": "Oct 2024",
+   "source": "IPC"
+  },
+  {
+   "winter": "2025 to 2026",
+   "from": "2025-11",
+   "to": "2026-03",
+   "people": 17412653,
+   "population": 48595631,
+   "share": 35.8,
+   "phase4": 4664070,
+   "analysis": "Oct 2025",
+   "source": "IPC"
+  },
+  {
+   "winter": "2026 to 2027",
+   "from": "2026-11",
+   "to": "2027-04",
+   "people": 19245823,
+   "population": 50489104,
+   "share": 38.1,
+   "phase4": 5072986,
+   "analysis": "Sep 2026",
+   "source": "IPC"
+  }
+ ],
+ "bridge": {
+  "people_before": 22813658,
+  "people_after": 19245823,
+  "change": -3567835,
+  "population_before": 41727304,
+  "population_after": 50489104,
+  "share_before": 54.7,
+  "share_after": 38.1,
+  "share_change": -16.6,
+  "rate_part": -7632959,
+  "population_part": 4065124,
+  "rate_first_order": [
+   -6907725,
+   3339890
+  ],
+  "population_first_order": [
+   -8358193,
+   4790358
+  ]
+ },
+ "areas": {
+  "people_before": 22813659,
+  "people_after": 19245823,
+  "change": -3567836,
+  "population_before": 41727303,
+  "population_after": 50489104,
+  "share_before": 54.7,
+  "share_after": 38.1,
+  "share_change": -16.6,
+  "rate_part": -7632960,
+  "population_part": 4065124,
+  "rate_first_order": [
+   -6907726,
+   3339890
+  ],
+  "population_first_order": [
+   -8358194,
+   4790358
+  ],
+  "areas_before": 45,
+  "areas_after": 47,
+  "provinces": 34,
+  "provinces_share_fell": 30,
+  "by_province": [
+   {
+    "province": "Badakhshan",
+    "share_before": 65.0,
+    "share_after": 50.0
+   },
+   {
+    "province": "Badghis",
+    "share_before": 70.0,
+    "share_after": 45.0
+   },
+   {
+    "province": "Baghlan",
+    "share_before": 41.0,
+    "share_after": 44.0
+   },
+   {
+    "province": "Balkh",
+    "share_before": 65.0,
+    "share_after": 48.3
+   },
+   {
+    "province": "Bamyan",
+    "share_before": 60.0,
+    "share_after": 45.0
+   },
+   {
+    "province": "Daykundi",
+    "share_before": 65.0,
+    "share_after": 65.0
+   },
+   {
+    "province": "Farah",
+    "share_before": 50.0,
+    "share_after": 35.0
+   },
+   {
+    "province": "Faryab",
+    "share_before": 69.4,
+    "share_after": 44.5
+   },
+   {
+    "province": "Ghazni",
+    "share_before": 60.0,
+    "share_after": 48.0
+   },
+   {
+    "province": "Ghor",
+    "share_before": 70.0,
+    "share_after": 50.0
+   },
+   {
+    "province": "Hilmand",
+    "share_before": 45.3,
+    "share_after": 30.6
+   },
+   {
+    "province": "Hirat",
+    "share_before": 62.3,
+    "share_after": 31.8
+   },
+   {
+    "province": "Jawzjan",
+    "share_before": 64.0,
+    "share_after": 58.1
+   },
+   {
+    "province": "Kabul",
+    "share_before": 50.0,
+    "share_after": 25.0
+   },
+   {
+    "province": "Kandahar",
+    "share_before": 46.9,
+    "share_after": 25.0
+   },
+   {
+    "province": "Kapisa",
+    "share_before": 45.0,
+    "share_after": 25.0
+   },
+   {
+    "province": "Khost",
+    "share_before": 35.0,
+    "share_after": 20.0
+   },
+   {
+    "province": "Kunar",
+    "share_before": 55.0,
+    "share_after": 50.0
+   },
+   {
+    "province": "Kunduz",
+    "share_before": 42.5,
+    "share_after": 25.0
+   },
+   {
+    "province": "Laghman",
+    "share_before": 55.0,
+    "share_after": 55.0
+   },
+   {
+    "province": "Logar",
+    "share_before": 40.0,
+    "share_after": 25.0
+   },
+   {
+    "province": "Maidan Wardak",
+    "share_before": 55.0,
+    "share_after": 35.0
+   },
+   {
+    "province": "Nangarhar",
+    "share_before": 60.0,
+    "share_after": 49.5
+   },
+   {
+    "province": "Nimroz",
+    "share_before": 55.0,
+    "share_after": 30.0
+   },
+   {
+    "province": "Nuristan",
+    "share_before": 65.0,
+    "share_after": 45.0
+   },
+   {
+    "province": "Paktika",
+    "share_before": 50.0,
+    "share_after": 45.0
+   },
+   {
+    "province": "Paktya",
+    "share_before": 45.0,
+    "share_after": 30.0
+   },
+   {
+    "province": "Panjsher",
+    "share_before": 45.0,
+    "share_after": 35.0
+   },
+   {
+    "province": "Parwan",
+    "share_before": 60.0,
+    "share_after": 25.0
+   },
+   {
+    "province": "Samangan",
+    "share_before": 65.0,
+    "share_after": 55.0
+   },
+   {
+    "province": "Sar-e-Pul",
+    "share_before": 65.0,
+    "share_after": 55.0
+   },
+   {
+    "province": "Takhar",
+    "share_before": 35.4,
+    "share_after": 43.7
+   },
+   {
+    "province": "Uruzgan",
+    "share_before": 70.0,
+    "share_after": 30.0
+   },
+   {
+    "province": "Zabul",
+    "share_before": 60.0,
+    "share_after": 30.0
+   }
+  ]
+ }
+}

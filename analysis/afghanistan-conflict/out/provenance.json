@@ -1,0 +1,65 @@
+[
+ {
+  "file": "ged261-csv.zip",
+  "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+  "copied_from": "site/analysis/sudan-conflict/raw/ged261-csv.zip",
+  "accessed_utc": "2026-12-14",
+  "bytes": 39122522,
+  "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+ },
+ {
+  "file": "GEDEvent_v25_01_25_09.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v25_01_25_09.csv",
+  "copied_from": "site/analysis/conflict-revisions/raw/GEDEvent_v25_01_25_09.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 15883361,
+  "sha256": "086362d535c61d1237f0824bee8afb6459bac71ca8d02026946b715264c910be"
+ },
+ {
+  "file": "GEDEvent_v25_0_10.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v25_0_10.csv",
+  "copied_from": "site/analysis/conflict-revisions/raw/GEDEvent_v25_0_10.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 1761645,
+  "sha256": "8cef7b83edcdfecd5d6ea93b834a664f141e043e71a98f3da6368e1d5fc70e19"
+ },
+ {
+  "file": "GEDEvent_v25_0_11.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v25_0_11.csv",
+  "copied_from": "site/analysis/conflict-revisions/raw/GEDEvent_v25_0_11.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 1427790,
+  "sha256": "90642d450e0b750cd48b4731f5cfe80d5c74d2b9e2b92f1f215ddb78f5095691"
+ },
+ {
+  "file": "GEDEvent_v25_0_12.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v25_0_12.csv",
+  "copied_from": "site/analysis/conflict-revisions/raw/GEDEvent_v25_0_12.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 1413937,
+  "sha256": "88b94804e6c14a781fefa5bbb3fe4059cf70416e6cd308183e5ff3c78dfaf75a"
+ },
+ {
+  "file": "GEDEvent_v26_01_26_09.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+  "copied_from": "site/analysis/sudan-conflict/raw/GEDEvent_v26_01_26_09.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 13065779,
+  "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+ },
+ {
+  "file": "GEDEvent_v26_0_10.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+  "copied_from": "site/analysis/sudan-conflict/raw/GEDEvent_v26_0_10.csv",
+  "accessed_utc": "2026-12-14",
+  "bytes": 1963135,
+  "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+ },
+ {
+  "file": "GEDEvent_v26_0_11.csv",
+  "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+  "accessed_utc": "2026-12-24T17:15:15Z",
+  "bytes": 1726648,
+  "sha256": "fb4ec92dc52f051eba663e5ca859feb33dc528166ec304ae88ea5041897e955b"
+ }
+]

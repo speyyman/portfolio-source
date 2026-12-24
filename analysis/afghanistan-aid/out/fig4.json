@@ -1,0 +1,99 @@
+{
+ "winters": [
+  {
+   "winter": "2020 to 2021",
+   "from": "2020-11",
+   "people": 16900000,
+   "share": null,
+   "population": null,
+   "phase4": null,
+   "source": "Food security cluster slides"
+  },
+  {
+   "winter": "2021 to 2022",
+   "from": "2021-11",
+   "to": "2022-03",
+   "people": 22813658,
+   "population": 41727304,
+   "share": 54.7,
+   "phase4": 8739775,
+   "analysis": "Oct 2021",
+   "source": "IPC"
+  },
+  {
+   "winter": "2022 to 2023",
+   "from": "2022-11",
+   "to": "2023-03",
+   "people": 19903995,
+   "population": 43100596,
+   "share": 46.2,
+   "phase4": 6080130,
+   "analysis": "Sep 2022",
+   "source": "IPC"
+  },
+  {
+   "winter": "2023 to 2024",
+   "from": "2023-11",
+   "to": "2024-03",
+   "people": 15823679,
+   "population": 44532600,
+   "share": 35.5,
+   "phase4": 3570083,
+   "analysis": "Oct 2023",
+   "source": "IPC"
+  },
+  {
+   "winter": "2024 to 2025",
+   "from": "2024-11",
+   "to": "2025-03",
+   "people": 14764724,
+   "population": 46024354,
+   "share": 32.1,
+   "phase4": 3122238,
+   "analysis": "Oct 2024",
+   "source": "IPC"
+  },
+  {
+   "winter": "2025 to 2026",
+   "from": "2025-11",
+   "to": "2026-03",
+   "people": 17412653,
+   "population": 48595631,
+   "share": 35.8,
+   "phase4": 4664070,
+   "analysis": "Oct 2025",
+   "source": "IPC"
+  },
+  {
+   "winter": "2026 to 2027",
+   "from": "2026-11",
+   "to": "2027-04",
+   "people": 19245823,
+   "population": 50489104,
+   "share": 38.1,
+   "phase4": 5072986,
+   "analysis": "Sep 2026",
+   "source": "IPC"
+  }
+ ],
+ "bridge": {
+  "people_before": 22813658,
+  "people_after": 19245823,
+  "change": -3567835,
+  "population_before": 41727304,
+  "population_after": 50489104,
+  "share_before": 54.7,
+  "share_after": 38.1,
+  "share_change": -16.6,
+  "rate_part": -7632959,
+  "population_part": 4065124,
+  "rate_first_order": [
+   -6907725,
+   3339890
+  ],
+  "population_first_order": [
+   -8358193,
+   4790358
+  ]
+ }
+}

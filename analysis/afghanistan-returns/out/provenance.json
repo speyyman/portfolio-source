@@ -1,0 +1,30 @@
+[
+ {
+  "file": "afghan-refugee-returnee-2025.csv",
+  "url": "https://data.humdata.org/dataset/d744d00e-9c8c-4207-b377-9f270ee0919b/resource/9a9c3bd7-9171-461e-a667-fc266bf35e78/download/afghan-refugee-returnee-2025.csv",
+  "accessed_utc": "2026-12-24T17:16:01Z",
+  "bytes": 8669,
+  "sha256": "f546d98cebc431a213dda79ca11f04c43d72b1a179d1f91df37570a859662447"
+ },
+ {
+  "file": "afghan-refugee-returnee-2026.csv",
+  "url": "https://data.humdata.org/dataset/5a2f5a07-3066-4149-a537-b683a5ff5c20/resource/741d94b4-7a48-468d-a25e-65bc4e2b2cee/download/afghan-refugee-returnee-2026.csv",
+  "accessed_utc": "2026-12-24T17:16:02Z",
+  "bytes": 7398,
+  "sha256": "80b7c93e3c5f0f42342a24d7c0db8517dca747a8018598e6faa1128306f1df80"
+ },
+ {
+  "file": "unhcr_returns_monthly.json",
+  "url": "https://data.unhcr.org/population/?widget_id=706377&sv_id=32&population_group=5717,5718,5720",
+  "accessed_utc": "2026-12-24T17:15:16Z",
+  "bytes": 3225,
+  "sha256": "65a79ed32d51b6b2150ea41371794d262cbaec8340769b700fc041c83a903638"
+ },
+ {
+  "file": "solutions_originating_afg.csv",
+  "url": "https://data.humdata.org/dataset/95d6d9db-40b4-4d94-9d61-4d90cb114740/resource/eca76978-a76c-468c-96cb-9bebf77d8eac/download/solutions_originating_afg.csv",
+  "accessed_utc": "2026-12-24T17:16:04Z",
+  "bytes": 36788,
+  "sha256": "ffdb1926cf6854a1e1820fca90e69e13acf8f89545c26aa656e533f20631957d"
+ }
+]

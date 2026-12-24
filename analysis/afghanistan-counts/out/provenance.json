@@ -1,0 +1,16 @@
+[
+ {
+  "file": "indicators_afg.csv",
+  "url": "https://data.humdata.org/dataset/c05735e7-a799-400f-9608-d2575667d09f/resource/049caf02-9c33-45d9-86cb-e95993804a61/download/indicators_afg.csv",
+  "accessed_utc": "2026-12-24T17:16:06Z",
+  "bytes": 6126915,
+  "sha256": "53d5a204b31b2e403be05100910fa570c5bfefcd88bd46840602687275a0e659"
+ },
+ {
+  "file": "afg_admpop_adm1_2026.csv",
+  "url": "https://data.humdata.org/dataset/79484094-6e4a-4fbd-9152-66b42a9b32e0/resource/90ba48e4-648f-4efc-97df-54fe05132e5e/download/afg_admpop_adm1_2026.csv",
+  "accessed_utc": "2026-12-24T17:15:38Z",
+  "bytes": 10660,
+  "sha256": "fabbadcc5e9e35c7f8fa40a4cd3eb37e998ead137d262ba7f1bbb9343c304e0b"
+ }
+]

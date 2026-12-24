@@ -1,0 +1,44 @@
+[
+ {
+  "file": "indicators_afg.csv",
+  "url": "https://data.humdata.org/dataset/c05735e7-a799-400f-9608-d2575667d09f/resource/049caf02-9c33-45d9-86cb-e95993804a61/download/indicators_afg.csv",
+  "accessed_utc": "2026-12-24T17:16:06Z",
+  "bytes": 6126915,
+  "sha256": "53d5a204b31b2e403be05100910fa570c5bfefcd88bd46840602687275a0e659"
+ },
+ {
+  "file": "wfp_food_prices_afg.csv",
+  "url": "https://data.humdata.org/dataset/a246cbac-42d5-47b2-ba75-ac66f69e83de/resource/03e6ce5d-03a2-4e60-8d04-afa39c5972f4/download/wfp_food_prices_afg.csv",
+  "accessed_utc": "2026-12-24T17:15:55Z",
+  "bytes": 5659758,
+  "sha256": "0a1f6d8ccd9195a6d5ee0c2d0b490d425c21ee25d2569293d83cc5a66e7f5125"
+ },
+ {
+  "file": "real-time-currency-prices-for-afghanistan.csv",
+  "url": "https://data.humdata.org/dataset/387fd8d1-e137-4a19-969b-571710a51093/resource/c1a7e754-db30-41e2-a0b4-7e8ca071e2c8/download/real-time-currency-prices-for-afghanistan.csv",
+  "accessed_utc": "2026-12-24T17:16:00Z",
+  "bytes": 2422720,
+  "sha256": "ed08f9af32ed193326980d34f1a2ee87c54bd2c77eb5db35b2bce8e3111cdbba"
+ },
+ {
+  "file": "afg_admpop_adm1_2021_v2.csv",
+  "url": "https://data.humdata.org/dataset/79484094-6e4a-4fbd-9152-66b42a9b32e0/resource/ff845676-6d74-418b-910f-1e64788a1d67/download/afg_admpop_adm1_2021_v2.csv",
+  "accessed_utc": "2026-12-24T17:15:36Z",
+  "bytes": 13828,
+  "sha256": "4df959491c1e782ebd6bec2fbd93de7d9f250a7965e7050c98f3452bfa4c7d53"
+ },
+ {
+  "file": "afg_admpop_adm1_2026.csv",
+  "url": "https://data.humdata.org/dataset/79484094-6e4a-4fbd-9152-66b42a9b32e0/resource/90ba48e4-648f-4efc-97df-54fe05132e5e/download/afg_admpop_adm1_2026.csv",
+  "accessed_utc": "2026-12-24T17:15:38Z",
+  "bytes": 10660,
+  "sha256": "fabbadcc5e9e35c7f8fa40a4cd3eb37e998ead137d262ba7f1bbb9343c304e0b"
+ },
+ {
+  "file": "afg_estimated_population_2027_dwg_202607_admin1.csv",
+  "url": "https://data.humdata.org/dataset/b052afcb-bbea-45b7-b279-40fc2d6bd00b/resource/09a2b081-ba21-4a1b-b468-deba64d56e2a/download/afg_estimated_population_2027_dwg_202607_admin1.csv",
+  "accessed_utc": "2026-12-24T17:15:39Z",
+  "bytes": 19436,
+  "sha256": "ae8daf50bd930b2e4eeb7be8affc041ab2a8fd4dd2228158ee9e06fe63c1f411"
+ }
+]

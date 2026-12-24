@@ -1,0 +1,219 @@
+{
+ "note": "US dollars in current prices, read from the OCHA FTS interface on 24 December 2026. 2027 is the plan published on 14 December 2026.",
+ "years": [
+  {
+   "year": 2018,
+   "asked": 598923998,
+   "recorded": 467613527,
+   "us": 178919594,
+   "plans": [
+    {
+     "plan_id": 645,
+     "asked": 598923998,
+     "recorded": 467613527,
+     "us": 178919594
+    }
+   ],
+   "in_need": null,
+   "us_share": 38.3,
+   "funded_percent": 78.1,
+   "per_person": null
+  },
+  {
+   "year": 2019,
+   "asked": 611759986,
+   "recorded": 456727157,
+   "us": 174747184,
+   "plans": [
+    {
+     "plan_id": 672,
+     "asked": 611759986,
+     "recorded": 456727157,
+     "us": 174747184
+    }
+   ],
+   "in_need": null,
+   "us_share": 38.3,
+   "funded_percent": 74.7,
+   "per_person": null
+  },
+  {
+   "year": 2020,
+   "asked": 1131050820,
+   "recorded": 601340338,
+   "us": 230291504,
+   "plans": [
+    {
+     "plan_id": 929,
+     "asked": 1131050820,
+     "recorded": 601340338,
+     "us": 230291504
+    }
+   ],
+   "in_need": null,
+   "us_share": 38.3,
+   "funded_percent": 53.2,
+   "per_person": null
+  },
+  {
+   "year": 2021,
+   "asked": 1474927646,
+   "recorded": 1831479727,
+   "us": 309383520,
+   "plans": [
+    {
+     "plan_id": 1031,
+     "asked": 868666483,
+     "recorded": 833236959,
+     "us": 167301986
+    },
+    {
+     "plan_id": 1057,
+     "asked": 606261163,
+     "recorded": 998242768,
+     "us": 142081534
+    }
+   ],
+   "in_need": null,
+   "us_share": 16.9,
+   "funded_percent": 124.2,
+   "per_person": null
+  },
+  {
+   "year": 2022,
+   "asked": 4442200000,
+   "recorded": 3269032938,
+   "us": 1206855993,
+   "plans": [
+    {
+     "plan_id": 1100,
+     "asked": 4442200000,
+     "recorded": 3269032938,
+     "us": 1206855993
+    }
+   ],
+   "in_need": 24400000,
+   "us_share": 36.9,
+   "funded_percent": 73.6,
+   "per_person": 134.0
+  },
+  {
+   "year": 2023,
+   "asked": 3227372908,
+   "recorded": 1678347238,
+   "us": 291993722,
+   "plans": [
+    {
+     "plan_id": 1117,
+     "asked": 3227372908,
+     "recorded": 1678347238,
+     "us": 291993722
+    }
+   ],
+   "in_need": 29200000,
+   "us_share": 17.4,
+   "funded_percent": 52.0,
+   "per_person": 57.5
+  },
+  {
+   "year": 2024,
+   "asked": 3059587797,
+   "recorded": 1597787676,
+   "us": 649744413,
+   "plans": [
+    {
+     "plan_id": 1185,
+     "asked": 3059587797,
+     "recorded": 1597787676,
+     "us": 649744413
+    }
+   ],
+   "in_need": 23700000,
+   "us_share": 40.7,
+   "funded_percent": 52.2,
+   "per_person": 67.4
+  },
+  {
+   "year": 2025,
+   "asked": 2416811546,
+   "recorded": 1005065385,
+   "us": 218568227,
+   "plans": [
+    {
+     "plan_id": 1263,
+     "asked": 2416811546,
+     "recorded": 1005065385,
+     "us": 218568227
+    }
+   ],
+   "in_need": 22900000,
+   "us_share": 21.7,
+   "funded_percent": 41.6,
+   "per_person": 43.9
+  },
+  {
+   "year": 2026,
+   "asked": 1714181496,
+   "recorded": 603812582,
+   "us": 0,
+   "plans": [
+    {
+     "plan_id": 1502,
+     "asked": 1714181496,
+     "recorded": 603812582,
+     "us": 0
+    }
+   ],
+   "in_need": 21900000,
+   "us_share": 0.0,
+   "funded_percent": 35.2,
+   "per_person": 27.6
+  },
+  {
+   "year": 2027,
+   "asked": 1643818001,
+   "recorded": 0,
+   "us": 0,
+   "plans": [
+    {
+     "plan_id": 1703,
+     "asked": 1643818001,
+     "recorded": 0,
+     "us": 0
+    }
+   ],
+   "in_need": 16300000,
+   "us_share": null,
+   "funded_percent": 0.0,
+   "per_person": null
+  }
+ ],
+ "plan_2026_by_money_year": [
+  {
+   "money_year": "2022",
+   "usd": 3868706
+  },
+  {
+   "money_year": "2023",
+   "usd": 2850426
+  },
+  {
+   "money_year": "2024",
+   "usd": 30956815
+  },
+  {
+   "money_year": "2025",
+   "usd": 169208452
+  },
+  {
+   "money_year": "2026",
+   "usd": 396928183
+  }
+ ],
+ "range_2026": {
+  "fts_usd": 603812582,
+  "other_usd": 586200000,
+  "per_person_low": 26.8,
+  "per_person_high": 27.6
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "note": "Hectares of opium poppy. A null is a province the survey calls poppy-free, under 100 hectares.",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "national": [
+  {
+   "year": 2021,
+   "hectares": 177000,
+   "tons": null
+  },
+  {
+   "year": 2022,
+   "hectares": 233000,
+   "tons": 6200
+  },
+  {
+   "year": 2023,
+   "hectares": 10800,
+   "tons": 333
+  },
+  {
+   "year": 2024,
+   "hectares": 12800,
+   "tons": 433
+  },
+  {
+   "year": 2025,
+   "hectares": 10200,
+   "tons": 296
+  },
+  {
+   "year": 2026,
+   "hectares": 43300,
+   "tons": 1466
+  }
+ ],
+ "interval_2026": {
+  "hectares": [
+   31700,
+   61200
+  ],
+  "tons": [
+   805,
+   2439
+  ]
+ },
+ "province_intervals_2026": {
+  "Badakhshan": [
+   18091,
+   46074
+  ],
+  "Badghis": [
+   879,
+   8086
+  ],
+  "Daykundi": [
+   157,
+   749
+  ],
+  "Kunar": [
+   98,
+   542
+  ],
+  "Takhar": [
+   null,
+   6405
+  ]
+ },
+ "provinces": [
+  {
+   "province": "Badakhshan",
+   "region": "North-eastern",
+   "hectares": [
+    3561,
+    4305,
+    1573,
+    7408,
+    6639,
+    29482
+   ]
+  },
+  {
+   "province": "Badghis",
+   "region": "Western",
+   "hectares": [
+    4904,
+    14110,
+    368,
+    1255,
+    573,
+    2538
+   ]
+  },
+  {
+   "province": "Baghlan",
+   "region": "North-eastern",
+   "hectares": [
+    188,
+    615,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Balkh",
+   "region": "Northern",
+   "hectares": [
+    2177,
+    4542,
+    132,
+    181,
+    null,
+    136
+   ]
+  },
+  {
+   "province": "Bamyan",
+   "region": "Central",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Daykundi",
+   "region": "Central",
+   "hectares": [
+    792,
+    837,
+    null,
+    null,
+    null,
+    321
+   ]
+  },
+  {
+   "province": "Farah",
+   "region": "Western",
+   "hectares": [
+    11461,
+    15829,
+    127,
+    196,
+    null,
+    240
+   ]
+  },
+  {
+   "province": "Faryab",
+   "region": "Northern",
+   "hectares": [
+    4778,
+    6929,
+    532,
+    565,
+    304,
+    212
+   ]
+  },
+  {
+   "province": "Ghazni",
+   "region": "Southern",
+   "hectares": [
+    127,
+    163,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Ghor",
+   "region": "Western",
+   "hectares": [
+    1451,
+    1784,
+    647,
+    228,
+    183,
+    241
+   ]
+  },
+  {
+   "province": "Helmand",
+   "region": "South-western",
+   "hectares": [
+    109778,
+    122045,
+    142,
+    757,
+    681,
+    3525
+   ]
+  },
+  {
+   "province": "Herat",
+   "region": "Western",
+   "hectares": [
+    290,
+    1337,
+    null,
+    null,
+    null,
+    109
+   ]
+  },
+  {
+   "province": "Jawzjan",
+   "region": "Northern",
+   "hectares": [
+    708,
+    1359,
+    null,
+    153,
+    146,
+    550
+   ]
+  },
+  {
+   "province": "Kabul",
+   "region": "Central",
+   "hectares": [
+    216,
+    216,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Kandahar",
+   "region": "South-western",
+   "hectares": [
+    16971,
+    29229,
+    3544,
+    884,
+    481,
+    1558
+   ]
+  },
+  {
+   "province": "Kapisa",
+   "region": "Central",
+   "hectares": [
+    216,
+    184,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Khost",
+   "region": "Southern",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Kunar",
+   "region": "Eastern",
+   "hectares": [
+    626,
+    822,
+    364,
+    238,
+    252,
+    205
+   ]
+  },
+  {
+   "province": "Kunduz",
+   "region": "North-eastern",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Laghman",
+   "region": "Eastern",
+   "hectares": [
+    987,
+    1102,
+    435,
+    290,
+    null,
+    102
+   ]
+  },
+  {
+   "province": "Logar",
+   "region": "Central",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Maidan Wardak",
+   "region": "Central",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Nangarhar",
+   "region": "Eastern",
+   "hectares": [
+    2027,
+    5241,
+    530,
+    null,
+    null,
+    197
+   ]
+  },
+  {
+   "province": "Nimroz",
+   "region": "South-western",
+   "hectares": [
+    2304,
+    2429,
+    102,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Nuristan",
+   "region": "Eastern",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Paktika",
+   "region": "Southern",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Paktya",
+   "region": "Southern",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Panjsher",
+   "region": "Central",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Parwan",
+   "region": "Central",
+   "hectares": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Samangan",
+   "region": "Northern",
+   "hectares": [
+    141,
+    132,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Sar-e-Pul",
+   "region": "Northern",
+   "hectares": [
+    1975,
+    3454,
+    318,
+    null,
+    116,
+    345
+   ]
+  },
+  {
+   "province": "Takhar",
+   "region": "North-eastern",
+   "hectares": [
+    null,
+    null,
+    null,
+    155,
+    274,
+    3401
+   ]
+  },
+  {
+   "province": "Uruzgan",
+   "region": "South-western",
+   "hectares": [
+    9746,
+    14557,
+    647,
+    115,
+    null,
+    null
+   ]
+  },
+  {
+   "province": "Zabul",
+   "region": "South-western",
+   "hectares": [
+    980,
+    1531,
+    882,
+    118,
+    132,
+    null
+   ]
+  }
+ ],
+ "regions": {
+  "Central": [
+   1223,
+   1236,
+   0,
+   0,
+   0,
+   355
+  ],
+  "Eastern": [
+   3639,
+   7165,
+   1329,
+   528,
+   252,
+   503
+  ],
+  "North-eastern": [
+   3750,
+   4920,
+   1573,
+   7563,
+   6913,
+   32935
+  ],
+  "Northern": [
+   9780,
+   16415,
+   983,
+   899,
+   566,
+   1247
+  ],
+  "South-western": [
+   139780,
+   169791,
+   5316,
+   1874,
+   1294,
+   5145
+  ],
+  "Western": [
+   18107,
+   33059,
+   1142,
+   1679,
+   756,
+   3127
+  ]
+ },
+ "north_east_share_2026": 76,
+ "south_west_share_2022": 73,
+ "centre_by_year": [
+  {
+   "year": 2021,
+   "lon": 64.61,
+   "lat": 31.99
+  },
+  {
+   "year": 2022,
+   "lon": 64.74,
+   "lat": 32.24
+  },
+  {
+   "year": 2023,
+   "lon": 67.12,
+   "lat": 33.47
+  },
+  {
+   "year": 2024,
+   "lon": 68.98,
+   "lat": 35.72
+  },
+  {
+   "year": 2025,
+   "lon": 69.61,
+   "lat": 35.99
+  },
+  {
+   "year": 2026,
+   "lon": 69.73,
+   "lat": 36.09
+  }
+ ],
+ "centre_moved_km_2022_to_2026": 627,
+ "change_2022_to_2023_percent": -95,
+ "change_2025_to_2026_percent": 325,
+ "authorities_2026": {
+  "cultivated_ha": 24000,
+  "destroyed_ha": 23000
+ }
+}

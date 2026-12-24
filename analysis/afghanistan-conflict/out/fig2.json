@@ -1,0 +1,187 @@
+{
+ "cells": [
+  {
+   "month": "2025-01",
+   "type": "One-sided",
+   "first": 2,
+   "final": 2
+  },
+  {
+   "month": "2025-01",
+   "type": "State-based",
+   "first": 14,
+   "final": 14
+  },
+  {
+   "month": "2025-02",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1
+  },
+  {
+   "month": "2025-02",
+   "type": "State-based",
+   "first": 30,
+   "final": 30
+  },
+  {
+   "month": "2025-03",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0
+  },
+  {
+   "month": "2025-03",
+   "type": "State-based",
+   "first": 8,
+   "final": 8
+  },
+  {
+   "month": "2025-04",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0
+  },
+  {
+   "month": "2025-04",
+   "type": "State-based",
+   "first": 19,
+   "final": 18
+  },
+  {
+   "month": "2025-05",
+   "type": "One-sided",
+   "first": 2,
+   "final": 2
+  },
+  {
+   "month": "2025-05",
+   "type": "State-based",
+   "first": 16,
+   "final": 16
+  },
+  {
+   "month": "2025-06",
+   "type": "Non-state",
+   "first": 2,
+   "final": 0
+  },
+  {
+   "month": "2025-06",
+   "type": "One-sided",
+   "first": 11,
+   "final": 11
+  },
+  {
+   "month": "2025-06",
+   "type": "State-based",
+   "first": 13,
+   "final": 13
+  },
+  {
+   "month": "2025-07",
+   "type": "Non-state",
+   "first": 1,
+   "final": 0
+  },
+  {
+   "month": "2025-07",
+   "type": "One-sided",
+   "first": 7,
+   "final": 7
+  },
+  {
+   "month": "2025-07",
+   "type": "State-based",
+   "first": 4,
+   "final": 4
+  },
+  {
+   "month": "2025-08",
+   "type": "One-sided",
+   "first": 2,
+   "final": 2
+  },
+  {
+   "month": "2025-08",
+   "type": "State-based",
+   "first": 14,
+   "final": 14
+  },
+  {
+   "month": "2025-09",
+   "type": "One-sided",
+   "first": 1,
+   "final": 1
+  },
+  {
+   "month": "2025-09",
+   "type": "State-based",
+   "first": 12,
+   "final": 10
+  },
+  {
+   "month": "2025-10",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0
+  },
+  {
+   "month": "2025-10",
+   "type": "State-based",
+   "first": 148,
+   "final": 152
+  },
+  {
+   "month": "2025-11",
+   "type": "Non-state",
+   "first": 2,
+   "final": 0
+  },
+  {
+   "month": "2025-11",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0
+  },
+  {
+   "month": "2025-11",
+   "type": "State-based",
+   "first": 22,
+   "final": 21
+  },
+  {
+   "month": "2025-12",
+   "type": "Non-state",
+   "first": 1,
+   "final": 0
+  },
+  {
+   "month": "2025-12",
+   "type": "One-sided",
+   "first": 0,
+   "final": 0
+  },
+  {
+   "month": "2025-12",
+   "type": "State-based",
+   "first": 6,
+   "final": 6
+  }
+ ],
+ "total": {
+  "first_events": 162,
+  "first_deaths": 338,
+  "final_events": 153,
+  "final_deaths": 332,
+  "kept": 153,
+  "kept_by_id": 153,
+  "added_events": 0,
+  "added_deaths": 0,
+  "dropped_events": 9,
+  "dropped_deaths": 10,
+  "recounted_events": 1,
+  "recounted_deaths": 4,
+  "change_percent": -1.8
+ }
+}

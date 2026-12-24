@@ -141,6 +141,16 @@ out['perhead']=''.join(rect(40+i*bw,560-max(500*min(v,200)/200,6),bw*.7,max(500*
 cr=list(J('conflict-revisions/out/summary.json')['top'].values())[1:]
 mx=max(max(r['candidate_deaths'],r['final_deaths']) for r in cr)**.5
 out['revisions']=''.join(line(170,560-500*r['candidate_deaths']**.5/mx,630,560-500*r['final_deaths']**.5/mx,4)+circ(170,560-500*r['candidate_deaths']**.5/mx,9)+circ(630,560-500*r['final_deaths']**.5/mx,9) for r in cr)
+# afghanistan: recorded deaths by month, 2018 to 2026
+d=J('afghanistan-conflict/out/fig1.json'); v=d['best']; mx=max(v); bw=720/len(v)
+out['afghan']=''.join(rect(40+i*bw,560-max(500*x/mx,2),bw*.72,max(500*x/mx,2)) for i,x in enumerate(v))
+# the Afghanistan film: its provinces in outline
+pr=J('afghanistan-conflict/out/outlines.json')['provinces']
+pts=[q for p in pr.values() for r in p['rings'] for q in r]
+x0,x1=min(q[0] for q in pts),max(q[0] for q in pts); y0,y1=min(q[1] for q in pts),max(q[1] for q in pts)
+k=min(720/((x1-x0)*.83),520/(y1-y0))
+def xy(q): return f'{40+(720-(x1-x0)*.83*k)/2+(q[0]-x0)*.83*k:.1f},{40+(520-(y1-y0)*k)/2+(y1-q[1])*k:.1f}'
+out['filmafghan']=''.join(f'<path d="M{"L".join(map(xy,r))}Z" fill="none" stroke="#fff" stroke-width="2.5"/>' for p in pr.values() for r in p['rings'])
 for k,v in out.items():
     open(f'{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="#fff">{v}</svg>')
 print(len(out), list(out))

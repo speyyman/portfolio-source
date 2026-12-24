@@ -1,0 +1,203 @@
+{
+ "note": "One rule for every row: the same event or period, and a named source at each end. Ordered by highest divided by lowest.",
+ "rows": [
+  {
+   "topic": "Violence",
+   "what": "UCDP deaths in Afghanistan, 2025, low to high",
+   "low": 180,
+   "high": 870,
+   "low_by": "UCDP low",
+   "high_by": "UCDP high",
+   "unit": "deaths",
+   "ratio": 4.83,
+   "note": ""
+  },
+  {
+   "topic": "Opium",
+   "what": "Tons of opium, 2026, interval",
+   "low": 805,
+   "high": 2439,
+   "low_by": "UNODC lower bound",
+   "high_by": "UNODC upper bound",
+   "unit": "tons",
+   "ratio": 3.03,
+   "note": ""
+  },
+  {
+   "topic": "Violence",
+   "what": "UCDP deaths in Afghanistan, 2022, low to high",
+   "low": 1008,
+   "high": 3031,
+   "low_by": "UCDP low",
+   "high_by": "UCDP high",
+   "unit": "deaths",
+   "ratio": 3.01,
+   "note": ""
+  },
+  {
+   "topic": "Economy",
+   "what": "Economic growth in 2025",
+   "low": 1.9,
+   "high": 4.8,
+   "low_by": "UNDP, May 2026",
+   "high_by": "World Bank, November 2026",
+   "unit": "percent",
+   "ratio": 2.53,
+   "note": ""
+  },
+  {
+   "topic": "Earthquakes",
+   "what": "Dead in Herat, October 2023",
+   "low": 1000,
+   "high": 2445,
+   "low_by": "Taliban ministry, 13 October, around",
+   "high_by": "Taliban ministry, 8 October",
+   "unit": "people",
+   "ratio": 2.44,
+   "note": "OCHA gave 1,480 on 27 October."
+  },
+  {
+   "topic": "Opium",
+   "what": "Hectares of poppy, 2026, interval",
+   "low": 31700,
+   "high": 61200,
+   "low_by": "UNODC lower bound",
+   "high_by": "UNODC upper bound",
+   "unit": "hectares",
+   "ratio": 1.93,
+   "note": "The authorities dispute the estimate."
+  },
+  {
+   "topic": "Opium",
+   "what": "Hectares of poppy, 2026, two estimates",
+   "low": 24000,
+   "high": 43300,
+   "low_by": "Taliban authorities, in the UNODC survey",
+   "high_by": "UNODC",
+   "unit": "hectares",
+   "ratio": 1.8,
+   "note": ""
+  },
+  {
+   "topic": "Violence",
+   "what": "Dead in the Kabul hospital strike, 16 March 2026",
+   "low": 269,
+   "high": 411,
+   "low_by": "UNAMA, at least, May 2026",
+   "high_by": "Taliban authorities, more than",
+   "unit": "people",
+   "ratio": 1.53,
+   "note": "Pakistan denies that any hospital or civilian facility was targeted."
+  },
+  {
+   "topic": "Violence",
+   "what": "Civilians killed in Paktika, 23 December 2026",
+   "low": 8,
+   "high": 12,
+   "low_by": "UNAMA, at least",
+   "high_by": "Kabul",
+   "unit": "people",
+   "ratio": 1.5,
+   "note": "Pakistan says it killed more than 21 militants and no civilians."
+  },
+  {
+   "topic": "Conflict with Pakistan",
+   "what": "Civilians killed by militant attacks in Pakistan, 2025",
+   "low": 400,
+   "high": 580,
+   "low_by": "Pakistan, in the UNAMA paper",
+   "high_by": "PICSS, January 2026",
+   "unit": "people",
+   "ratio": 1.45,
+   "note": "The Taliban deny hosting the groups Pakistan blames."
+  },
+  {
+   "topic": "Returns",
+   "what": "Crossings from Iran on 4 July 2025",
+   "low": 40000,
+   "high": 51000,
+   "low_by": "UNHCR recap, February 2026",
+   "high_by": "IOM, July 2025",
+   "unit": "crossings",
+   "ratio": 1.27,
+   "note": ""
+  },
+  {
+   "topic": "Returns",
+   "what": "Returns from Pakistan in 2026",
+   "low": 738100,
+   "high": 846041,
+   "low_by": "UNHCR, to 11 December",
+   "high_by": "Pakistani side, to 5 December",
+   "unit": "crossings",
+   "ratio": 1.15,
+   "note": "The dates differ by days."
+  },
+  {
+   "topic": "Earthquakes",
+   "what": "Dead in Kunar and Nangarhar, August 2025",
+   "low": 1992,
+   "high": 2205,
+   "low_by": "Joint UN assessment, December 2025",
+   "high_by": "Taliban count, September 2025",
+   "unit": "people",
+   "ratio": 1.11,
+   "note": ""
+  },
+  {
+   "topic": "Education",
+   "what": "Girls kept out of secondary school, 2026",
+   "low": 2400000,
+   "high": 2600000,
+   "low_by": "UNESCO, August 2026",
+   "high_by": "UNICEF, more than, August 2026",
+   "unit": "people",
+   "ratio": 1.08,
+   "note": "UNICEF counts girls denied school since 2021."
+  },
+  {
+   "topic": "Violence",
+   "what": "Dead at Abbey Gate, 26 August 2021, Afghans",
+   "low": 160,
+   "high": 170,
+   "low_by": "US Justice Department, April 2026",
+   "high_by": "US military review as reported by AP, February 2022",
+   "unit": "people",
+   "ratio": 1.06,
+   "note": ""
+  },
+  {
+   "topic": "Economy",
+   "what": "Population in 2026",
+   "low": 48595633,
+   "high": 50489104,
+   "low_by": "OCHA and UNFPA, the aid plan figure",
+   "high_by": "World Bank and IPC",
+   "unit": "people",
+   "ratio": 1.04,
+   "note": ""
+  },
+  {
+   "topic": "Aid",
+   "what": "Money recorded for the 2026 plan",
+   "low": 586200000,
+   "high": 603812582,
+   "low_by": "humanitarianaction.info, 24 December 2026",
+   "high_by": "OCHA FTS, 24 December 2026",
+   "unit": "US dollars",
+   "ratio": 1.03,
+   "note": ""
+  },
+  {
+   "topic": "Violence",
+   "what": "UCDP deaths, 2025, first count and final count",
+   "low": 332,
+   "high": 338,
+   "low_by": "UCDP GED 26.1",
+   "high_by": "UCDP candidate files",
+   "unit": "deaths",
+   "ratio": 1.02,
+   "note": ""
+  }
+ ]
+}

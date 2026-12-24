@@ -1,0 +1,96 @@
+{
+ "years": [
+  {
+   "year": 2018,
+   "asked": 598923998,
+   "recorded": 467613527,
+   "in_need": null,
+   "per_person": null,
+   "funded_percent": 78.1,
+   "us_share": 38.3
+  },
+  {
+   "year": 2019,
+   "asked": 611759986,
+   "recorded": 456727157,
+   "in_need": null,
+   "per_person": null,
+   "funded_percent": 74.7,
+   "us_share": 38.3
+  },
+  {
+   "year": 2020,
+   "asked": 1131050820,
+   "recorded": 601340338,
+   "in_need": null,
+   "per_person": null,
+   "funded_percent": 53.2,
+   "us_share": 38.3
+  },
+  {
+   "year": 2021,
+   "asked": 1474927646,
+   "recorded": 1831479727,
+   "in_need": null,
+   "per_person": null,
+   "funded_percent": 124.2,
+   "us_share": 16.9
+  },
+  {
+   "year": 2022,
+   "asked": 4442200000,
+   "recorded": 3269032938,
+   "in_need": 24400000,
+   "per_person": 134.0,
+   "funded_percent": 73.6,
+   "us_share": 36.9
+  },
+  {
+   "year": 2023,
+   "asked": 3227372908,
+   "recorded": 1678347238,
+   "in_need": 29200000,
+   "per_person": 57.5,
+   "funded_percent": 52.0,
+   "us_share": 17.4
+  },
+  {
+   "year": 2024,
+   "asked": 3059587797,
+   "recorded": 1597787676,
+   "in_need": 23700000,
+   "per_person": 67.4,
+   "funded_percent": 52.2,
+   "us_share": 40.7
+  },
+  {
+   "year": 2025,
+   "asked": 2416811546,
+   "recorded": 1005065385,
+   "in_need": 22900000,
+   "per_person": 43.9,
+   "funded_percent": 41.6,
+   "us_share": 21.7
+  },
+  {
+   "year": 2026,
+   "asked": 1714181496,
+   "recorded": 603812582,
+   "in_need": 21900000,
+   "per_person": 27.6,
+   "funded_percent": 35.2,
+   "us_share": 0.0
+  },
+  {
+   "year": 2027,
+   "asked": 1643818001,
+   "recorded": 0,
+   "in_need": 16300000,
+   "per_person": null,
+   "funded_percent": 0.0,
+   "us_share": null
+  }
+ ],
+ "sameYear2026": 396928183,
+ "other2026": 586200000
+}

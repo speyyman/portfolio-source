@@ -8,7 +8,7 @@ date: "2026-12-14"
 period: {"label": "Covers", "value": "2015 and 2025", "short": "2015–2025"}
 downloaded: "2026-12-14"
 code: ["civil-liberties", "civil-liberties-ranks"]
-order: 6
+order: 7
 see: ["sudan-conflict"]
 plates: 4
 sources: ["V-Dem dataset v16"]

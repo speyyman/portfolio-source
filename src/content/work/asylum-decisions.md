@@ -8,7 +8,7 @@ date: "2026-12-14"
 period: {"label": "Covers", "value": "decisions from 2019 to 2025", "short": "2019–2025"}
 downloaded: "2026-12-14"
 code: ["asylum-decisions"]
-order: 5
+order: 6
 plates: 2
 sources: ["UNHCR Refugee Population Statistics Database, asylum decisions"]
 licence: "Data: CC BY 4.0, UNHCR"
