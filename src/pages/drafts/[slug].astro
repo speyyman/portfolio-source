@@ -1,0 +1,14 @@
+---
+// Unfinished pages. Nothing on the site links here, and search engines are asked not to index them.
+import { getCollection } from 'astro:content'
+import WorkPage from '../../components/WorkPage.astro'
+
+export async function getStaticPaths() {
+  const drafts = await getCollection('work', (w) => w.data.draft === true)
+  return drafts.map((entry) => ({ params: { slug: entry.id }, props: { entry } }))
+}
+
+const { entry } = Astro.props
+---
+
+<WorkPage entry={entry} />

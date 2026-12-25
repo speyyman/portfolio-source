@@ -17,10 +17,12 @@ interface Props {
 }
 const { entry } = Astro.props
 const d = entry.data
-const card = existsSync(`public/og/${entry.id}.png`) ? `/og/${entry.id}.png` : undefined
+const card = !d.draft && existsSync(`public/og/${entry.id}.png`) ? `/og/${entry.id}.png` : undefined
 const { Content, headings } = await render(entry)
 const all = await getEntries()
-const item = all.find((p) => p.slug === entry.id)!
+// A draft is in no list: it is shown only at its own unlisted address.
+const draft = d.draft === true
+const item = all.find((p) => p.slug === entry.id) ?? { entry, slug: entry.id, href: `/drafts/${entry.id}/`, name: d.navTitle ?? d.title }
 const cover = coverOf(entry.id)
 // The Sudan chart has a wide cut for the top of its own page.
 const art = cover.art === 'sudan' ? 'sudanwide' : cover.art
@@ -40,7 +42,7 @@ const ld = paper
   : { '@type': 'CreativeWork', name: d.title }
 ---
 
-<Layout title={d.title} description={d.description ?? d.summary} type="article" ld={ld} image={card}>
+<Layout title={d.title} description={d.description ?? d.summary} type="article" ld={ld} image={card} noindex={draft}>
   <Fragment slot="head">
     {paper && <meta name="citation_title" content={paper.title} />}
     {paper && <meta name="citation_author" content={site.name} />}
@@ -50,6 +52,7 @@ const ld = paper
     {paper && <meta name="citation_pdf_url" content={new URL(paper.pdf, Astro.site).href} />}
   </Fragment>
   <article class="entry">
+    {draft && <p class="draft-note" role="note"><strong>Draft, not finished.</strong> This page is still being worked on. Text and figures may change.</p>}
     <header class:list={['hero', `ink-${cover.ink}`]} style={coverStyle(cover)}>
       <div class="wrap">
         <p class="hero-meta">{d.kind} · {d.period ? `${d.period.label} ${d.period.value}` : d.date}</p>

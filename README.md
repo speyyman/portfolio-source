@@ -86,8 +86,8 @@ Pages with at least five headings and more than 900 words get a contents list on
 
 - Look: `src/styles/theme.css` and `src/layouts/Layout.astro`.
 - Name, one line, links: `src/site.ts`.
-- The video files of the two films are left out of this public copy. They play at
-  <https://speyyman.github.io/work/sudan-film/> and <https://speyyman.github.io/work/afghanistan-film/>.
+- The video files of the films are left out of this public copy. They play at
+  <https://speyyman.github.io/work/sudan-film/>.
 - Vendored files (charts, films, Plate Studio, the chladni library): the `scripts/vendor-*.mjs` scripts.
 - `scripts/four-rules-numbers.ts` and `sound-numbers.ts` compute every number the two essays quote.
 

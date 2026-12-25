@@ -14,7 +14,7 @@ type Row = [string, string]
 const dates: Row[] = d.period
   ? [
       [d.period.label, d.period.value],
-      ['First published', longDate(d.date)],
+      ...(d.draft ? [] : ([['First published', longDate(d.date)]] as Row[])),
       ...(d.downloaded ? ([['Data downloaded', longDate(d.downloaded)]] as Row[]) : []),
     ]
   : [

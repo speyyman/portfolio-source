@@ -277,3 +277,5 @@ main:has(.about-topo) { overflow-x: clip; }
   -webkit-mask: url(/topo.svg) center / cover no-repeat; mask: url(/topo.svg) center / cover no-repeat; }
 .topo-credit { max-width: calc(var(--measure) + 2 * var(--pad)); margin: 40px auto 0; padding: 0 var(--pad); }
 .topo-credit p { margin: 0; font-size: .75rem; opacity: .7; }
+
+.draft-note { margin: 0; padding: 14px var(--pad); text-align: center; background: #f4d35e; color: #1a1a1a; font: 600 var(--t-sm) / 1.4 var(--sans); }
