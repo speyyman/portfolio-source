@@ -6,7 +6,7 @@ import { getEntries } from '../data/order'
 import { getWriting } from '../lib/content'
 
 const entries = await getEntries()
-const bands = site.bands.map((b) => ({ ...b, entries: entries.filter((e) => e.entry.data.group === b.title) }))
+const bands = site.bands.filter((b) => !b.writing).map((b) => ({ ...b, entries: entries.filter((e) => e.entry.data.group === b.title) }))
 // Pages whose group is not one of the four bands still show, after them, until their group is set.
 const known = new Set(site.bands.map((b) => b.title))
 const strays = [...new Set(entries.map((e) => e.entry.data.group).filter((g) => !known.has(g)))].map((title) => ({ id: `group-${title.toLowerCase().replace(/\W+/g, '-')}`, title, line: '', entries: entries.filter((e) => e.entry.data.group === title) }))
@@ -20,8 +20,8 @@ let n = 0
 >
   <h1 class="page-title">{site.name}</h1>
   <p class="page-line">
-    I'm a data scientist and software developer. I like taking a question from raw data to something people can use, whether that's a working tool, a research paper or a small app.
-    I've built websites, backends and data pipelines.
+    I'm a data scientist and developer. I like taking a question from raw data to something useful.
+    I've built websites, apps, high-volume backends and data pipelines.
   </p>
   <div id="index">
     {

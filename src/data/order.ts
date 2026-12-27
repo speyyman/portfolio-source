@@ -15,7 +15,7 @@ export function neighbours(all: Entry[], slug: string) {
   const band = all.filter((p) => p.entry.data.group === group)
   const i = band.indexOf(here)
   const b = bandOf(group)
-  return { prev: band[i - 1], next: band[i + 1], band: { title: group, href: `/#${b?.id ?? 'index'}` } }
+  return { prev: band[i - 1], next: band[i + 1], band: { title: group, href: `${b?.writing ? '/writing/' : '/'}#${b?.id ?? 'index'}` } }
 }
 
 export const yearOf = (date: string) => /\b(19|20)\d{2}\b/.exec(date)?.[0] ?? ''

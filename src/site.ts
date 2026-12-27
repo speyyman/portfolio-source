@@ -1,8 +1,8 @@
-export type Band = { id: string; title: string; line: string; /** Listed on the Research page. */ research: boolean }
+export type Band = { id: string; title: string; line: string; /** Listed on the Research page. */ research: boolean; /** Listed under Writing, on the home page and the Writing page, instead of as cards. */ writing?: boolean }
 
 export const site = {
   name: 'Saeed Peyman',
-  line: "I'm a data scientist and software developer. I take a question from raw data to a working tool or a research paper.",
+  line: "I'm a data scientist and developer. I like taking a question from raw data to something useful.",
   links: [
     { label: 'GitHub', href: 'https://github.com/speyyman' },
     { label: 'Email', href: 'mailto:saeeeed@duck.com' },
@@ -30,11 +30,11 @@ export const site = {
   ],
   ogImage: '/og.png',
   themeColors: { dark: '#0c0c0c', light: '#f4f1ea' },
-  /** The four bands of the home page, in order. A work entry's `group` is its band's title. */
+  /** The bands, in order: cards on the home page, or a list under Writing. A work entry's `group` is its band's title. */
   bands: [
     { id: 'conflict', title: 'Conflict, displacement and aid', line: 'Violence, displacement, asylum, aid and rights, from public records.', research: true },
     { id: 'forecasting', title: 'Forecasting research', line: 'Solar power forecasts, scored against simple baselines.', research: true },
-    { id: 'sanctions', title: 'Sanctions and due diligence', line: 'What public filings and sanctions lists show about companies.', research: true },
+    { id: 'sanctions', title: 'Sanctions and due diligence', line: 'What public filings and sanctions lists show about companies.', research: false, writing: true },
     { id: 'builds', title: 'Things I built', line: 'Tools, simulations and a streaming backend.', research: false },
   ] satisfies Band[] as Band[],
   /** Groups from before the bands, still shown on the Research page until the content is moved. */
