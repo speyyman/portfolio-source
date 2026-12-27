@@ -1,7 +1,7 @@
 ---
 title: "Sanctions lists: timing and matching"
 summary: "For Russian companies sanctioned by the US, the UK and the EU since February 2022: which list came first, how long the others took, and how well tax numbers and names line up across lists."
-group: "Sanctions and due diligence"
+group: "Desk reviews"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"

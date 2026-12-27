@@ -1,14 +1,15 @@
 ---
 title: "Civil liberties, 2015 to 2025"
 summary: "I looked at how many countries moved clearly up or down on V-Dem's civil liberties index over ten years, once the uncertainty in each score is counted."
-group: "Conflict, displacement and aid"
+group: "Research"
+subject: "Conflict and rights"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "2015 and 2025", "short": "2015–2025"}
 downloaded: "2026-12-14"
 code: ["civil-liberties", "civil-liberties-ranks"]
-order: 7
+order: 6
 see: ["sudan-conflict"]
 plates: 4
 sources: ["V-Dem dataset v16"]

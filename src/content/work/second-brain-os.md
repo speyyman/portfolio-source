@@ -1,12 +1,12 @@
 ---
 title: "Second Brain OS"
 summary: "My note system in Obsidian. Small routines sort and review my notes when I ask, and they show me every change before making it."
-group: "Things I built"
+group: "Software"
 kind: "System"
 status: "done"
 date: "2026-10-22"
 period: {"label": "Built", "value": "2026", "short": "2026"}
-order: 1
+order: 2
 see: ["streaming-platform"]
 sources: []
 links: [{"label":"Source and starter vault","href":"https://github.com/speyyman/second-brain-os"}]

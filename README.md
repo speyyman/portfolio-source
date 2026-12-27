@@ -1,6 +1,6 @@
 # speyyman.github.io
 
-Personal site: work samples, one cover each. Astro, with React islands for the interactive figures.
+Personal site: work samples, one figure each. Astro, with React islands for the interactive figures.
 
 ## Commands
 
@@ -20,9 +20,10 @@ Drop one file in `src/content/work/`, named for its address: `my-project.md` is 
 ---
 title: "My project"
 summary: "One or two sentences."
-group: "Conflict, displacement and aid"   # the title of one of the four bands in src/site.ts
-order: 1                     # position within the band
-kind: "Data analysis"        # shown on the cover and above the title
+group: "Research"            # the title of a category in src/site.ts
+subject: "Conflict and rights"   # optional: heading on the category's page
+order: 1                     # position within the category
+kind: "Data analysis"        # shown above the title
 status: "done"               # only "done" is built and listed; also "wip", "planned"
 date: "2026-12-14"           # first published on this site (an ISO date)
 period: {"label":"Covers","value":"1989 to 2025","short":"1989–2025"}   # label is Covers, Built or Team project
@@ -43,12 +44,14 @@ previous/next links follow from the file.
 
 - **Dates.** Each page shows `period` (with its own label), "First published" from `date`, then `updated` and
   `downloaded` where set. Only `date` is a publication date.
-- **Bands.** The home page has four bands, defined in `src/site.ts` (`site.bands`). A page's `group` is its
-  band's title and `order` its place in the band. Previous and next links stay inside the band and do not wrap.
-  The Research page lists the bands marked `research`. The Writing band lists the essays and films by date.
-- **Cover.** Add the slug to `src/data/covers.ts` to choose its color, lettering, art and wide tile (one
-  typeface, `condensed`, on every cover); without an entry it gets a plain cover. Art is white on transparent in
-  `public/covers/`, made by `scripts/covers.py`.
+- **Categories.** Defined in `src/site.ts` (`site.sections`), each with a page at `/<id>/`. A page's `group` is its
+  category's title and `order` its place there. Films and essays from `src/content/pieces/` join theirs by `kind`.
+  A `group` that is not a category stops the build. Previous and next links stay inside the category.
+- **Figure.** Add the slug to `src/data/art.ts` with its captions and one line about the work, and put the picture
+  in `public/art/` as `<name>-light.webp` and `<name>-dark.webp` (560 px square). `label` is the short title used on
+  the home page. Without an entry the work is listed by title only.
+- **Home page.** `src/scripts/home.ts` moves the sand from the opening picture into the first figure. The grains are in
+  `public/art/sand.bin`: four 16-bit numbers each, x and y before and after.
 - **Plates** (figures) are numbered in page order. In `.mdx` use `components/Plate.astro`; in `.md` write
   `<figure class="plate"><p class="plate-label"><span>Title</span></p><div class="plate-area">...</div><figcaption>...</figcaption></figure>`.
 
@@ -63,7 +66,7 @@ links to it.
 A page merged into another is listed in `src/data/moved.ts`: its address, the page it went to, and a map from
 its old `#ids` to new addresses. Delete the page's file and its address becomes a stub that forwards the
 reader (the map is also in a `moved-anchors` meta tag, which `tools/check-urls.mjs` follows). The old
-`/media/` index redirects to `/writing/`.
+`/media/` index redirects to `/films/` and `/writing/` to `/essays/`.
 
 ## Links to code
 
@@ -82,7 +85,7 @@ Pages with at least five headings and more than 900 words get a contents list on
 - Data work: `analysis/<name>/` holds `fetch.py`, `build.py` and `check.py`. Downloads go to `raw/`, which is
   not committed, and `out/provenance.json` records each one. Some folders read another folder's downloads;
   the script says which.
-- Share images and icons: `OG=1 npm run build`, `node ../tools/og.mjs`, build again. `scripts/icons.py` makes the icons.
+- Share images and icons: `OG=1 npm run build`, `node ../tools/og.mjs`, build again. `node ../tools/favicon.mjs` makes the icons.
 
 - Look: `src/styles/theme.css` and `src/layouts/Layout.astro`.
 - Name, one line, links: `src/site.ts`.

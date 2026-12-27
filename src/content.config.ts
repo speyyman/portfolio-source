@@ -15,7 +15,10 @@ const work = defineCollection({
     navTitle: z.string().optional(),
     summary: z.string(),
     description: z.string().optional(),
+    /** The title of its category in src/site.ts. */
     group: z.string(),
+    /** Heading it sits under on its category's page. */
+    subject: z.string().optional(),
     kind: z.string(),
     /** Only "done" entries are built and listed. */
     status: z.enum(['done', 'wip', 'planned']),

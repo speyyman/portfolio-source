@@ -1,7 +1,7 @@
 ---
 title: "Streaming backend"
 summary: "The backend of a music streaming service: 128 and 320 kbps audio, time-limited download tokens and an artist portal."
-group: "Things I built"
+group: "Software"
 kind: "Backend"
 status: "done"
 see: ["second-brain-os"]

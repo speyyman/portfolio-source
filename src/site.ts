@@ -1,4 +1,4 @@
-export type Band = { id: string; title: string; line: string; /** Listed on the Research page. */ research: boolean; /** Listed under Writing, on the home page and the Writing page, instead of as cards. */ writing?: boolean }
+export type Section = { id: string; title: string; /** One line under the title of its page. */ line: string }
 
 export const site = {
   name: 'Saeed Peyman',
@@ -17,32 +17,25 @@ export const site = {
   analytics: 'speyyman',
   /** The header, after the brand. Email is added after these. */
   nav: [
-    { label: 'Work', href: '/#index' },
-    { label: 'Research', href: '/research/' },
-    { label: 'Writing', href: '/writing/' },
-    { label: 'About', href: '/about/' },
-  ],
-  /** The second list in the footer. */
-  footerNav: [
-    { label: 'Writing', href: '/writing/' },
-    { label: 'Research', href: '/research/' },
+    { label: 'Work', href: '/work/' },
+    { label: 'Films', href: '/films/' },
+    { label: 'Essays', href: '/essays/' },
     { label: 'About', href: '/about/' },
   ],
   ogImage: '/og.png',
-  themeColors: { dark: '#0c0c0c', light: '#f4f1ea' },
-  /** The bands, in order: cards on the home page, or a list under Writing. A work entry's `group` is its band's title. */
-  bands: [
-    { id: 'conflict', title: 'Conflict, displacement and aid', line: 'Violence, displacement, asylum, aid and rights, from public records.', research: true },
-    { id: 'forecasting', title: 'Forecasting research', line: 'Solar power forecasts, scored against simple baselines.', research: true },
-    { id: 'sanctions', title: 'Sanctions and due diligence', line: 'What public filings and sanctions lists show about companies.', research: false, writing: true },
-    { id: 'builds', title: 'Things I built', line: 'Tools, simulations and a streaming backend.', research: false },
-  ] satisfies Band[] as Band[],
-  /** Groups from before the bands, still shown on the Research page until the content is moved. */
-  legacyResearchGroups: ['Data & research'],
+  themeColors: { dark: '#0d0e0f', light: '#f5f6f6' },
+  /** The categories, in the home page's order. Each has a page at /<id>/. A work entry's `group` is its category's title; films and essays join theirs by kind. */
+  sections: [
+    { id: 'software', title: 'Software', line: 'Things I designed and built, from a music backend to a simulated steel plate.' },
+    { id: 'research', title: 'Research', line: 'Studies of solar forecasts, sanctions lists, conflict and rights.' },
+    { id: 'desk-reviews', title: 'Desk reviews', line: 'What public filings and published lists show about companies.' },
+    { id: 'films', title: 'Films', line: 'Short films with captions and no narration.' },
+    { id: 'essays', title: 'Essays', line: 'Longer pieces on forecasts, plants and notes.' },
+  ] satisfies Section[] as Section[],
 }
 
-/** Order of the groups on the home page and in lists. */
-export const groups = site.bands.map((b) => b.title)
+/** Order of the categories in lists. */
+export const groups = site.sections.map((s) => s.title)
 
 /** A link into the code repository, or nothing while it is private. */
 export const codeUrl = (path = '') => (site.code ? `${site.code.replace(/\/$/, '')}${path}` : undefined)

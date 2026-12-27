@@ -1,13 +1,13 @@
 ---
 title: "Sudan: the war in maps"
 summary: "A captioned film without narration, in four chapters, about the war in Sudan: the capital, the front lines, El Fasher and the money."
-group: "Conflict, displacement and aid"
+group: "Films"
 kind: "Film"
 status: "done"
 date: "2026-12-24"
 period: {"label": "Covers", "value": "April 2023 to December 2026", "short": "2023–2026"}
 downloaded: "2026-12-24"
-order: 2
+order: 1
 see: ["sudan-conflict"]
 video: true
 sources: ["IOM Displacement Tracking Matrix", "UCDP GED 26.1 and Candidate Events", "OCHA Financial Tracking Service", "UNHCR", "UN Human Rights Office and Fact-Finding Mission", "OCHA boundaries", "OpenStreetMap", "Copernicus elevation data"]

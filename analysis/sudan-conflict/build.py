@@ -23,7 +23,7 @@ UNIT = 1000  # deaths per square in plate 2
 TYPES = {"1": "State-based", "2": "Non-state", "3": "One-sided"}
 COARSE_WHERE, COARSE_DATE = 4, 3  # where_prec / date_prec thresholds (GED codebook)
 
-TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECE7DC", "#BBB5A8", "#33312C", "#4D4A43", "#242321"
+TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
 RECORD, METHOD, IMAGE = "#C9A362", "#94B3A2", "#BD8D91"
 BASEMAP = "ne_50m_admin_0_countries.geojson"  # Natural Earth, public domain; see fetch_basemap.py
 # Towns are placed where UCDP itself puts exact-precision events with these place names (where_coordinates).

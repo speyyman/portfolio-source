@@ -1,7 +1,5 @@
 ---
-import '@fontsource-variable/archivo/wdth.css'
-import '@fontsource/instrument-serif/latin-400.css'
-import '@fontsource/instrument-serif/latin-400-italic.css'
+import '@fontsource-variable/host-grotesk/wght.css'
 import '@fontsource/ibm-plex-mono/latin-400.css'
 import '../styles/theme.css'
 import { codeUrl, site } from '../site'
@@ -15,9 +13,11 @@ interface Props {
   image?: string
   /** JSON-LD for this page. */
   ld?: Record<string, unknown>
+  /** The home page: its header appears once the opening screen has scrolled away. */
+  home?: boolean
 }
 
-const { title, description = site.line, type = 'website', noindex = false, ld } = Astro.props
+const { title, description = site.line, type = 'website', noindex = false, ld, home = false } = Astro.props
 const pageTitle = title ? `${title} — ${site.name}` : site.name
 const url = new URL(Astro.url.pathname, Astro.site).href
 const image = new URL(Astro.props.image ?? site.ogImage, Astro.site).href
@@ -26,6 +26,10 @@ const person = { '@type': 'Person', name: site.name, url: new URL('/', Astro.sit
 const data = { '@context': 'https://schema.org', ...(ld ? { author: person, url, ...ld } : person) }
 const email = site.links.find((l) => l.href.startsWith('mailto:'))!
 const code = codeUrl()
+// The menu item a page sits under: films and essays keep their older addresses, and every other category is under Work.
+const under: Record<string, string[]> = { '/films/': ['/films/', '/media/'], '/essays/': ['/essays/', '/writing/'], '/work/': ['/work/', '/software/', '/research/', '/desk-reviews/'] }
+const path = Astro.url.pathname
+const here = (href: string) => (path === href ? 'page' : (under[href] ?? [href]).some((p) => path.startsWith(p)) ? 'true' : undefined)
 ---
 
 <!doctype html>
@@ -54,15 +58,16 @@ const code = codeUrl()
     <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={image} />
+    {home && <script is:inline>document.documentElement.classList.add('js')</script>}
     <slot name="head" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
   </head>
-  <body>
+  <body class:list={{ home }}>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="/">{site.name}</a>
       <nav aria-label="Site">
-        {site.nav.map((l) => <a href={l.href}>{l.label}</a>)}
+        {site.nav.map((l) => <a href={l.href} aria-current={here(l.href)}>{l.label}</a>)}
         <a href={email.href}>Email</a>
       </nav>
     </header>
@@ -73,7 +78,7 @@ const code = codeUrl()
 
     <footer class="site-footer">
       <ul>{site.links.map((l) => <li><a href={l.href}>{l === email ? l.href.slice(7) : l.label}</a></li>)}</ul>
-      <ul>{site.footerNav.map((l) => <li><a href={l.href}>{l.label}</a></li>)}{code && <li><a href={code}>Code</a></li>}</ul>
+      <ul>{site.sections.map((s) => <li><a href={`/${s.id}/`}>{s.title}</a></li>)}<li><a href="/about/">About</a></li>{code && <li><a href={code}>Code</a></li>}</ul>
       <p>© 2026 {site.name}</p>
     </footer>
 

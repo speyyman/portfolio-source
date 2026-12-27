@@ -36,7 +36,7 @@ STEPS = ["Spell it out letter by letter", "Also drop Russian legal forms", "Also
 CLOSE = 0.85  # difflib ratio on the sorted words
 OVERLAP = 0.8  # shared words
 
-TEXT, TEXT2, RULE_STRONG, RECORD, IMAGE = "#ECE7DC", "#BBB5A8", "#4D4A43", "#C9A362", "#BD8D91"
+TEXT, TEXT2, RULE_STRONG, RECORD, IMAGE = "#ECEEEC", "#C0C5C4", "#4E5354", "#C9A362", "#BD8D91"
 
 
 def is_cyrillic(s):

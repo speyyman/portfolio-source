@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 RAW, OUT = HERE / "raw", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "sudan-funding"
 
-TEXT, TEXT2, RULE, RULE_STRONG = "#ECE7DC", "#BBB5A8", "#33312C", "#4D4A43"
+TEXT, TEXT2, RULE, RULE_STRONG = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354"
 RECORD, METHOD = "#C9A362", "#94B3A2"
 TOP_DONORS = 8
 

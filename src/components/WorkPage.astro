@@ -2,10 +2,11 @@
 import { render } from 'astro:content'
 import { existsSync } from 'node:fs'
 import Layout from '../layouts/Layout.astro'
-import { coverOf, coverStyle } from '../data/covers'
+import { art } from '../data/art'
 import { getEntries, neighbours } from '../data/order'
 import { getPieces, pieceBase, type Work } from '../lib/content'
 import { site } from '../site'
+import Art from './Art.astro'
 import Contents from './Contents.astro'
 import Film from './Film.astro'
 import Infobox from './Infobox.astro'
@@ -23,9 +24,7 @@ const all = await getEntries()
 // A draft is in no list: it is shown only at its own unlisted address.
 const draft = d.draft === true
 const item = all.find((p) => p.slug === entry.id) ?? { entry, slug: entry.id, href: `/drafts/${entry.id}/`, name: d.navTitle ?? d.title }
-const cover = coverOf(entry.id)
-// The Sudan chart has a wide cut for the top of its own page.
-const art = cover.art === 'sudan' ? 'sudanwide' : cover.art
+const figure = art[entry.id]
 const pieces = (await getPieces()).filter((p) => p.data.project === entry.id)
 const film = pieces.find((p) => p.data.video)
 // An essay with a page of its own leaves a card here, where the old #essay links land.
@@ -35,7 +34,7 @@ const anchor = (p: (typeof pieces)[number]) => {
   if (p === film) return 'film-notes'
   return pieces.find((x) => x.data.kind === p.data.kind) === p ? p.data.kind : p.id
 }
-const { prev, next, band } = neighbours(all, entry.id)
+const { prev, next, section } = neighbours(all, entry.id)
 const paper = d.citation
 const ld = paper
   ? { '@type': 'ScholarlyArticle', headline: d.title, datePublished: d.date, version: paper.version, identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: paper.doi }, sameAs: `https://doi.org/${paper.doi}` }
@@ -53,16 +52,15 @@ const ld = paper
   </Fragment>
   <article class="entry">
     {draft && <p class="draft-note" role="note"><strong>Draft, not finished.</strong> This page is still being worked on. Text and figures may change.</p>}
-    <header class:list={['hero', `ink-${cover.ink}`]} style={coverStyle(cover)}>
-      <div class="wrap">
+    <header class="hero">
+      <div class="hero-text">
         <p class="hero-meta">{d.kind} · {d.period ? `${d.period.label} ${d.period.value}` : d.date}</p>
-        <h1 class={`face-${cover.face}`}>{d.title}</h1>
-        {art && <img class="hero-art" src={`/covers/${art}.webp`} alt="" width="800" height="600" />}
-        {cover.caption && <p class="hero-meta">{cover.caption}</p>}
+        <h1>{d.title}</h1>
+        <p class="lede">{d.summary}</p>
       </div>
+      {figure && <div class="hero-art"><Art art={figure} eager /><p class="cap">{figure.caption}</p></div>}
     </header>
     <div class="column">
-      <p class="lede">{d.summary}</p>
       <Infobox item={item} />
       <Contents headings={headings} body={entry.body} />
       {
@@ -95,8 +93,8 @@ const ld = paper
       {
         (prev || next) && (
           <nav class="neighbours" aria-label="Previous and next">
-            {prev ? <a href={prev.href}><span>← Previous</span>{prev.name}</a> : <a href={band!.href}><span>All in</span>{band!.title}</a>}
-            {next ? <a href={next.href}><span>Next →</span>{next.name}</a> : <a href={band!.href}><span>All in</span>{band!.title}</a>}
+            {prev ? <a href={prev.href}><span>← Previous</span>{prev.name}</a> : <a href={section!.href}><span>All in</span>{section!.title}</a>}
+            {next ? <a href={next.href}><span>Next →</span>{next.name}</a> : <a href={section!.href}><span>All in</span>{section!.title}</a>}
           </nav>
         )
       }

@@ -1,41 +1,43 @@
 ---
-import Cover from '../components/Cover.astro'
+import Art from '../components/Art.astro'
 import Layout from '../layouts/Layout.astro'
+import { art, lead } from '../data/art'
+import { getShelves } from '../data/catalog'
 import { site } from '../site'
-import { getEntries } from '../data/order'
-import { getWriting } from '../lib/content'
 
-const entries = await getEntries()
-const bands = site.bands.filter((b) => !b.writing).map((b) => ({ ...b, entries: entries.filter((e) => e.entry.data.group === b.title) }))
-// Pages whose group is not one of the four bands still show, after them, until their group is set.
-const known = new Set(site.bands.map((b) => b.title))
-const strays = [...new Set(entries.map((e) => e.entry.data.group).filter((g) => !known.has(g)))].map((title) => ({ id: `group-${title.toLowerCase().replace(/\W+/g, '-')}`, title, line: '', entries: entries.filter((e) => e.entry.data.group === title) }))
-const pieces = await getWriting()
-let n = 0
+const shelves = (await getShelves()).filter((s) => s.items.length > 0)
+const opening = (s: (typeof shelves)[number]) => art[lead[s.title] ?? ''] ?? s.items.find((i) => i.art)?.art
+const email = site.links.find((l) => l.href.startsWith('mailto:'))!
+const [first, ...rest] = site.name.split(' ')
 ---
 
-<Layout
-  description={site.line}
-  ld={{ '@type': 'WebSite', name: site.name, inLanguage: 'en' }}
->
-  <h1 class="page-title">{site.name}</h1>
-  <p class="page-line">
-    I'm a data scientist and developer. I like taking a question from raw data to something useful.
-    I've built websites, apps, high-volume backends and data pipelines.
-  </p>
-  <div id="index">
+<Layout description={site.line} ld={{ '@type': 'WebSite', name: site.name, inLanguage: 'en' }} home>
+  <section class="landing">
+    <div class="landing-art"><picture><source media="(prefers-color-scheme: dark)" srcset="/art/hero-dark.webp" /><img src="/art/hero-light.webp" alt="" width="1392" height="1392" fetchpriority="high" /></picture></div>
+    <div class="landing-text">
+      <h1>{first}<br />{rest.join(' ')}</h1>
+      <p class="landing-line">I'm a data scientist and developer. I like taking a question from raw data to something useful. I've built websites, apps, high-volume backends and data pipelines.</p>
+      <p class="cap">Sand on a simulated steel plate at 5,082 Hz. From <a href="/work/sound-made-visible/">Sound, made visible</a>.</p>
+      <nav aria-label="Main">{site.nav.map((l) => <a href={l.href}>{l.label}</a>)}<a href={email.href}>Email</a></nav>
+    </div>
+  </section>
+  <section class="shelves" id="index" aria-label="Work">
     {
-      [...bands, ...strays].filter((b) => b.entries.length > 0).map((b) => (
-        <section class="wall-band" id={b.id} aria-labelledby={`${b.id}-h`}>
-          <h2 class="band-title" id={`${b.id}-h`}>{b.title}</h2>
-          {b.line && <p class="band-line">{b.line}</p>}
-          <div class="wall">{b.entries.map((e) => <Cover item={e} wall eager={n++ < 4} />)}</div>
-        </section>
-      ))
+      shelves.map((s, i) => {
+        const a = opening(s)
+        return (
+          <div class="shelf">
+            <h2><a href={`/${s.id}/`}>{s.title}</a></h2>
+            <div class="shelf-art" id={i === 0 ? 'landing-place' : undefined}>{a && <Art art={a} eager={i === 0} />}</div>
+            <p class="cap">{a?.cap}</p>
+            <ul>{s.items.map((it) => <li><a href={it.href} data-art={it.art?.art} data-cap={it.art?.cap} data-alt={it.art?.alt}>{it.label}</a></li>)}</ul>
+          </div>
+        )
+      })
     }
-    <section class="wall-band wall-band--writing" id="writing" aria-labelledby="writing-h">
-      <h2 class="band-title" id="writing-h">Writing and films</h2>
-      <ul class="wall-writing">{pieces.map((p) => <li><a href={p.href}><span class="serif">{p.title}</span><span class="meta">{p.note}</span></a></li>)}</ul>
-    </section>
-  </div>
+  </section>
 </Layout>
+
+<script>
+  import '../scripts/home'
+</script>

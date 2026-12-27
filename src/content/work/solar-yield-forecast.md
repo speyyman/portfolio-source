@@ -1,7 +1,8 @@
 ---
 title: "Solar yield capstone"
 summary: "Our team capstone on solar output in Jordan, which I later re-ran: forecasts for the next hour and the next day, tested on a year the models never saw."
-group: "Forecasting research"
+group: "Research"
+subject: "Solar"
 kind: "Capstone"
 status: "done"
 date: "2026-10-22"

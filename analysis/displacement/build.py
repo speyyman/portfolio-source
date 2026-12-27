@@ -16,8 +16,8 @@ UNIT = 50_000  # people per figure in plate 2
 TOP = 8
 # (field, label, colour)
 PARTS = [("idps", "Internally displaced", "#C9A362"), ("refugees", "Refugees", "#94B3A2"),
-         ("asylum_seekers", "Asylum-seekers", "#BD8D91"), ("oip", "Others in need of protection", "#BBB5A8")]
-TEXT, TEXT2, RULE = "#ECE7DC", "#BBB5A8", "#33312C"
+         ("asylum_seekers", "Asylum-seekers", "#BD8D91"), ("oip", "Others in need of protection", "#C0C5C4")]
+TEXT, TEXT2, RULE = "#ECEEEC", "#C0C5C4", "#2F3334"
 NAMES = {"United Kingdom of Great Britain and Northern Ireland": "United Kingdom"}
 
 

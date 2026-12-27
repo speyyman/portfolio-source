@@ -20,9 +20,9 @@ HERE = Path(__file__).resolve().parent
 RAW, OUT = HERE / "raw", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "sanctions-list"
 COLUMNS, TYPE, PROGRAM, TOP, UNIT, PER_ROW = 12, 2, 3, 15, 100, 20
-TEXT, TEXT2, RULE_STRONG = "#ECE7DC", "#BBB5A8", "#4D4A43"
+TEXT, TEXT2, RULE_STRONG = "#ECEEEC", "#C0C5C4", "#4E5354"
 TYPES = {"-0-": ("entity", "Entities", "#C9A362"), "individual": ("individual", "Individuals", "#BD8D91"),
-         "vessel": ("vessel", "Vessels", "#94B3A2"), "aircraft": ("aircraft", "Aircraft", "#BBB5A8")}
+         "vessel": ("vessel", "Vessels", "#94B3A2"), "aircraft": ("aircraft", "Aircraft", "#C0C5C4")}
 
 
 def read_rows():

@@ -1,0 +1,13 @@
+---
+import type { Art } from '../data/art'
+
+interface Props {
+  art: Art
+  eager?: boolean
+  /** Leave the picture out of the accessibility tree, where a title beside it says enough. */
+  quiet?: boolean
+}
+const { art, eager, quiet } = Astro.props
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset={`/art/${art.art}-dark.webp`} /><img src={`/art/${art.art}-light.webp`} alt={quiet ? '' : art.alt} width="560" height="560" loading={eager ? 'eager' : 'lazy'} /></picture>

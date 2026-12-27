@@ -1,7 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro'
 import { render } from 'astro:content'
+import { art } from '../data/art'
 import { getWork, workPath, type Piece } from '../lib/content'
+import Art from './Art.astro'
 import Contents from './Contents.astro'
 import Film from './Film.astro'
 import PieceBody from './PieceBody.astro'
@@ -13,6 +15,7 @@ const { piece } = Astro.props
 const d = piece.data
 const v = d.video
 const { headings } = await render(piece)
+const figure = art[`piece:${piece.id}`]
 const host = (await getWork()).find((w) => w.id === d.project)
 const ld = v
   ? { '@type': 'VideoObject', name: d.title, description: d.description, uploadDate: d.date, thumbnailUrl: new URL(v.poster, Astro.site).href, contentUrl: new URL(v.mp4, Astro.site).href }
@@ -21,12 +24,15 @@ const ld = v
 
 <Layout title={d.title} description={d.description} type={v ? 'video.other' : 'article'} ld={ld} image={host && `/og/${host.id}.png`}>
   <article class="column-page">
-    <header class="page-head">
-      <h1>{d.title}</h1>
-      <p class="lede">{d.lede}</p>
+    <header class="hero">
+      <div class="hero-text">
+        <p class="hero-meta">{v ? 'Film' : 'Essay'}{host && <> · Part of <a href={workPath(host)}>{host.data.navTitle ?? host.data.title}</a></>}</p>
+        <h1>{d.title}</h1>
+        <p class="lede">{d.lede}</p>
+      </div>
+      {figure && <div class="hero-art"><Art art={figure} eager /><p class="cap">{figure.caption}</p></div>}
     </header>
     <div class="column">
-      {host && <p class="meta">Part of <a href={workPath(host)}>{host.data.navTitle ?? host.data.title}</a></p>}
       <Contents headings={headings} body={piece.body} />
       {v && <Film video={v} title={d.title} n={1} />}
       <PieceBody piece={piece} />

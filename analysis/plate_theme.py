@@ -6,8 +6,8 @@ import re
 
 # name: (dark, light). The dark values are the ones the build scripts write.
 PALETTE = {
-    "bg": ("#161615", "#E9E5DC"), "ink": ("#ECE7DC", "#141414"), "ink2": ("#BBB5A8", "#46423B"),
-    "rule": ("#33312C", "#D2CCBF"), "rs": ("#4D4A43", "#9D968A"), "band": ("#242321", "#DFDACE"),
+    "bg": ("#17191a", "#EBEDED"), "ink": ("#ECEEEC", "#0f1112"), "ink2": ("#C0C5C4", "#3E4446"),
+    "rule": ("#2F3334", "#CDD2D2"), "rs": ("#4E5354", "#969D9D"), "band": ("#232627", "#DEE2E2"),
     "rec": ("#C9A362", "#8F6A1E"), "met": ("#94B3A2", "#3F6F58"), "img": ("#BD8D91", "#94545B"),
     "neu": ("#7B766B", "#77726A"),
 }

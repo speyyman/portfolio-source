@@ -13,5 +13,5 @@ export default defineConfig({
   },
   // Old pages that no longer exist on their own. Pieces redirect from their own routes, and the pages
   // merged into others are stubs built from src/data/moved.ts.
-  redirects: { '/uses/': '/about/', '/hire/': '/about/', '/work/': '/#index', '/media/': '/writing/' },
+  redirects: { '/uses/': '/about/', '/hire/': '/about/', '/writing/': '/essays/', '/media/': '/films/' },
 })

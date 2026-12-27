@@ -1,13 +1,13 @@
 ---
 title: "Sound, made visible"
 summary: "I computed the patterns sand makes on a simulated steel plate, then made a film and a plate you can drive."
-group: "Things I built"
+group: "Software"
 kind: "Simulation"
 status: "done"
 see: ["plate"]
 date: "2026-10-24"
 period: {"label": "Built", "value": "October to November 2026", "short": "2026"}
-order: 3
+order: 1
 sources: ["Leissa 1969","Ritz 1909","Narita 2022","Waller 1939","Faraday 1831","Rayleigh 1894"]
 links: [{"label":"Source and tests","href":"https://github.com/speyyman/chladni"}]
 facts: [{"k":"Status","v":"Live, and open source"},{"k":"Role","v":"Design and build"},{"k":"Built with","v":"TypeScript, Canvas, the chladni library"}]

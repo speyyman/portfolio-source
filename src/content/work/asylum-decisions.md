@@ -1,14 +1,15 @@
 ---
 title: "Asylum decisions for Afghans and Sudanese"
 summary: "Protection rates at first decision in each country that decided claims from Afghanistan and Sudan, from UNHCR's records."
-group: "Conflict, displacement and aid"
+group: "Research"
+subject: "Conflict and rights"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "decisions from 2019 to 2025", "short": "2019–2025"}
 downloaded: "2026-12-14"
 code: ["asylum-decisions"]
-order: 6
+order: 5
 plates: 2
 sources: ["UNHCR Refugee Population Statistics Database, asylum decisions"]
 licence: "Data: CC BY 4.0, UNHCR"

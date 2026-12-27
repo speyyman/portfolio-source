@@ -14,7 +14,7 @@ RAW, OUT = HERE / "raw", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "civil-liberties"
 FIRST, LAST, THRESHOLD, TOP = 2015, 2025, 0.10, 12
 # THRESHOLD is no longer how countries are classed. It is kept to show what a round-number cut would say.
-TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECE7DC", "#BBB5A8", "#33312C", "#4D4A43", "#242321"
+TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
 CLASSES = [("fell", "Clearly fell", "#BD8D91"), ("unclear", "Ranges overlap", "#7B766B"), ("rose", "Clearly rose", "#94B3A2")]
 
 
@@ -86,7 +86,7 @@ def plate_ranges(top, narrow=False):
         cy = y + 16
         body += [f'<rect x="0" y="{y - 11:.1f}" width="{w}" height="17" fill="#1A1A19"/>', text(0, y + 2, r["country"], TEXT),
                  text(w, y + 2, f"{r['start']:.2f} → {r['end']:.2f}", TEXT, "end"),
-                 line(sx(r["start_low"]), cy, sx(r["start_high"]), cy, "#BBB5A8", 2),
+                 line(sx(r["start_low"]), cy, sx(r["start_high"]), cy, "#C0C5C4", 2),
                  line(sx(r["end_low"]), cy, sx(r["end_high"]), cy, "#BD8D91", 4),
                  f'<circle cx="{sx(r["start"]):.1f}" cy="{cy:.1f}" r="4" fill="#1A1A19" stroke="#BD8D91" stroke-width="1.5"/>',
                  f'<circle cx="{sx(r["end"]):.1f}" cy="{cy:.1f}" r="3" fill="#BD8D91"/>']

@@ -1,14 +1,15 @@
 ---
 title: "Sudan: war, displacement and aid"
 summary: "What has been recorded about violence in Sudan, how far first death counts move, how many people are displaced, and how much of the aid appeal was funded."
-group: "Conflict, displacement and aid"
+group: "Research"
+subject: "Conflict and rights"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
 period: {"label": "Covers", "value": "1989 to 2025, with 2026 preliminary", "short": "1989–2026"}
 downloaded: "2026-12-14"
 code: ["sudan-conflict", "sudan-conflict-months", "conflict-dataset-essay", "conflict-revisions", "displacement", "sudan-funding", "sudan-funding-flows", "appeals-per-person"]
-order: 1
+order: 4
 see: ["asylum-decisions", "civil-liberties"]
 plates: 16
 sources: ["UCDP GED 26.1", "UCDP Candidate Events", "UNHCR Refugee Population Statistics Database", "OCHA Financial Tracking Service", "OCHA Humanitarian Programme Cycle data"]

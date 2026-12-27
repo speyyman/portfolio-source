@@ -14,7 +14,7 @@ SUDAN, OUT = HERE.parent / "sudan-conflict" / "out", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "conflict-dataset-essay"
 
 UNIT, PER_ROW, SIZE, GAP = 100, 10, 10, 3
-TEXT, TEXT2, RECORD = "#ECE7DC", "#BBB5A8", "#C9A362"
+TEXT, TEXT2, RECORD = "#ECEEEC", "#C0C5C4", "#C9A362"
 
 
 def rect(x, y, w, fill="none", stroke=None):

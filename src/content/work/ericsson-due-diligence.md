@@ -1,7 +1,7 @@
 ---
 title: "Ericsson: a public-filings review"
 summary: "What Ericsson's filings and the US Justice Department's releases show: eleven years of results, two US bribery resolutions, what is still open, and a sanctions check of its registered subsidiaries."
-group: "Sanctions and due diligence"
+group: "Desk reviews"
 kind: "Desk review"
 status: "done"
 date: "2026-12-14"

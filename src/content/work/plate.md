@@ -1,13 +1,13 @@
 ---
 title: "Plate image engine"
 summary: "A small engine I built that draws images from code in your browser. It drew the images on an earlier version of this site."
-group: "Things I built"
+group: "Software"
 kind: "Tool"
 status: "done"
 see: ["sound-made-visible"]
 date: "2026-10-22"
 period: {"label": "Built", "value": "October 2026", "short": "2026"}
-order: 2
+order: 3
 sources: []
 links: [{"label":"Source code","href":"https://github.com/speyyman/plate-engine"},{"label":"npm package","href":"https://www.npmjs.com/package/plate-engine"},{"label":"API docs","href":"https://speyyman.github.io/plate-engine/docs/"}]
 facts: [{"k":"Status","v":"Live as Plate Studio, and open source"},{"k":"Role","v":"Design and build"},{"k":"Built with","v":"TypeScript, Canvas, WebGL, React"}]

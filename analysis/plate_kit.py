@@ -15,7 +15,7 @@ import plate_theme
 
 SITE = Path(__file__).resolve().parents[1]
 UA = "portfolio-research/1.0 (research use)"
-TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECE7DC", "#BBB5A8", "#33312C", "#4D4A43", "#242321"
+TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
 RECORD, METHOD, IMAGE, NEUTRAL = "#C9A362", "#94B3A2", "#BD8D91", "#7B766B"
 
 
