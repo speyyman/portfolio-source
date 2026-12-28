@@ -1,43 +1,47 @@
 ---
-import Art from '../components/Art.astro'
 import Layout from '../layouts/Layout.astro'
-import { art, lead } from '../data/art'
-import { getShelves } from '../data/catalog'
+import { label, PITCHES } from '../scripts/pitches'
 import { site } from '../site'
 
-const shelves = (await getShelves()).filter((s) => s.items.length > 0)
-const opening = (s: (typeof shelves)[number]) => art[lead[s.title] ?? ''] ?? s.items.find((i) => i.art)?.art
 const email = site.links.find((l) => l.href.startsWith('mailto:'))!
 const [first, ...rest] = site.name.split(' ')
+/** The sand at rest at one pitch. */
+const picture = (hz: number) =>
+  `<picture class="sand"><source media="(prefers-color-scheme: dark)" srcset="/art/${hz}-dark.webp"><img src="/art/${hz}-light.webp" alt="" width="2240" height="2240" fetchpriority="high"></picture>`
 ---
 
 <Layout description={site.line} ld={{ '@type': 'WebSite', name: site.name, inLanguage: 'en' }} home>
-  <section class="landing">
-    <div class="landing-art"><picture><source media="(prefers-color-scheme: dark)" srcset="/art/hero-dark.webp" /><img src="/art/hero-light.webp" alt="" width="1392" height="1392" fetchpriority="high" /></picture></div>
-    <div class="landing-text">
-      <h1>{first}<br />{rest.join(' ')}</h1>
-      <p class="landing-line">I'm a data scientist and developer. I like taking a question from raw data to something useful. I've built websites, apps, high-volume backends and data pipelines.</p>
-      <p class="cap">Sand on a simulated steel plate at 5,082 Hz. From <a href="/work/sound-made-visible/">Sound, made visible</a>.</p>
-      <nav aria-label="Main">{site.nav.map((l) => <a href={l.href}>{l.label}</a>)}<a href={email.href}>Email</a></nav>
-    </div>
-  </section>
-  <section class="shelves" id="index" aria-label="Work">
-    {
-      shelves.map((s, i) => {
-        const a = opening(s)
-        return (
-          <div class="shelf">
-            <h2><a href={`/${s.id}/`}>{s.title}</a></h2>
-            <div class="shelf-art" id={i === 0 ? 'landing-place' : undefined}>{a && <Art art={a} eager={i === 0} />}</div>
-            <p class="cap">{a?.cap}</p>
-            <ul>{s.items.map((it) => <li><a href={it.href} data-art={it.art?.art} data-cap={it.art?.cap} data-alt={it.art?.alt}>{it.label}</a></li>)}</ul>
-          </div>
-        )
-      })
-    }
-  </section>
+  <script is:inline slot="head">
+    // Once a visit. See src/scripts/sand.ts.
+    try {
+      if (!sessionStorage.settled && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        sessionStorage.settled = 1
+        document.documentElement.classList.add('settling')
+      }
+    } catch {}
+  </script>
+  <div class="landing">
+    <h1>{first} <br />{rest.join(' ')}</h1>
+    <noscript><Fragment set:html={picture(PITCHES[0]!)} /></noscript>
+    <p>{site.line} I've built websites, apps, high-volume backends and data pipelines.</p>
+    <p class="made">Sand on a simulated steel plate at <button class="pitch" type="button" title="Change the pitch" disabled>{label(PITCHES[0]!)}</button>.<br />From <a href="/work/sound-made-visible/">Sound, made visible</a>.</p>
+    <script is:inline define:vars={{ pitches: PITCHES.map((hz) => ({ label: label(hz), html: picture(hz) })) }}>
+      // A different pattern every time the page opens, chosen before anything is drawn.
+      const landing = document.querySelector('.landing')
+      let at = Math.floor(Math.random() * pitches.length)
+      try {
+        const last = localStorage.pitch
+        if (last === String(at)) at = (at + 1 + Math.floor(Math.random() * (pitches.length - 1))) % pitches.length
+        localStorage.pitch = at
+      } catch {}
+      landing.dataset.at = at
+      landing.querySelector('h1').insertAdjacentHTML('afterend', pitches[at].html)
+      landing.querySelector('.pitch').textContent = pitches[at].label
+    </script>
+    <nav aria-label="Main">{site.nav.map((l) => <a href={l.href}>{l.label}</a>)}<a href={email.href}>Email</a></nav>
+  </div>
 </Layout>
 
 <script>
-  import '../scripts/home'
+  import '../scripts/sand'
 </script>

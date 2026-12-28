@@ -47,11 +47,11 @@ previous/next links follow from the file.
 - **Categories.** Defined in `src/site.ts` (`site.sections`), each with a page at `/<id>/`. A page's `group` is its
   category's title and `order` its place there. Films and essays from `src/content/pieces/` join theirs by `kind`.
   A `group` that is not a category stops the build. Previous and next links stay inside the category.
-- **Figure.** Add the slug to `src/data/art.ts` with its captions and one line about the work, and put the picture
-  in `public/art/` as `<name>-light.webp` and `<name>-dark.webp` (560 px square). `label` is the short title used on
-  the home page. Without an entry the work is listed by title only.
-- **Home page.** `src/scripts/home.ts` moves the sand from the opening picture into the first figure. The grains are in
-  `public/art/sand.bin`: four 16-bit numbers each, x and y before and after.
+- **One line in a list.** Add the slug to `src/data/blurbs.ts`. Without it the page's own summary is shown.
+- **Home page.** One screen: the name, a short introduction, the menu and sand on a simulated steel plate. Each opening
+  shows one of eight pitches (`src/scripts/pitches.ts`), and the pitch in the caption is a button for the next one. Each
+  pitch has `<hz>-light.webp`, `<hz>-dark.webp` and `<hz>.bin` (the grains at rest) in `public/art/`. The motion comes from
+  the chladni library in `src/scripts/sand.ts`. The other pages have no decorative pictures.
 - **Plates** (figures) are numbered in page order. In `.mdx` use `components/Plate.astro`; in `.md` write
   `<figure class="plate"><p class="plate-label"><span>Title</span></p><div class="plate-area">...</div><figcaption>...</figcaption></figure>`.
 

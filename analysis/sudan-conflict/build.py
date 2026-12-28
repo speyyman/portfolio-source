@@ -24,7 +24,7 @@ TYPES = {"1": "State-based", "2": "Non-state", "3": "One-sided"}
 COARSE_WHERE, COARSE_DATE = 4, 3  # where_prec / date_prec thresholds (GED codebook)
 
 TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
-RECORD, METHOD, IMAGE = "#C9A362", "#94B3A2", "#BD8D91"
+RECORD, METHOD, IMAGE = "#F5B52E", "#7FB2E5", "#F07C90"
 BASEMAP = "ne_50m_admin_0_countries.geojson"  # Natural Earth, public domain; see fetch_basemap.py
 # Towns are placed where UCDP itself puts exact-precision events with these place names (where_coordinates).
 TOWNS = {"El Fasher": "Al Fashir town", "Khartoum": "Khartoum city", "El Geneina": "El Geneina town"}
@@ -69,7 +69,7 @@ def n(v):
 def svg(name, w, h, title, desc, body):
     s = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-        f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+        f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
         f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n"
     )
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")
@@ -150,7 +150,7 @@ def plate_years(yearly, prelim, narrow=False):
 
 def plate_types(by_type, narrow=False):
     w, per_row, size, gap = (320, 20, 10, 3) if narrow else (520, 25, 10, 3)
-    body = [f'<rect x="0" y="4" width="10" height="10" fill="{RECORD}"/>', text(16, 14, f"= {n(UNIT)} deaths (best estimate)")]
+    body = [f'<rect x="0" y="4" width="10" height="10" fill="#7F8789"/>', text(16, 14, f"= {n(UNIT)} deaths (best estimate)")]
     y = 46
     colours = {"State-based": RECORD, "Non-state": METHOD, "One-sided": IMAGE}
     for d in sorted(by_type, key=lambda d: -d["best"]):

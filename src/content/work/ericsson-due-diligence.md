@@ -5,7 +5,7 @@ group: "Desk reviews"
 kind: "Desk review"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "fiscal 2015 to 2025, US cases 2019 to 2024", "short": "2015–2025"}
+period: {"label": "Covers", "value": "Fiscal 2015 to 2025, US cases 2019 to 2024", "short": "2015–2025"}
 downloaded: "2026-12-14"
 code: ["ericsson-due-diligence", "ericsson-ratios", "ownership-screen", "ownership-control"]
 order: 1
@@ -163,19 +163,17 @@ Strict matching can miss things. So I also searched every listed organisation na
 
 How often this kind of matching finds a company that is listed is tested on [the sanctions lists page](/work/sanctions-lag/#finding-listed-companies-from-a-register).
 
-## What this adds up to
+## Where that leaves Ericsson
 
-Ericsson has two US criminal resolutions on record, from 2019 and 2023. In the second, the Justice Department said the company had breached the first. The company's own 2025 annual report lists four matters as still open. Its subsidiaries in the public register don't match four sanctions lists by name.
+**The US cases.** The 2019 releases give a criminal penalty of $520,650,432 and $539,920,000 to the SEC, with a stated total of $1,060,570,432. In March 2023 the department said the company had breached that agreement and had agreed to plead guilty, with a further penalty of $206,728,848. The company says the monitorship and the plea agreement ended on 2 June 2024.
 
-**What stands out**
+**Still open, by the company's own account.** The Justice Department's investigation into matters in its 2019 Iraq report, three US suits under the Anti-Terrorism Act, suits by 93 shareholders in Sweden, and China's antitrust investigation, open since April 2019. The suits haven't been decided, and the company says it is defending them.
 
-- According to the 2019 releases, a criminal penalty of $520,650,432 and $539,920,000 to the SEC, with a stated total of $1,060,570,432.
-- According to the March 2023 release, a plea after breach, adding $206,728,848. The company says the monitorship and the plea agreement ended on 2 June 2024.
-- Open, per the company: the Justice Department's investigation into matters in its 2019 Iraq report, three US suits under the Anti-Terrorism Act, suits by 93 shareholders in Sweden, and China's antitrust investigation, open since April 2019.
-- According to the filings, revenue was SEK 236.7 billion in 2025 against a peak of SEK 271.5 billion in 2022. There were losses in 2017, 2018 and 2023. The 2023 loss goes with a SEK 31.9 billion Vonage goodwill write-down, and a further SEK 14.7 billion was written down in 2024. The 2025 operating margin was 16.3%, against Nokia's 4.4%.
-- The screen covers 40 subsidiaries in the register and found no name match. The registration of the Russian one has lapsed.
+**The money.** Revenue was SEK 236.7 billion in 2025, down from a peak of SEK 271.5 billion in 2022. There were losses in 2017, 2018 and 2023. The 2023 loss goes with a SEK 31.9 billion write-down of Vonage goodwill, and another SEK 14.7 billion was written down in 2024. The 2025 operating margin was 16.3%, against Nokia's 4.4%.
 
-The open suits haven't been decided, and the company says it is defending them. The name check is a first pass and not a sanctions clearance, because a company can be blocked without being listed ([OFAC FAQ 91](https://ofac.treasury.gov/faqs/91)). A fuller review would add court dockets, ownership, the board and press in several languages. This page isn't investment advice.
+**The sanctions check.** None of the 40 subsidiaries in the register matched a list by name. The registration of the Russian one has lapsed. This is a first pass and can't clear a company, because one can be blocked without being listed ([OFAC FAQ 91](https://ofac.treasury.gov/faqs/91)).
+
+A fuller review would add court dockets, ownership, the board and press in several languages. This page isn't investment advice.
 
 ## Method notes
 

@@ -13,12 +13,12 @@ interface Props {
   image?: string
   /** JSON-LD for this page. */
   ld?: Record<string, unknown>
-  /** The home page: its header appears once the opening screen has scrolled away. */
+  /** The home page is one screen with a menu of its own, so it has no header or footer. */
   home?: boolean
 }
 
 const { title, description = site.line, type = 'website', noindex = false, ld, home = false } = Astro.props
-const pageTitle = title ? `${title} — ${site.name}` : site.name
+const pageTitle = title ? `${title} | ${site.name}` : site.name
 const url = new URL(Astro.url.pathname, Astro.site).href
 const image = new URL(Astro.props.image ?? site.ogImage, Astro.site).href
 const imageAlt = Astro.props.image ? pageTitle : `${site.name}. ${site.line}`
@@ -27,9 +27,10 @@ const data = { '@context': 'https://schema.org', ...(ld ? { author: person, url,
 const email = site.links.find((l) => l.href.startsWith('mailto:'))!
 const code = codeUrl()
 // The menu item a page sits under: films and essays keep their older addresses, and every other category is under Work.
-const under: Record<string, string[]> = { '/films/': ['/films/', '/media/'], '/essays/': ['/essays/', '/writing/'], '/work/': ['/work/', '/software/', '/research/', '/desk-reviews/'] }
+const under: Record<string, string[]> = { '/films/': ['/films/', '/media/', '/work/sudan-film/'], '/essays/': ['/essays/', '/writing/'], '/work/': ['/work/', '/software/', '/research/', '/desk-reviews/'] }
 const path = Astro.url.pathname
-const here = (href: string) => (path === href ? 'page' : (under[href] ?? [href]).some((p) => path.startsWith(p)) ? 'true' : undefined)
+const holder = Object.keys(under).find((k) => under[k]!.some((p) => path.startsWith(p) && p !== '/work/')) ?? (path.startsWith('/work/') ? '/work/' : path)
+const here = (href: string) => (path === href ? 'page' : href === holder ? 'true' : undefined)
 ---
 
 <!doctype html>
@@ -58,29 +59,49 @@ const here = (href: string) => (path === href ? 'page' : (under[href] ?? [href])
     <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={image} />
-    {home && <script is:inline>document.documentElement.classList.add('js')</script>}
+    <script type="speculationrules" is:inline set:html={'{"prefetch":[{"where":{"href_matches":"/*/"},"eagerness":"moderate"}]}'} />
+    <script is:inline>
+      // Moving between pages: the title that was clicked in a list becomes the title of the page, and back again.
+      const carry = (e, url) => {
+        if (!e.viewTransition || !url) return
+        const to = new URL(url)
+        const links = [...document.querySelectorAll('.rows h3 a, .everything a, .other-lists a')].filter((a) => a.pathname === to.pathname)
+        const link = links.find((a) => a.hash === to.hash) ?? links[0]
+        const title = document.querySelector('main h1')
+        const seen = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight }
+        const used = []
+        const name = (el, n) => { el.style.viewTransitionName = n; used.push(el) }
+        if (title && (link || !seen(title))) name(title, 'none')
+        if (link && seen(link)) { link.style.display = 'inline-block'; name(link, 'title') }
+        const clear = () => used.forEach((el) => { el.style.viewTransitionName = ''; el.style.display = '' })
+        e.viewTransition.ready.catch(() => {}) // A quick second click cuts the first move short.
+        e.viewTransition.finished.then(clear, clear)
+      }
+      addEventListener('pageswap', (e) => carry(e, e.activation?.entry?.url))
+      addEventListener('pagereveal', (e) => carry(e, window.navigation?.activation?.from?.url))
+    </script>
     <slot name="head" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
   </head>
   <body class:list={{ home }}>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
+    {!home && <header class="site-header">
       <a class="brand" href="/">{site.name}</a>
       <nav aria-label="Site">
         {site.nav.map((l) => <a href={l.href} aria-current={here(l.href)}>{l.label}</a>)}
         <a href={email.href}>Email</a>
       </nav>
-    </header>
+    </header>}
 
     <main id="main">
       <slot />
     </main>
 
-    <footer class="site-footer">
+    {!home && <footer class="site-footer">
       <ul>{site.links.map((l) => <li><a href={l.href}>{l === email ? l.href.slice(7) : l.label}</a></li>)}</ul>
       <ul>{site.sections.map((s) => <li><a href={`/${s.id}/`}>{s.title}</a></li>)}<li><a href="/about/">About</a></li>{code && <li><a href={code}>Code</a></li>}</ul>
       <p>© 2026 {site.name}</p>
-    </footer>
+    </footer>}
 
     <script>
       // Figures are numbered in document order; give each its anchor.

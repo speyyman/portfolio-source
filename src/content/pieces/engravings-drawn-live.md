@@ -21,7 +21,7 @@ The moon is engraved row by row under full light. Then the light turns to where 
 
 ### How it was made
 
-I draw every frame in a browser running without a window, using plate-engine, the code that drew the plates on the first version of this site. Each frame is reduced to three tones of ink. A script renders the frames one at a time, at 30 per second, and hands them to FFmpeg, which encodes this version, a WebM for the page and a vertical cut. Nothing is filmed and nothing is drawn by hand.
+I draw every frame in a browser running without a window, using plate-engine, a drawing library I wrote. Each frame is reduced to three tones of ink. A script renders the frames one at a time, at 30 per second, and hands them to FFmpeg, which encodes this version, a WebM for the page and a vertical cut. Nothing is filmed and nothing is drawn by hand.
 
 The render is deterministic. The script records a fingerprint of every frame (a SHA-256 hash). Its end-to-end test renders two stretches from the middle of the film twice and checks every frame comes out byte for byte the same, and, when a full render is present, that the stretches match it frame for frame. The finished fern and sunflower are tested cell for cell against plate-engine’s own plates.
 

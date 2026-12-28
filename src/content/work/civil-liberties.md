@@ -70,18 +70,9 @@ Nicaragua fell the most, from 0.676 to 0.077. The Gambia rose the most, from 0.3
 
 A rank looks exact. I worked out the best and worst place each of the 179 countries could hold, counting another country as above or below only when their 68% ranges do not overlap. The middle country's range covers 34 places. Only 6 countries are pinned within 10 places, and 58 have a range wider than 50. Estonia could be anywhere from 1 to 20.
 
-## What this adds up to
+## Beyond the counts
 
-Of 179 countries and territories, 42 clearly fell between 2015 and 2025 and 12 clearly rose. For the other 125 the ranges overlap, so this test can't tell whether anything changed.
-
-**What stands out**
-
-- Clear falls outnumber clear rises, 42 to 12.
-- The largest moves were Nicaragua, down from 0.676 to 0.077, and the Gambia, up from 0.327 to 0.880.
-- The single values alone would show a looser picture, with 126 lower and 51 higher.
-- Rank tables look more exact than they are. The middle country's possible rank covers 34 places, only 6 countries are pinned within 10, and 58 have a range wider than 50.
-
-I compare the two end years only, so a fall and recovery in between won't show. For any one country, the per-country file below is the place to look.
+The largest moves were Nicaragua, down from 0.676 to 0.077, and the Gambia, up from 0.327 to 0.880. I compare the two end years only, so a fall and recovery in between won't show. To look up one country, use the file in the notes below.
 
 ## Method notes
 

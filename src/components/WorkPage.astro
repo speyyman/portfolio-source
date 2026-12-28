@@ -2,11 +2,9 @@
 import { render } from 'astro:content'
 import { existsSync } from 'node:fs'
 import Layout from '../layouts/Layout.astro'
-import { art } from '../data/art'
 import { getEntries, neighbours } from '../data/order'
 import { getPieces, pieceBase, type Work } from '../lib/content'
 import { site } from '../site'
-import Art from './Art.astro'
 import Contents from './Contents.astro'
 import Film from './Film.astro'
 import Infobox from './Infobox.astro'
@@ -19,12 +17,12 @@ interface Props {
 const { entry } = Astro.props
 const d = entry.data
 const card = !d.draft && existsSync(`public/og/${entry.id}.png`) ? `/og/${entry.id}.png` : undefined
+const actions = [...(d.tool ? [d.tool] : []), ...d.links]
 const { Content, headings } = await render(entry)
 const all = await getEntries()
 // A draft is in no list: it is shown only at its own unlisted address.
 const draft = d.draft === true
 const item = all.find((p) => p.slug === entry.id) ?? { entry, slug: entry.id, href: `/drafts/${entry.id}/`, name: d.navTitle ?? d.title }
-const figure = art[entry.id]
 const pieces = (await getPieces()).filter((p) => p.data.project === entry.id)
 const film = pieces.find((p) => p.data.video)
 // An essay with a page of its own leaves a card here, where the old #essay links land.
@@ -53,15 +51,12 @@ const ld = paper
   <article class="entry">
     {draft && <p class="draft-note" role="note"><strong>Draft, not finished.</strong> This page is still being worked on. Text and figures may change.</p>}
     <header class="hero">
-      <div class="hero-text">
-        <p class="hero-meta">{d.kind} · {d.period ? `${d.period.label} ${d.period.value}` : d.date}</p>
-        <h1>{d.title}</h1>
-        <p class="lede">{d.summary}</p>
-      </div>
-      {figure && <div class="hero-art"><Art art={figure} eager /><p class="cap">{figure.caption}</p></div>}
+      <p class="hero-meta">{d.kind} · {d.period ? `${d.period.label} ${d.period.value}` : d.date}</p>
+      <h1>{d.title}</h1>
+      <p class="lede">{d.summary}</p>
+      {actions.length > 0 && <p class="actions">{actions.map((a) => <a class="button" href={a.href}><span>{a.label}</span><span aria-hidden="true">→</span></a>)}</p>}
     </header>
     <div class="column">
-      <Infobox item={item} />
       <Contents headings={headings} body={entry.body} />
       {
         film && (
@@ -88,6 +83,7 @@ const ld = paper
           ),
         )
       }
+      <Infobox item={item} />
     </div>
     <div class="wrap after">
       {

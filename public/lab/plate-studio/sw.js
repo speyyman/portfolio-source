@@ -4,7 +4,7 @@
 // Cache Storage is shared by every app on the origin (speyyman.github.io hosts several), so the name
 // carries this worker's scope, and only this deployment's own older caches are ever deleted.
 const PREFIX = `plate-studio:${self.registration.scope}:`
-const CACHE = `${PREFIX}v1`
+const CACHE = `${PREFIX}v2`
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

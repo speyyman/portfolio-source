@@ -30,7 +30,7 @@ I put this together to understand the war in Sudan from the public record. It ha
 
 ## Violence recorded in Sudan
 
-I put this together to understand what has been recorded about the war in Sudan. I used the Uppsala Conflict Data Program (UCDP), which logs violent events one at a time.<sup><a href="#s1">1</a></sup> From 15 April 2023 to the end of 2025, it records 1,801 events of organised violence in Sudan.
+The Uppsala Conflict Data Program (UCDP) logs violent events one at a time.<sup><a href="#s1">1</a></sup> From 15 April 2023 to the end of 2025, it records 1,801 events of organised violence in Sudan.
 
 Its best estimate is 96,993 deaths, but I'd be careful with that number. Adding up the low estimates gives 41,574, and the high ones give 119,978. More than half of the best estimate comes from just two records.
 
@@ -318,7 +318,7 @@ Plans are often compared by the share of money they received. That hides scale, 
 <figure class="plate" id="figure-16">
 <p class="plate-label"><span>US$ reported per person in need, 2025</span></p>
 <div class="plate-area"><img src="/work/appeals-per-person/ranked.svg" alt="Ranked bars of dollars reported per person in need for 36 appeals. Zimbabwe, Zambia, Mozambique's drought appeal and Malawi are at the bottom with under four dollars. The Palestinian territory is far above all others." width="320" height="714" /></div>
-<figcaption>Sudan in rose, Afghanistan in green. One bar is cut off at 200 dollars.</figcaption>
+<figcaption>Sudan in red, Afghanistan in blue. One bar is cut off at 200 dollars.</figcaption>
 <p class="source">Source: OCHA plan caseloads and FTS funding. Code: analysis/appeals-per-person/.</p>
 </figure>
 
@@ -326,20 +326,15 @@ Sudan's plan asked for US$198.8 for each person it aimed to reach, and US$79.5 w
 
 <!-- /part:funding -->
 
-## What this adds up to
+## Reading the four together
 
-UCDP records a best estimate of 96,993 direct deaths in Sudan from 15 April 2023 to the end of 2025, within a range of 41,574 to 119,978. UNHCR counts 12,900,343 people from Sudan as displaced at the end of 2025. The 2025 response plan asked for $4.16 billion and $1.66 billion was reported, 40% of it. Each one shows part of the war, and the whole cost is larger than any of them.
+**Deaths.** From 15 April 2023 to the end of 2025, UCDP's best estimate is 96,993 direct deaths, within a range of 41,574 to 119,978. Two El Fasher summary records hold 58.4% of it. 2025 is the deadliest year recorded since 1989, at 75,174 (20,890 to 90,837), and its first count was 13,657.
 
-**What stands out**
+**Displacement.** UNHCR counts 12,900,343 people from Sudan as displaced at the end of 2025. The number rose by 6,326,904 in 2023 and 3,533,231 in 2024. Chad, Egypt and Libya host 74.7% of the refugees and asylum-seekers.
 
-- 2025 is the deadliest year recorded since 1989, at 75,174 (20,890 to 90,837).
-- 58.4% of the best estimate since April 2023 is in two El Fasher summary records.
-- First counts can be far from final ones. Sudan's 2025 count moved from 13,657 to 75,174, mostly through events added later.
-- The war years drove the rise in displacement, with +6,326,904 in 2023 and +3,533,231 in 2024.
-- Chad, Egypt and Libya together host 74.7% of refugees and asylum-seekers from Sudan.
-- UN agencies were the first recipient of 65.3% of the money reported to the 2025 plan. National and local NGOs appear for 1.4%.
+**Money.** The 2025 plan asked for $4.16 billion, and $1.66 billion was reported, 40% of it. UN agencies were the first recipient of 65.3%. National and local NGOs appear for 1.4%.
 
-If you quote these, give deaths as a range, since they count direct deaths in recorded events. Hunger and disease come on top. The fall in displacement during 2025 doesn't by itself mean recovery.
+If you quote the deaths, give the range. They are direct deaths in recorded events, and hunger and disease come on top. The fall in displacement during 2025 doesn't by itself mean recovery. The whole cost of the war is larger than any of these numbers.
 
 ## Method notes
 

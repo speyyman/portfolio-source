@@ -718,9 +718,9 @@ export default function AfghanFigure({ kind, n, title, data, children }: Props) 
 }
 
 const CSS = `
-.af { --rec: #c9a362; --met: #94b3a2; --img: #bd8d91; --neu: #7b766b; }
-@media (prefers-color-scheme: light) { .af { --rec: #8f6a1e; --met: #3f6f58; --img: #94545b; --neu: #77726a; } }
-.af svg { display: block; width: 100%; height: auto; font: 12px var(--mono); }
+.af { --rec: #F5B52E; --met: #7FB2E5; --img: #F07C90; --neu: #7F8789; }
+@media (prefers-color-scheme: light) { .af { --rec: #DB9200; --met: #2A5F95; --img: #B0243F; --neu: #6B7375; } }
+.af svg { display: block; width: 100%; height: auto; font: 12px var(--sans); }
 .af .af-narrow { display: none; }
 @media (max-width: 599px), (min-width: 768px) and (max-width: 859px) {
   .af .af-wide { display: none; }
@@ -731,15 +731,15 @@ const CSS = `
 .af .af-control { grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) minmax(0, 8.5rem); margin: 10px 0; }
 @media (max-width: 599px) { .af .af-control { grid-template-columns: minmax(0, 1fr) auto; } .af .af-control label { grid-column: 1 / -1; } }
 .af-control input { width: 100%; accent-color: var(--rec); }
-.af-key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; font: var(--t-xs) / 1.5 var(--mono); color: var(--text-2); }
+.af-key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; font: var(--t-xs) / 1.5 var(--sans); color: var(--text-2); }
 .af-key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; }
 .af-read, .af-hint { margin: 10px 0 0; font-size: var(--t-sm); line-height: 1.5; min-height: 3em; }
 .af-hint { min-height: 0; margin: 0 0 8px; color: var(--text-2); }
-.af-notes { margin: 8px 0 0; padding-left: 1.4em; font: var(--t-xs) / 1.5 var(--mono); color: var(--text-2); }
+.af-notes { margin: 8px 0 0; padding-left: 1.4em; font: var(--t-xs) / 1.5 var(--sans); color: var(--text-2); }
 .af-map { max-width: 620px; margin-inline: auto; }
 .af-province { cursor: pointer; transition: fill-opacity 600ms; }
 .af-values { margin-top: 12px; font-size: var(--t-xs); }
-.af-values summary { cursor: pointer; font-family: var(--mono); color: var(--text-2); padding: 6px 0; }
+.af-values summary { cursor: pointer; font-family: var(--sans); color: var(--text-2); padding: 6px 0; }
 .af-scroll { max-height: 320px; overflow: auto; }
 .af .af-values table { display: table; width: 100%; font-size: var(--t-xs); margin: 0; }
 .af .af-values th { width: auto; position: sticky; top: 0; background: var(--surface-1); }
@@ -752,7 +752,7 @@ const CSS = `
 .af-ratios p { margin: 0 0 10px; font-size: var(--t-sm); color: var(--text-2); }
 .af-ratio { display: block; height: 10px; background: var(--surface-2); }
 .af-ratio i { display: block; height: 100%; background: var(--rec); }
-.af-ratios b { font: 700 var(--t-xs) var(--mono); text-align: right; }
+.af-ratios b { font: 700 var(--t-xs) var(--sans); text-align: right; }
 @media (max-width: 599px) {
   .af-ratios button { grid-template-columns: minmax(0, 1fr) 3.6rem; gap: 4px 8px; }
   .af-ratios .af-ratio { grid-column: 1 / -1; grid-row: 2; }

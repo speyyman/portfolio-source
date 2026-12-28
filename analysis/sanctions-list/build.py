@@ -21,8 +21,8 @@ RAW, OUT = HERE / "raw", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "sanctions-list"
 COLUMNS, TYPE, PROGRAM, TOP, UNIT, PER_ROW = 12, 2, 3, 15, 100, 20
 TEXT, TEXT2, RULE_STRONG = "#ECEEEC", "#C0C5C4", "#4E5354"
-TYPES = {"-0-": ("entity", "Entities", "#C9A362"), "individual": ("individual", "Individuals", "#BD8D91"),
-         "vessel": ("vessel", "Vessels", "#94B3A2"), "aircraft": ("aircraft", "Aircraft", "#C0C5C4")}
+TYPES = {"-0-": ("entity", "Entities", "#F5B52E"), "individual": ("individual", "Individuals", "#F07C90"),
+         "vessel": ("vessel", "Vessels", "#7FB2E5"), "aircraft": ("aircraft", "Aircraft", "#C0C5C4")}
 
 
 def read_rows():
@@ -81,7 +81,7 @@ def write_json(name, obj):
 
 def svg(name, w, h, title, desc, body):
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-         f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+         f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
          f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n")
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")
 
@@ -128,7 +128,7 @@ def plate_programs(rows, narrow=False):
         else:
             y_tag = y
         bw = r["entries"] / biggest * bar_max
-        body += [text(x0, y_tag + 13, label, TEXT), rect(x0, y + 19, bw, 9, "#7B766B" if r["tag"] == "All other tags" else "#C9A362"),
+        body += [text(x0, y_tag + 13, label, TEXT), rect(x0, y + 19, bw, 9, "#7F8789" if r["tag"] == "All other tags" else "#F5B52E"),
                  text(x0 + bw + 8, y + 28, f"{r['entries']:,}", TEXT)]
         y += 44 if narrow else 36
     desc = " ".join(f"{r['tag']}: {r['entries']:,}." for r in rows)

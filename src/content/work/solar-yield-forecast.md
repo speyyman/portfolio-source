@@ -63,15 +63,9 @@ This is where a model earns its place. It cuts the error of the better simple me
 
 A day ahead, the model is only 5% better than the past week's average. Past readings say little about tomorrow's clouds. A day-ahead forecast needs a weather forecast. My [two-site study](/research/solar-two-sites/) does that, at two other plants.
 
-## What this adds up to
+## Which models earn their place
 
-On a year the models never saw, the next-hour model earns its place and the day-ahead one barely does. The same-moment models do only a little better than a simple physical estimate.
-
-**What stands out**
-
-- Next hour: boosted trees cut the error of the better simple method by 22%, from 12.6% to 9.8% of the plant's rating.
-- Same moment: trained models beat the physical estimate by about 5%, from 16.0% to 15.2%.
-- Day ahead: the model is only 5% better than the past week's average, from 17.8% to 16.9%.
+The next-hour one does. On a year it never saw, it cut the error of the better simple method by 22%, from 12.6% to 9.8% of the plant's rating. The day-ahead model is only 5% better than the past week's average, from 17.8% to 16.9%. The same-moment models beat the physical estimate by about as little, from 16.0% to 15.2%.
 
 This is one plant and one test year, which stops in October. The next-hour scores keep hours where the measured sunlight was above 20 W/m², something a live forecaster wouldn't know yet. The next step would be adding a weather forecast for the day ahead, as the two-site study does. The raw plant data isn't mine to share.
 

@@ -15,7 +15,7 @@ PUBLIC = HERE.parents[1] / "public" / "work" / "civil-liberties"
 FIRST, LAST, THRESHOLD, TOP = 2015, 2025, 0.10, 12
 # THRESHOLD is no longer how countries are classed. It is kept to show what a round-number cut would say.
 TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
-CLASSES = [("fell", "Clearly fell", "#BD8D91"), ("unclear", "Ranges overlap", "#7B766B"), ("rose", "Clearly rose", "#94B3A2")]
+CLASSES = [("fell", "Clearly fell", "#F07C90"), ("unclear", "Ranges overlap", "#7F8789"), ("rose", "Clearly rose", "#7FB2E5")]
 
 
 def load():
@@ -41,7 +41,7 @@ def write_json(name, obj):
 
 def svg(name, w, h, title, desc, body):
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-         f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+         f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
          f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n")
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")
 
@@ -75,8 +75,8 @@ def plate_ranges(top, narrow=False):
     left, right, row, first = 8, w - 12, 40, 44
     sx = lambda v: left + v * (right - left)
     end = first + row * len(top)
-    body = [f'<circle cx="6" cy="10" r="4" fill="#1A1A19" stroke="#BD8D91" stroke-width="1.5"/>', text(16, 15, str(FIRST), TEXT),
-            '<circle cx="76" cy="10" r="4" fill="#BD8D91"/>', text(86, 15, str(LAST), TEXT),
+    body = [f'<circle cx="6" cy="10" r="4" fill="#1A1A19" stroke="#F07C90" stroke-width="1.5"/>', text(16, 15, str(FIRST), TEXT),
+            '<circle cx="76" cy="10" r="4" fill="#F07C90"/>', text(86, 15, str(LAST), TEXT),
             text(w, 15, "line = range", anchor="end")]
     for v in (0, 0.25, 0.5, 0.75, 1):
         body.append(line(sx(v), first - 12, sx(v), end, RULE))
@@ -87,9 +87,9 @@ def plate_ranges(top, narrow=False):
         body += [f'<rect x="0" y="{y - 11:.1f}" width="{w}" height="17" fill="#1A1A19"/>', text(0, y + 2, r["country"], TEXT),
                  text(w, y + 2, f"{r['start']:.2f} → {r['end']:.2f}", TEXT, "end"),
                  line(sx(r["start_low"]), cy, sx(r["start_high"]), cy, "#C0C5C4", 2),
-                 line(sx(r["end_low"]), cy, sx(r["end_high"]), cy, "#BD8D91", 4),
-                 f'<circle cx="{sx(r["start"]):.1f}" cy="{cy:.1f}" r="4" fill="#1A1A19" stroke="#BD8D91" stroke-width="1.5"/>',
-                 f'<circle cx="{sx(r["end"]):.1f}" cy="{cy:.1f}" r="3" fill="#BD8D91"/>']
+                 line(sx(r["end_low"]), cy, sx(r["end_high"]), cy, "#F07C90", 4),
+                 f'<circle cx="{sx(r["start"]):.1f}" cy="{cy:.1f}" r="4" fill="#1A1A19" stroke="#F07C90" stroke-width="1.5"/>',
+                 f'<circle cx="{sx(r["end"]):.1f}" cy="{cy:.1f}" r="3" fill="#F07C90"/>']
     desc = " ".join(f"{r['country']}: {r['start']} ({r['start_low']} to {r['start_high']}) in {FIRST}, "
                     f"{r['end']} ({r['end_low']} to {r['end_high']}) in {LAST}." for r in top)
     svg("plate-2-narrow.svg" if narrow else "plate-2.svg", w, end + 24, f"The {len(top)} largest clear falls, {FIRST} to {LAST}", desc, body)

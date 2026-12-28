@@ -7,7 +7,7 @@ subject: "Solar"
 kind: "Working paper"
 status: "done"
 date: "2026-10-23"
-period: {"label": "Covers", "value": "plants scored July 2024 to December 2025", "short": "2024–2025"}
+period: {"label": "Covers", "value": "Plants scored July 2024 to December 2025", "short": "2024–2025"}
 order: 1
 path: "/research/solar-two-sites/"
 see: ["solar-yield-forecast"]
@@ -90,19 +90,13 @@ The worst tenth of days carries a quarter of all absolute error at both plants. 
 
 I read those days one at a time in [Where the forecast failed](/writing/where-the-forecast-failed/).
 
-## What this adds up to
+## What I would do with this
 
-A physical model with two fitted numbers gets most of the skill. Boosted trees add a little at Arbuckle (+0.25 against +0.19) and nothing I could measure at Kersey. The rest of the error is mostly in how weather becomes power at one plant, and in the plants themselves.
+Score a forecast against smart persistence and a calibrated physical model before trusting it. Here the physical model, with two fitted numbers, got most of the skill. The trees added a little at Arbuckle (+0.25 against +0.19) and nothing I could measure at Kersey.
 
-**What stands out**
+Check the plant data before blaming the weather. Many of the worst days were plant problems, and leaving out the days flagged as plant anomalies raises skill to +0.29 and +0.25. Better weather would help Kersey (+0.22 to +0.29) and hardly Arbuckle (+0.25 to +0.26).
 
-- Boosted trees beat smart persistence by about a quarter at both plants: +0.25 and +0.22.
-- Better weather would help Kersey (+0.22 to +0.29) and hardly Arbuckle (+0.25 to +0.26).
-- A model trained at the other plant keeps less than half its gain at Arbuckle.
-- The nominal 80% intervals held 59% and 65% of hours, so they are too narrow.
-- Many of the worst days were plant problems. Leaving out the days flagged as plant anomalies raises skill to +0.29 and +0.25.
-
-If I were using this, I would score forecasts against smart persistence and a calibrated physical model, check the plant data before blaming the weather, and recalibrate the intervals.
+Recalibrate the intervals. The nominal 80% ones held 59% and 65% of hours, so they are too narrow.
 
 ## Limitations
 

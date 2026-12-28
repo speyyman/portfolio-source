@@ -6,7 +6,7 @@ subject: "Conflict and rights"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "decisions from 2019 to 2025", "short": "2019–2025"}
+period: {"label": "Covers", "value": "Decisions from 2019 to 2025", "short": "2019–2025"}
 downloaded: "2026-12-14"
 code: ["asylum-decisions"]
 order: 5
@@ -24,7 +24,7 @@ Two people can flee the same country and ask for protection for the same kind of
 <figure class="plate" id="figure-1">
 <p class="plate-label"><span>Protection rate at first decision in 2025</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/asylum-decisions/latest-narrow.svg" width="320" height="480" /><img src="/work/asylum-decisions/latest.svg" alt="Bars of the share of first decisions granting protection in 2025, by host country, for people from Afghanistan and from Sudan. Afghan rates run from 38.3 percent in the United Kingdom to 100 percent in Pakistan. Sudanese rates run from 55.8 percent in France to 99.7 percent in Egypt." width="560" height="480" /></picture></div>
-<figcaption>Gold is refugee status. Green is another kind of protection. Countries with at least 1,000 decisions.</figcaption>
+<figcaption>Gold is refugee status. Blue is another kind of protection. Countries with at least 1,000 decisions.</figcaption>
 <p class="source">Source: UNHCR Refugee Population Statistics Database. Licence: CC BY 4.0. Code: analysis/asylum-decisions/.</p>
 </figure>
 
@@ -49,17 +49,13 @@ The government changed in August 2021. After that, rates rose in most of these p
 
 Germany and the United Kingdom both fell after a peak. Germany went from 99.5% in 2022 to 93.0% in 2024 and 65.8% in 2025. The United Kingdom went from 99.1% in 2023 to 59.0% in 2024 and 38.3% in 2025. The United Kingdom's fall was larger. From 2022 France stayed between 67.7% and 70.6%. Belgium stayed low, at 44.1% in 2025.
 
-## What this adds up to
+## How wide the gap is
 
-At first instance in 2025, the share of Afghans granted protection ranged from 38.3% in the United Kingdom to 100% in Pakistan, among countries that decided at least 1,000 cases. For Sudanese it ranged from 55.8% in France to 99.7% in Egypt. The rates say where decisions differ. They don't say why.
+In 2025 the United Kingdom protected 38.3% of the Afghans it decided on, and Pakistan 100%. For Sudanese the range ran from 55.8% in France to 99.7% in Egypt. Germany and the United Kingdom both used to be near the top for Afghans. Germany went from 99.5% to 65.8%, and the United Kingdom from 99.1% to 38.3%.
 
-**What stands out**
+The kind of protection differs as well. Switzerland protected 94.8% of Afghans and gave refugee status to 57.1%.
 
-- Where a claim is decided goes with very different first-instance outcomes.
-- Two large deciders fell after a peak. Germany went from 99.5% to 65.8% and the United Kingdom from 99.1% to 38.3%.
-- The form of protection differs. Switzerland protected 94.8% of Afghans and gave refugee status to 57.1%.
-
-These are first decisions, so appeals can change the picture. Germany's 29,163 Afghans recognised at another level in 2025 show by how much. Caseloads also differ between countries, so a gap in rates doesn't mean the same person would get a different answer.
+The records show where decisions differ and leave out why. Caseloads vary between countries, so a gap in rates doesn't mean the same person would get a different answer. Appeals can also change the picture. Germany recognised 29,163 Afghans at another level in 2025.
 
 ## Method notes
 

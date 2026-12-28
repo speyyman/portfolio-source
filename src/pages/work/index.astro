@@ -1,11 +1,8 @@
 ---
-import Art from '../../components/Art.astro'
 import Layout from '../../layouts/Layout.astro'
 import { getShelves } from '../../data/catalog'
 
-// Six to a row on a wide screen, and each category spans as many as it holds: four and two, six, three and three.
-const row = ['software', 'desk-reviews', 'research', 'films', 'essays']
-const shelves = (await getShelves()).filter((s) => s.items.length > 0).sort((a, b) => row.indexOf(a.id) - row.indexOf(b.id))
+const shelves = (await getShelves()).filter((s) => s.items.length > 0)
 ---
 
 <Layout title="Work" description="Software, research, desk reviews, films and essays, all on one page.">
@@ -13,16 +10,9 @@ const shelves = (await getShelves()).filter((s) => s.items.length > 0).sort((a, 
   <div class="everything">
     {
       shelves.map((s) => (
-        <section style={`--n:${Math.min(6, s.items.length)}`} aria-labelledby={`${s.id}-h`}>
+        <section aria-labelledby={`${s.id}-h`}>
           <h2 id={`${s.id}-h`}><a href={`/${s.id}/`}>{s.title}</a></h2>
-          <ul>
-            {s.items.map((i) => (
-              <li>
-                <a href={i.href}>{i.art && <Art art={i.art} quiet />}<span>{i.title}</span></a>
-                {i.art && <p class="cap">{i.art.cap}</p>}
-              </li>
-            ))}
-          </ul>
+          <ul>{s.items.map((i) => <li><a href={i.href}>{i.title}</a><p>{i.blurb}</p></li>)}</ul>
         </section>
       ))
     }

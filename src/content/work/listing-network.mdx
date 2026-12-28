@@ -20,9 +20,9 @@ facts: [{"k":"Test","v":"Strict time split, later UK and EU listings as labels"}
 
 import NetworkFigure from '../../components/NetworkFigure.tsx'
 
-The US sanctions list links many organisations to each other. I wanted to know whether those links tell you anything about what the UK and the EU list next. So I built a graph of the listed organisations and tested it on past dates. At each date I ranked the US-listed companies the UK and EU had not listed yet. Then I counted how many of them the UK or EU listed in the following six months.
+The US sanctions list links many organisations to each other. Do those links tell you anything about what the UK and the EU list next? I built a graph of the listed organisations and tested it on past dates. At each date I ranked the US-listed companies the UK and EU had not listed yet. Then I counted how many of them the UK or EU listed in the following six months.
 
-The graph model did not beat the best simple rule in any pair. The US to EU pair has too few later listings for a verdict. The US to UK pair and the combined UK or EU pair both came out as "did not beat". The model did not beat the baseline, which is the best simple rule for the pair. So this graph signal is not shown to predict later listings. What I can offer is a test that was set up in advance, and a small tool that prints its own backtest before it prints a ranking.
+The graph model did not beat the best simple rule in any pair. The US to EU pair has too few later listings for a verdict. The US to UK pair and the combined UK or EU pair both came out as "did not beat". What I can offer is a test that was set up in advance, and a small tool that prints its own backtest before it prints a ranking.
 
 ## Scope
 
@@ -91,7 +91,7 @@ I fitted and chose everything on five development cutoffs, from 1 January 2023 t
 <figure class="plate" id="figure-2">
 <p class="plate-label"><span>Candidates and later listings at each date</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/candidates-narrow.svg" width="320" /><img src="/work/listing-network/candidates.svg" alt="For each pair, bars of candidates at seven cutoffs, with the later-listed part marked. At 1 January 2025 the US to UK pair has 51 later listings and the UK or EU pair has 70. Most other cutoffs have between 3 and 24." width="600" /></picture></div>
-<figcaption>Grey bars are development cutoffs and gold bars are final. The darker part is the companies listed within six months.</figcaption>
+<figcaption>Grey bars are development cutoffs and gold bars are final. The red part is the companies listed within six months.</figcaption>
 <p class="source">Source: the US, UK and EU lists.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> Code: analysis/listing-network/.</p>
 </figure>
 
@@ -127,7 +127,7 @@ The top 20 is a short list, so I also looked at longer ones.
 <figure class="plate" id="figure-4">
 <p class="plate-label"><span>Precision as the list gets longer</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/listing-network/curve-narrow.svg" width="320" /><img src="/work/listing-network/curve.svg" alt="For each pair, precision in the top k from 10 to 300 for the model and the best simple rule, with chance as a line. The lines cross several times and stay close to chance." width="600" /></picture></div>
-<figcaption>Gold is the graph model and green is the best simple rule. Grey is chance. The k axis is on a log scale.</figcaption>
+<figcaption>Gold is the graph model and blue is the best simple rule. Grey is chance. The k axis is on a log scale.</figcaption>
 <p class="source">Source: the US, UK and EU lists.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup><sup><a href="#s3">3</a></sup> Code: analysis/listing-network/.</p>
 </figure>
 
@@ -194,10 +194,12 @@ Only the US to UK and US to EU directions work. The graph file holds US-listed o
 
 The figure below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Click a dot to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
 
+<noscript>
 <figure class="plate plain" id="network-poster">
 <div class="plate-area"><img src="/work/listing-network/network-poster.svg" alt="Network of the top 25 candidates at 1 July 2025 for US to EU, 0 later-listed, 4 seeds shown." width="600" height="430" /></div>
-<figcaption>Static view for the first final cutoff, in case scripts are off.</figcaption>
+<figcaption>The top 25 on 1 July 2025.</figcaption>
 </figure>
+</noscript>
 
 <NetworkFigure client:visible src="/work/listing-network/network.json" n={6} alt="Links around the selected organisation in the top 25 of the ranked list." caption="Each dot is an organisation on the US list. Lines are links the list states, shared addresses and parent companies. Pick a date to see the top 25 at that date. Click a dot to see why it scored as it did." />
 
@@ -207,19 +209,13 @@ A high score means a company looks connected to the list in the ways I measured.
 
 The test is small, with 18, 28 and 43 later listings in the final windows, so one extra hit moves the top 20 by 0.025. The US list also doesn't date its links, which my rule limits but can't measure. Matching by tax number misses companies that have none, though a looser label gave the same verdicts.
 
-## What this adds up to
+## A null result, and what to keep
 
-The graph signal I tested is not shown to predict later UK or EU listings. The simple rules did as well or better, and the graph features pulled the score down slightly. What is worth keeping is the setup.
+The graph model did not beat the baseline, which is the best simple rule, in any pair. For the UK or EU pair the difference in the top 20 was 0.025, with an interval of -0.050 to 0.075. A looser label gives the same verdicts. The test is too small to rule a small effect out. With 18, 28 and 43 later listings, the intervals run from zero to about 0.075 or more.
 
-**What stands out**
+The setup is the part worth keeping. I fixed the protocol and the success rule first, which made a null result easy to report. The Neo4j and standard-library paths also agree, with 0 differences in the feature tables at seven cutoffs.
 
-- The graph model did not beat the best simple rule in any pair. The UK or EU difference in the top 20 was 0.025, with an interval of -0.050 to 0.075.
-- The test is too small to rule a small effect out. With 18, 28 and 43 later listings, the intervals run from zero to about 0.075 or more.
-- A looser label gives the same verdicts.
-- The Neo4j and standard-library paths give the same feature tables, with 0 differences at seven cutoffs.
-- Fixing the protocol and the success rule first made a null result easy to report.
-
-**What I would do next**
+### What I would do next
 
 - Rerun the test each time the UK or EU adds a package. The tool does it in under a minute.
 - Use dated archive copies of the US list to measure the link leak.

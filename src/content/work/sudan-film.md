@@ -16,7 +16,7 @@ stats: [{"k": "still displaced inside Sudan, November 2026", "v": "8.7 million"}
 facts: [{"k": "Made with", "v": "Remotion, Python and open map data"}, {"k": "Format", "v": "1080p at 60 frames a second, shown here at 720p"}]
 ---
 
-I wanted to see the war in Sudan on a map, from the first day to now: where the fighting went, where people went, and who paid for what. So I built this film. Every map is drawn from open data, and the soundtrack is made in code.
+This film follows the war in Sudan on a map, from the first day to now: where the fighting went, where people went, and who paid for what. Every map is drawn from open data, and the soundtrack is made in code.
 
 It has no voice. Read the captions, or open the text under each chapter. The chapters run in order, but each one also stands alone.
 

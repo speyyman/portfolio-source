@@ -18,7 +18,7 @@ video: true
 tags: ["Simulation","Film","Essay"]
 ---
 
-Sound, made visible is a simulation, a short film and an essay about Chladni figures, the patterns sand makes on a metal plate when it vibrates. The plate is simulated: a 24 cm square of 1 mm steel and then a disc, shaken at one frequency at a time, with 14,000 grains of sand that settle where the plate stays still.
+Sand on a vibrating metal plate gathers into patterns called Chladni figures. I made a simulation, a short film and an essay about them. The plate is simulated: a 24 cm square of 1 mm steel and then a disc, shaken at one frequency at a time, with 14,000 grains of sand that settle where the plate stays still.
 
 I wanted the figures to come from the physics. Most pictures of them use a shortcut formula. The square plate with free edges has no exact formula, so my code solves it with the Ritz method in your browser. Its first six frequency parameters agree with Narita’s 2022 tables to five significant figures. The disc uses its exact solution, checked against Leissa’s tables.
 

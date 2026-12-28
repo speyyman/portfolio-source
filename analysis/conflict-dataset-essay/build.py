@@ -14,7 +14,7 @@ SUDAN, OUT = HERE.parent / "sudan-conflict" / "out", HERE / "out"
 PUBLIC = HERE.parents[1] / "public" / "work" / "conflict-dataset-essay"
 
 UNIT, PER_ROW, SIZE, GAP = 100, 10, 10, 3
-TEXT, TEXT2, RECORD = "#ECEEEC", "#C0C5C4", "#C9A362"
+TEXT, TEXT2, RECORD = "#ECEEEC", "#C0C5C4", "#F5B52E"
 
 
 def rect(x, y, w, fill="none", stroke=None):
@@ -52,7 +52,7 @@ def main():
     desc = f"Of {total} events, {rows[0][1]} ({rows[0][2]}%) are coarsely placed and {rows[1][1]} ({rows[1][2]}%) are coarsely dated."
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" width="520" height="190" role="img" '
-        f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+        f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
         f"<title>Sudan events since 15 April 2023, by precision</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n"
     )
     # The same plate laid out 320 wide for phones, so its text is not scaled down.

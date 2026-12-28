@@ -5,7 +5,7 @@ group: "Desk reviews"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "listings from 24 February 2022 to 14 December 2026", "short": "2022–2026"}
+period: {"label": "Covers", "value": "Listings from 24 February 2022 to 14 December 2026", "short": "2022–2026"}
 downloaded: "2026-12-14"
 code: ["sanctions-lag", "name-matching", "name-matching-threshold", "ownership-control", "sanctions-years", "sanctions-list"]
 order: 2
@@ -111,19 +111,15 @@ With the legal name alone, 54 matched exactly, 1 was held for review and 122 wer
 
 With the other names on each record, including transliterations, 161 matched exactly, 1 was held for review and 15 were still missed. That adds up to all 177. So a screen should use every name a register has. This test is also kinder than real life, because a list often copies its spelling from registers.
 
-## What this adds up to
+## How I would screen a company
 
-The US usually lists Russian companies first. The UK and EU list fewer of them, and later. Matching by name, especially across alphabets, misses many that a tax number or the list's own spelling would catch.
+Start with tax numbers and other identifiers. Then search every name the register holds, including the Cyrillic names on the lists. With only legal names, 54 of 177 listed companies were found exactly (31%). With every register name it was 161 (91%).
 
-**What stands out**
+Go easy on loose spelling matches. All four rules took Cyrillic names from 32.8% to 57% found, but loosening further to 70% similarity brought 97 wrong entries for every 100 right ones.
 
-- The overlap is small. 29 of 3,409 organisations are on all three lists, and 2,801 are on the US list only. That is a minimum, since the UK gives tax numbers for 352 and the EU for 300, against the US's 3,085.
-- When the EU came after the US, the median wait was 525 days. When the UK came after the US, it was 180 days.
-- Most current US entries are recent. 62% were first published in 2022 or later, and 78% of organisations carry an ID number.
-- Cyrillic names found their own Latin entry 32.8% of the time by spelling alone and 57% with all four rules. Loosening to 70% similarity brought 97 wrong entries for every 100 right ones.
-- With only legal names, 54 of 177 listed companies were found exactly (31%). With every register name, 161 were (91%).
+Check all three lists, and check again later. Only 29 of 3,409 organisations are on all three, and 2,801 are on the US list alone. That overlap is a minimum, since the UK gives tax numbers for 352 and the EU for 300, against 3,085 in the US. When the EU followed the US, the median wait was 525 days. For the UK it was 180.
 
-In practice I would screen on tax numbers and other identifiers first, then search every name a register holds, including the lists' own Cyrillic names. The waits above cover companies that did get listed later, and real screening is harder than these tests, which start from names known to be listed.
+Those waits cover companies that did get listed later. Real screening is also harder than these tests, which start from names known to be listed.
 
 ## Method notes
 

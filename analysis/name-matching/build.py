@@ -36,7 +36,7 @@ STEPS = ["Spell it out letter by letter", "Also drop Russian legal forms", "Also
 CLOSE = 0.85  # difflib ratio on the sorted words
 OVERLAP = 0.8  # shared words
 
-TEXT, TEXT2, RULE_STRONG, RECORD, IMAGE = "#ECEEEC", "#C0C5C4", "#4E5354", "#C9A362", "#BD8D91"
+TEXT, TEXT2, RULE_STRONG, RECORD, IMAGE = "#ECEEEC", "#C0C5C4", "#4E5354", "#F5B52E", "#F07C90"
 
 
 def is_cyrillic(s):
@@ -97,7 +97,7 @@ def plate(name, w, rows):
     desc = " ".join(f"{r['step']}: {r['found_percent']} percent found, {r['other']} names also matched another entry." for r in rows)
     h = y - 16
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-         f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+         f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
          f"<title>Cyrillic names that found their Latin spelling</title>\n<desc>{escape(desc)}</desc>\n"
          + "\n".join(body) + "\n</svg>\n")
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")

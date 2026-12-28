@@ -1,5 +1,4 @@
 ---
-import Art from '../components/Art.astro'
 import Layout from '../layouts/Layout.astro'
 import { getShelves } from '../data/catalog'
 
@@ -25,13 +24,9 @@ const subjects = [...new Set(shelf.items.map((i) => i.subject))].map((title) => 
           <ul>
             {s.items.map((i) => (
               <li>
-                <a class="row-art" href={i.href} tabindex="-1" aria-hidden="true">{i.art && <Art art={i.art} quiet />}</a>
-                <div>
-                  <h3><a href={i.href}>{i.title}</a></h3>
-                  <p>{i.blurb}</p>
-                  {i.kind && <p class="kind">{i.kind}</p>}
-                </div>
-                {i.art && <p class="cap">{i.art.caption}</p>}
+                <h3><a href={i.href}>{i.title}</a></h3>
+                <p>{i.blurb}</p>
+                {i.kind && <p class="kind">{i.kind}</p>}
               </li>
             ))}
           </ul>

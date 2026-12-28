@@ -2,7 +2,6 @@
 // The 1200x630 share images. These pages exist only when the build runs with OG=1, so
 // tools/og.mjs can photograph them. They never reach the published site.
 import '@fontsource-variable/host-grotesk/wght.css'
-import { art } from '../../data/art'
 import { getEntries } from '../../data/order'
 import { site } from '../../site'
 
@@ -12,7 +11,6 @@ export async function getStaticPaths() {
 }
 
 const { item } = Astro.props
-const figure = item && art[item.slug]
 const title = item ? item.entry.data.title : site.name
 ---
 
@@ -21,7 +19,7 @@ const title = item ? item.entry.data.title : site.name
   <head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Share card</title></head>
   <body>
     <div class="card">
-      {item ? figure && <img class="art" src={`/art/${figure.art}-light.webp`} alt="" /> : <img class="sand" src="/art/hero-light.webp" alt="" />}
+      <img class:list={['sand', { small: item }]} src="/art/5082-light.webp" alt="" />
       <p class:list={['title', { long: title.length > 30, name: !item }]}>{title}</p>
       {!item && <p class="line">{site.line}</p>}
       {item && <p class="by">{site.name}</p>}
@@ -38,6 +36,6 @@ const title = item ? item.entry.data.title : site.name
   .title.name { width: 440px; font-size: 96px; }
   .by, .line { position: absolute; left: 64px; bottom: 56px; font-size: 30px; line-height: 1.35; }
   .line { width: 440px; }
-  .art { position: absolute; right: 64px; top: 115px; width: 400px; height: 400px; }
   .sand { position: absolute; left: 560px; top: -120px; width: 870px; height: 870px; }
+  .sand.small { left: 736px; top: 115px; width: 400px; height: 400px; }
 </style>

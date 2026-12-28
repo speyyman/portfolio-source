@@ -15,8 +15,8 @@ PUBLIC = HERE.parents[1] / "public" / "work" / "displacement"
 UNIT = 50_000  # people per figure in plate 2
 TOP = 8
 # (field, label, colour)
-PARTS = [("idps", "Internally displaced", "#C9A362"), ("refugees", "Refugees", "#94B3A2"),
-         ("asylum_seekers", "Asylum-seekers", "#BD8D91"), ("oip", "Others in need of protection", "#C0C5C4")]
+PARTS = [("idps", "Internally displaced", "#F5B52E"), ("refugees", "Refugees", "#7FB2E5"),
+         ("asylum_seekers", "Asylum-seekers", "#F07C90"), ("oip", "Others in need of protection", "#C0C5C4")]
 TEXT, TEXT2, RULE = "#ECEEEC", "#C0C5C4", "#2F3334"
 NAMES = {"United Kingdom of Great Britain and Northern Ireland": "United Kingdom"}
 
@@ -67,7 +67,7 @@ def write_json(name, obj):
 
 def svg(name, w, h, title, desc, body):
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-         f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+         f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
          f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n")
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")
 
@@ -128,7 +128,7 @@ def person(x, y, share, colour, i):
 
 
 def plate_hosts(rows, year, narrow=False):
-    w, per_row, colour = (320, 20, "#C9A362") if narrow else (520, 30, "#C9A362")
+    w, per_row, colour = (320, 20, "#F5B52E") if narrow else (520, 30, "#F5B52E")
     body = [person(0, 3, 1, colour, 0), text(18, 16, f"= {UNIT:,} refugees and asylum-seekers")]
     y = 48
     for i, r in enumerate(rows, 1):

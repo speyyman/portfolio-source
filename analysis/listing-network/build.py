@@ -873,7 +873,7 @@ def plate_curve(final, narrow):
                 body.append(k.text(sx(kk), base + 12, str(kk), anchor="end" if kk == ks_[-1] else "middle", size=10))
         desc.append(f"{LABELS[pair]}: " + ", ".join(f"top {kk} model {fp['curve']['values']['model'][str(kk)]:.3f}, {best} {fp['curve']['values'][best][str(kk)]:.3f}" for kk in ks_) + f", chance {rnd:.3f}.")
         y += 124
-    body += notes(["Gold: model. Green: best simple rule for the pair.", "Grey: chance. The k axis is on a log scale."], y)
+    body += notes(["Gold: model. Blue: best simple rule for the pair.", "Grey: chance. The k axis is on a log scale."], y)
     k.svg(HERE, "curve-narrow.svg" if narrow else "curve.svg", w, y + 34, "Precision as the list gets longer, final windows", " ".join(desc), body, PAGE)
 
 
@@ -893,8 +893,8 @@ def plate_coefs(s, narrow):
                  k.dot(sx(r["value"]), y + 7, 3.5, colour)]
         desc.append(f"{label_of(r['feature'])}: {r['value']:.3f} ({r['lo']:.3f} to {r['hi']:.3f}).")
         y += 20
-    body += notes(["Gold: US-list attributes. Green: graph features.", "Bars: 95% interval of refits."] if narrow else
-                  ["Gold: US-list attributes. Green: graph features. Bars: 95% interval of refits."], y + 12)
+    body += notes(["Gold: US-list attributes. Blue: graph features.", "Bars: 95% interval of refits."] if narrow else
+                  ["Gold: US-list attributes. Blue: graph features. Bars: 95% interval of refits."], y + 12)
     k.svg(HERE, "coefs-narrow.svg" if narrow else "coefs.svg", w, y + (46 if narrow else 32), "Standardised coefficients of the headline model", " ".join(desc), body, PAGE)
 
 
@@ -921,7 +921,7 @@ def poster(net, final):
             body.append(k.dot(x, y, r, k.RECORD))
             if n["rank"] <= 10:
                 body.append(k.text(x, y - r - 5, str(n["rank"]), k.TEXT, "middle", 10))
-    body += notes(["Gold dot: candidate, with rank on the first ten. Red ring: listed by the EU within six months.", "Green square: already on the EU list at that date."], h - 22)
+    body += notes(["Gold dot: candidate, with rank on the first ten. Red ring: listed by the EU within six months.", "Blue square: already on the EU list at that date."], h - 22)
     cands = [n for n in view["nodes"] if n["kind"] == "candidate"]
     desc = "Network of the top 25 candidates at 2025-07-01 for US to EU, %d later-listed, %d seeds shown." % (
         sum(1 for n in cands if n["later"]), sum(1 for n in view["nodes"] if n["kind"] == "seed"))

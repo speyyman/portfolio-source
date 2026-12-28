@@ -16,7 +16,7 @@ import plate_theme
 SITE = Path(__file__).resolve().parents[1]
 UA = "portfolio-research/1.0 (research use)"
 TEXT, TEXT2, RULE, RULE_STRONG, BAND = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354", "#232627"
-RECORD, METHOD, IMAGE, NEUTRAL = "#C9A362", "#94B3A2", "#BD8D91", "#7B766B"
+RECORD, METHOD, IMAGE, NEUTRAL = "#F5B52E", "#7FB2E5", "#F07C90", "#7F8789"
 
 
 # ---- download
@@ -75,7 +75,7 @@ def dot(x, y, r, fill):
 def svg(here, name, w, h, title, desc, body, page=None):
     """Write out/name, themed for light and dark, and copy it to public/work/<page>/."""
     s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h:.0f}" width="{w}" height="{h:.0f}" role="img" '
-         f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+         f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
          f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n")
     (here / "out").mkdir(exist_ok=True)
     (here / "out" / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")

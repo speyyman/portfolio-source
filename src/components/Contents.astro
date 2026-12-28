@@ -17,7 +17,8 @@ const show = top.length >= 5 && body.split(/\s+/).length > 900
 {
   show && (
     <nav class="contents" aria-label="On this page">
-      <p>On this page</p>
+      <details>
+      <summary>On this page</summary>
       <ul>
         {top.map((h) => (
           <li class:list={{ sub: h.depth > depth }}>
@@ -25,6 +26,7 @@ const show = top.length >= 5 && body.split(/\s+/).length > 900
           </li>
         ))}
       </ul>
+      </details>
     </nav>
   )
 }

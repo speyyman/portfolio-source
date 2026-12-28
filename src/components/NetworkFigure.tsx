@@ -42,6 +42,9 @@ export const FIXED_NOTE = 'A ranking for review. It is not a finding about any o
 const fmt = (v: number | null | undefined) => (v == null ? '–' : Number.isInteger(v) ? String(v) : v.toFixed(3))
 const short = (id: string) => (id.length > 10 ? `${id.slice(0, 4)}…${id.slice(-4)}` : id)
 
+/** A view opens on its highest-ranked organisation that has links to show. */
+const opening = (v: View) => Math.max(0, v.rows.findIndex((r) => v.edges.some((e) => e.a === r.id || e.b === r.id)))
+
 function twoHops(sel: string, edges: Edge[]) {
   const adj = new Map<string, Set<string>>()
   for (const e of edges) {
@@ -64,12 +67,12 @@ const CSS = `
 .nf { font-family: var(--sans); color: var(--text); }
 .nf-note { margin: 0 0 12px; font: 600 var(--t-sm) / 1.5 var(--sans); }
 .nf-controls { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 12px; }
-.nf-controls label { display: flex; flex-direction: column; gap: 2px; font: var(--t-xs) / 1.4 var(--mono); color: var(--text-3); }
+.nf-controls label { display: flex; flex-direction: column; gap: 2px; font: var(--t-xs) / 1.4 var(--sans); color: var(--text-3); }
 .nf-controls select { font: var(--t-sm) / 1.4 var(--sans); color: var(--text); background: var(--surface-0); border: 1px solid var(--rule-strong); padding: 6px 8px; min-height: 36px; }
 .nf-grid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 720px) { .nf-grid { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); } }
 .nf-list { max-height: 22rem; overflow: auto; border: 1px solid var(--rule); background: var(--surface-0); }
-.nf-table { width: 100%; border-collapse: collapse; font: var(--t-xs) / 1.4 var(--mono); }
+.nf-table { width: 100%; border-collapse: collapse; font: var(--t-xs) / 1.4 var(--sans); }
 .nf-table th { position: sticky; top: 0; background: var(--surface-2); text-align: left; font-weight: 600; padding: 6px 8px; }
 .nf-table td { padding: 6px 8px; border-top: 1px solid var(--rule); white-space: nowrap; }
 .nf-table tr[tabindex] { cursor: pointer; }
@@ -77,7 +80,7 @@ const CSS = `
 .nf-table tr:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
 .nf-side { min-width: 0; }
 .nf-svg { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; background: var(--surface-0); border: 1px solid var(--rule); }
-.nf-svg text { font: 3px var(--mono); fill: var(--text-2); }
+.nf-svg text { font: 3px var(--sans); fill: var(--text-2); }
 .nf-edge { stroke: var(--rule-strong); stroke-width: 0.35; }
 .nf-edge.link { stroke: var(--text-3); }
 .nf-node { fill: var(--surface-2); stroke: var(--text-2); stroke-width: 0.5; }
@@ -85,8 +88,8 @@ const CSS = `
 .nf-node.seed { fill: var(--text-3); }
 .nf-node.sel { stroke: var(--focus); stroke-width: 1.2; }
 .nf-ring { fill: none; stroke: var(--focus); stroke-width: 0.5; }
-.nf-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; padding: 0; list-style: none; font: var(--t-xs) / 1.4 var(--mono); color: var(--text-3); }
-.nf-facts { margin: 8px 0 0; font: var(--t-xs) / 1.5 var(--mono); }
+.nf-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; padding: 0; list-style: none; font: var(--t-xs) / 1.4 var(--sans); color: var(--text-3); }
+.nf-facts { margin: 8px 0 0; font: var(--t-xs) / 1.5 var(--sans); }
 .nf-facts div { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--rule); padding: 3px 0; }
 .nf-facts dt { color: var(--text-3); overflow-wrap: anywhere; }
 .nf-facts dd { margin: 0; text-align: right; white-space: nowrap; }
@@ -111,7 +114,9 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
         const prepared = prepare(d)
         const first = prepared.views[0]!.pair
         const latest = prepared.views.filter((v) => v.pair === first).map((v) => v.cutoff).sort().pop()
-        setVi(Math.max(0, prepared.views.findIndex((v) => v.pair === first && v.cutoff === latest && v.method === 'model')))
+        const at = Math.max(0, prepared.views.findIndex((v) => v.pair === first && v.cutoff === latest && v.method === 'model'))
+        setVi(at)
+        setSel(opening(prepared.views[at]!))
         setData(prepared)
       })
       .catch(() => live && setFailed(true))
@@ -132,7 +137,7 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
     if (i < 0) i = data!.views.findIndex((v) => v.pair === pair)
     if (i >= 0) {
       setVi(i)
-      setSel(0)
+      setSel(opening(data!.views[i]!))
     }
   }
 
@@ -149,8 +154,16 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
     if (!view || !row) return null
     const byId = new Map(view.nodes.map((nd) => [nd.id, nd]))
     const keep = twoHops(row.id, view.edges)
+    // Bring the part shown to the middle, and closer when it is small.
+    const shown = view.nodes.filter((nd) => keep.has(nd.id))
+    const [xs, ys] = [shown.map((nd) => nd.x), shown.map((nd) => nd.y)]
+    const [mx, my] = [xs, ys].map((v) => (Math.min(...v) + Math.max(...v)) / 2) as [number, number]
+    const span = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys))
+    const zoom = Math.min(4, 0.76 / Math.max(span, 0.01))
+    const at = (nd: { x: number; y: number }) => ({ x: (nd.x - mx) * zoom * 100 + 50, y: (nd.y - my) * zoom * 100 + 51 })
     return {
-      nodes: view.nodes.filter((nd) => keep.has(nd.id)),
+      at,
+      nodes: shown,
       edges: view.edges.filter((e) => keep.has(e.a) && keep.has(e.b) && byId.has(e.a) && byId.has(e.b)),
       byId,
       later: new Set(view.rows.filter((r) => r.later).map((r) => r.id)),
@@ -231,11 +244,11 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                     {scene.edges.map((e, i) => {
                       const a = scene.byId.get(e.a)!
                       const b = scene.byId.get(e.b)!
-                      return <line key={i} className={`nf-edge ${e.kind ?? ''}`} x1={a.x * 100} y1={a.y * 100} x2={b.x * 100} y2={b.y * 100} />
+                      const [p, q] = [scene.at(a), scene.at(b)]
+                      return <line key={i} className={`nf-edge ${e.kind ?? ''}`} x1={p.x} y1={p.y} x2={q.x} y2={q.y} />
                     })}
                     {scene.nodes.map((nd) => {
-                      const x = nd.x * 100
-                      const y = nd.y * 100
+                      const { x, y } = scene.at(nd)
                       const isSel = nd.id === row.id
                       const later = nd.later ?? scene.later.has(nd.id)
                       const kind = nd.kind ?? 'other'

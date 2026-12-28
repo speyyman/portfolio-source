@@ -25,7 +25,7 @@ RELEASES = {  # uuid in the DOJ API -> short id
 AMOUNT = re.compile(r"\$[\d,]*\d(?:\.\d+)?(?: (?:million|billion))?")
 
 TEXT, TEXT2, RULE, RULE_STRONG = "#ECEEEC", "#C0C5C4", "#2F3334", "#4E5354"
-RECORD, METHOD = "#C9A362", "#94B3A2"
+RECORD, METHOD = "#F5B52E", "#7FB2E5"
 
 
 def load(name):
@@ -104,7 +104,7 @@ def filings():
 def svg(name, w, h, title, desc, body):
     s = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-        f'font-family="IBM Plex Mono, monospace" font-size="13" fill="{TEXT2}">\n'
+        f'font-family="Host Grotesk, system-ui, sans-serif" font-size="13" fill="{TEXT2}">\n'
         f"<title>{escape(title)}</title>\n<desc>{escape(desc)}</desc>\n" + "\n".join(body) + "\n</svg>\n"
     )
     (OUT / name).write_text(plate_theme.apply(s), encoding="utf-8", newline="\n")
@@ -140,7 +140,7 @@ def plate_results(rows, narrow=False):
         x = left + i * slot
         for j, (key, colour) in enumerate((("net_sales", RECORD), ("net_income", METHOD))):
             v = r[key]["bn"]
-            body.append(rect(x + off + j * step, min(y_of(v), y_of(0)), bar, max(abs(v) * sy, 1), colour))
+            body.append(rect(x + off + j * step, y_of(0) - max(v * sy, 1) if v >= 0 else y_of(0), bar, max(abs(v) * sy, 1), colour))
         year = f"{r['fiscal_year'] % 100:02d}" if narrow else str(r["fiscal_year"])
         body.append(text(x + slot / 2, h - 26 if narrow else h - 8, year, anchor="middle", size=13 if narrow else 12))
     if narrow:
