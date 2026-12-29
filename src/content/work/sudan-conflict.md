@@ -186,7 +186,7 @@ For the whole world, the first count was 176,464 deaths and the final one 245,46
 
 Ukraine had the most deaths in both counts: 83,663 first and 90,345 final, which is 8.0% more.
 
-The change is not one direction. Of the 20 countries with at least 1,000 deaths, 6 moved up by more than 25%: Sudan, Haiti, Tanzania, Mexico, Ethiopia and Russia. Sudan went from 13,657 to 75,174, Haiti from 606 to 2,448 and Tanzania from 204 to 1,009. Mexico went from 4,551 to 7,904. 2 moved down by more than 25%. Nigeria fell from 7,696 to 4,158 and Syria from 6,240 to 3,449.
+The change is not one direction. Of the 20 countries with at least 1,000 deaths, 6 moved up by more than 25%: Sudan, Haiti, Tanzania, Mexico, Ethiopia and Russia. Sudan went from 13,657 to 75,174, Haiti from 606 to 2,448 and Tanzania from 204 to 1,009. Mexico went from 4,551 to 7,904. Two moved down by more than 25%. Nigeria fell from 7,696 to 4,158 and Syria from 6,240 to 3,449.
 
 ### Where the difference comes from
 
@@ -261,9 +261,7 @@ There were 3,761,034 refugees and asylum-seekers from Sudan. Chad hosted 1,334,5
 
 ## Sudan appeal funding
 
-Counting money passed on as well as money given directly, national and local NGOs appear for US$22.9 million of the funding reported to Sudan's 2025 plan. That is 1.4%. The plan asked for $4.16 billion and $1.66 billion was reported, 40% of it.<sup><a href="#s11">11</a></sup>
-
-Each year the UN and its partners publish a plan for Sudan with a price on it. Donors and agencies then report their money to OCHA's Financial Tracking Service. For 2025 the gap between the ask and the reports was $2.5 billion.
+Each year the UN and its partners publish a plan for Sudan with a price on it. Donors and agencies then report their money to OCHA's Financial Tracking Service. The 2025 plan asked for US$4.16 billion and US$1.66 billion was reported, 40% of it.<sup><a href="#s11">11</a></sup> That left a gap of US$2.5 billion. Very little of the money went to Sudanese organisations.
 
 ### Year by year
 

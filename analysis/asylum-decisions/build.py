@@ -71,7 +71,7 @@ def other_levels(rows):
 
 def plate_latest(data, narrow):
     w, label_w = (320, 108) if narrow else (560, 150)
-    left, right, y, row = label_w, w - 44, 46, 26
+    left, right, y, row = label_w, w - 52, 46, 26
     sx = lambda v: left + v / 100 * (right - left)
     body = [k.rect(0, 4, 10, 10, k.RECORD), k.text(16, 14, "refugee status"), k.rect(140 if narrow else 150, 4, 10, 10, k.METHOD),
             k.text(156 if narrow else 166, 14, "other protection")]

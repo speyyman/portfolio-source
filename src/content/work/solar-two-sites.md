@@ -7,7 +7,7 @@ subject: "Solar"
 kind: "Working paper"
 status: "done"
 date: "2026-10-23"
-period: {"label": "Covers", "value": "Plants scored July 2024 to December 2025", "short": "2024–2025"}
+period: {"label": "Covers", "value": "July 2024 to December 2025", "short": "2024–2025"}
 order: 1
 path: "/research/solar-two-sites/"
 see: ["solar-yield-forecast"]
@@ -44,7 +44,7 @@ Errors are root-mean-square errors as fractions of each plant’s AC rating, so 
 
 <figure class="plate" id="figure-1">
 <p class="plate-label"><span>Skill against smart persistence</span></p>
-<div class="plate-area box"><a href="/research/solar-two-sites/skill.svg"><img src="/research/solar-two-sites/skill.svg" alt="Dot-and-whisker chart of skill against smart persistence for seven forecasters at Arbuckle and Kersey. Boosted trees on GFS reach +0.25 and +0.22; persistence is below zero at both sites." width="520" height="211" loading="lazy" /></a></div>
+<div class="plate-area box"><a href="/research/solar-two-sites/skill.svg"><img src="/research/solar-two-sites/skill.svg" alt="Dot-and-whisker chart of skill against smart persistence for seven forecasters at Arbuckle and Kersey. Boosted trees on GFS reach +0.25 and +0.22. Persistence is below zero at both sites." width="520" height="211" loading="lazy" /></a></div>
 <figcaption>Skill against smart persistence, with 95% block-bootstrap intervals. One is perfect, zero is no better than the baseline.</figcaption>
 </figure>
 

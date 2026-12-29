@@ -48,8 +48,9 @@ function draw(x: Float32Array, y: Float32Array, alpha = 1) {
   const dot = Math.max(0.5, (1.55 * box.size) / 1116) * d
   g.fillStyle = dark.matches ? '#eceeec' : '#0f1112'
   g.globalAlpha = alpha
-  // The sand stays on its side of the page.
-  const edge = picture.getBoundingClientRect().left * d
+  // The sand stays in its own part of the page, never over the words.
+  const part = picture.getBoundingClientRect()
+  const [x0, y0, x1, y1] = [part.left * d, part.top * d, part.right * d, part.bottom * d]
   for (let i = 0; i < x.length; i++) {
     const u = x[i]!
     const v = y[i]!
@@ -57,7 +58,7 @@ function draw(x: Float32Array, y: Float32Array, alpha = 1) {
     const s = dot * widths[i]!
     const px = left + u * half - s / 2
     const py = top + v * half - s / 2
-    if (px < edge || py < -s || px > w || py > h) continue
+    if (px < x0 || py < y0 || px + s > x1 || py + s > y1) continue
     g.fillRect(px, py, s, s)
   }
 }

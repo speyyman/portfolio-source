@@ -192,7 +192,7 @@ The backtest comes first and cannot be hidden. Here it says the model did not be
 
 Only the US to UK and US to EU directions work. The graph file holds US-listed organisations and no UK or EU entries or links. So the UK or EU list cannot be ranked, and the combined label has no command. The tool also takes `--explain` with an OFAC ID to show one row in full, and `--format html` for a single file you can open in a browser. It writes IDs and numbers and never a name. The code and a short guide sit in the analysis folder `listing-network`.
 
-The figure below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Click a dot to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
+The figure below uses the same data. It shows the network around the top of the ranked list. It starts with the final cutoff, and you can pick another date and method. Select a dot or a row to see why it scored as it did. The scores for the development cutoffs come from a model that was fitted on them, so those views are not held-out tests.
 
 <noscript>
 <figure class="plate plain" id="network-poster">
@@ -201,7 +201,7 @@ The figure below uses the same data. It shows the network around the top of the 
 </figure>
 </noscript>
 
-<NetworkFigure client:visible src="/work/listing-network/network.json" n={6} alt="Links around the selected organisation in the top 25 of the ranked list." caption="Each dot is an organisation on the US list. Lines are links the list states, shared addresses and parent companies. Pick a date to see the top 25 at that date. Click a dot to see why it scored as it did." />
+<NetworkFigure client:visible src="/work/listing-network/network.json" n={6} alt="Links around the selected organisation in the top 25 of the ranked list." caption="Each dot is an organisation on the US list. Lines are links the list states, shared addresses and parent companies. Pick a date to see the top 25 at that date. Select a dot or a row to see why it scored as it did." />
 
 ## Reading the scores
 

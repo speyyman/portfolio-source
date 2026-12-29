@@ -55,7 +55,7 @@ Those days are easy to find if the data includes each inverter’s output, and K
 
 From March 2025, one of Kersey’s inverters ran at a median power factor of 0.86 while producing, against 1.00 before. Power factor measures how much of the current an inverter sends out does useful work, and operators sometimes lower it on purpose to help hold the grid’s voltage steady. Seen from outside, that is what such a setting looks like. It looked like a culprit, and my first rules treated it as one: a sunny day, low output and a low power factor counted as a reactive-power limit. Two of Kersey’s large misses landed there, one of them 1 April 2025, its fourth-worst forecast.
 
-A second, independent read of the draft took that apart. The power factor at Kersey also falls on cloudy days, when output is low for ordinary reasons, so a low power factor on a low day explains nothing. And 1 April was not clear: the reanalysis had it heavily clouded while the day-ahead forecast had it clear, which makes it a missed-cloud day. The decisive check was the clear days. After the change, on the 34 days the reanalysis called clear, the plant reached a median of 0.93 of a clear-sky day. Before it, on 159 such days, 0.96. A gap that small could be the season alone.
+On a second check, that explanation fell apart. The power factor at Kersey also falls on cloudy days, when output is low for ordinary reasons, so a low power factor on a low day explains nothing. And 1 April was not clear: the reanalysis had it heavily clouded while the day-ahead forecast had it clear, which makes it a missed-cloud day. The decisive check was the clear days. After the change, on the 34 days the reanalysis called clear, the plant reached a median of 0.93 of a clear-sky day. Before it, on 159 such days, 0.96. A gap that small could be the season alone.
 
 So I dropped the rule, and the setting stays in the story only as something I checked. It's an easy mistake with this method. A setting changed on a known date, so it looked like the answer. It needed testing against the other days first.
 
@@ -67,7 +67,7 @@ Soiling, equipment trouble and wildfire smoke would all look like this from wher
 
 <figure class="plate" id="figure-3">
 <p class="plate-label"><span>Error month by month</span></p>
-<div class="plate-area box"><a href="/research/solar-two-sites/monthly.svg"><img src="/research/solar-two-sites/monthly.svg" alt="Monthly error for smart persistence, the calibrated physical model and the boosted trees. Arbuckle’s summers are low for all three; Arbuckle’s error rises again from mid-2025." width="513" height="175" loading="lazy" /></a></div>
+<div class="plate-area box"><a href="/research/solar-two-sites/monthly.svg"><img src="/research/solar-two-sites/monthly.svg" alt="Monthly error for smart persistence, the calibrated physical model and the boosted trees. Arbuckle’s summers are low for all three. Arbuckle’s error rises again from mid-2025." width="513" height="175" loading="lazy" /></a></div>
 <figcaption>Monthly error for the baseline, the calibrated physical model and the boosted trees, all on GFS forecasts.</figcaption>
 </figure>
 

@@ -56,8 +56,8 @@ a, a:visited { color: inherit; text-decoration-color: var(--accent); text-decora
 a:hover { text-decoration-thickness: 4px; }
 a, button, summary { transition: color 160ms, background-color 160ms, border-color 160ms, text-decoration-thickness 160ms; }
 /* Menus and titles: a saffron line is drawn under the words, left to right, and leaves the same way. */
-:is(.site-header nav, .landing nav, .everything, .rows h3, .other-lists, .neighbours, .site-footer) a { background: linear-gradient(var(--accent), var(--accent)) 100% 100% / 0 2px no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
-:is(.site-header nav, .landing nav, .everything, .rows h3, .other-lists, .neighbours, .site-footer) a:hover, .site-header nav a[aria-current] { background-size: 100% 2px; background-position: 0 100%; }
+:is(.site-header nav, .landing nav, .everything, .rows :is(h3, .name), .other-lists, .neighbours, .site-footer) a { background: linear-gradient(var(--accent), var(--accent)) 100% 100% / 0 2px no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
+:is(.site-header nav, .landing nav, .everything, .rows :is(h3, .name), .other-lists, .neighbours, .site-footer) a:hover, .site-header nav a[aria-current] { background-size: 100% 2px; background-position: 0 100%; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 [id] { scroll-margin-top: 96px; }
 img, video, canvas, svg { max-width: 100%; height: auto; }
@@ -68,7 +68,6 @@ button:disabled { color: var(--text-3); cursor: default; }
 .skip:focus { left: 16px; top: 12px; background: var(--surface-2); padding: 4px 12px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .meta { font: 400 var(--t-xs) / 1.4 var(--sans); color: var(--text-3); }
-.cap { margin: 0; font-size: 0.875rem; line-height: 1.4; color: var(--text-3); }
 
 /* Film grain behind everything: one small still tile. The header has its own background, so it draws the same grain
    on it and clips it to itself. */
@@ -89,6 +88,8 @@ html::before, .site-header::after { content: ''; position: fixed; z-index: -1; i
 .site-footer ul { display: flex; flex-wrap: wrap; gap: 4px 24px; list-style: none; margin: 0; padding: 0; }
 .site-footer a { text-decoration: none; }
 .site-footer p { flex-basis: 100%; margin: 0; }
+@media (max-width: 759px) { .site-footer a { display: inline-block; padding: 5px 0; } }
+@media (pointer: coarse) { input[type='range'] { min-height: 32px; } }
 main { min-height: 60vh; counter-reset: plate; }
 
 /* ---- home: one screen, nothing to scroll */
@@ -101,22 +102,23 @@ main { min-height: 60vh; counter-reset: plate; }
 .sand { position: absolute; inset: 0 0 0 max(480px, 100vw - 110vh); }
 .sand img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .landing .made { margin-top: calc(-1 * clamp(4px, 2vh, 14px)); color: var(--text-3); font-size: 1rem; line-height: 1.5; letter-spacing: 0; }
-.pitch { padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-variant-numeric: tabular-nums; cursor: pointer; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.pitch { margin-block: -10px; padding: 0; border: 0; background: none; color: var(--text); font: inherit; font-variant-numeric: tabular-nums; cursor: pointer; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .pitch:disabled { color: inherit; text-decoration: none; cursor: auto; }
 /* The first opening of a visit: loose sand settles into the picture (src/scripts/sand.ts). */
 :is(.settling, .driven) .sand, .away :is(.sand, .loose-sand) { opacity: 0; }
 .landing > .loose-sand { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .loose-sand.done { opacity: 0; transition: opacity 400ms; }
 @media (max-width: 759px), (max-width: 1100px) and (orientation: portrait) {
-  .landing h1 { margin: 0; font-size: 2.75rem; }
-  .landing p { font-size: 1.25rem; margin-bottom: 12px; }
+  /* The sand runs from edge to edge at the top, and the words sit together under it. */
+  .landing { padding-top: 0; padding-bottom: clamp(12px, 2.5vh, 28px); }
+  .landing h1 { margin: 0 0 clamp(10px, 2vh, 20px); font-size: 2.75rem; }
+  .landing p { font-size: 1.25rem; margin-bottom: clamp(8px, 1.6vh, 16px); }
   .landing .made { margin-top: 0; font-size: 0.9375rem; }
   .landing nav { justify-content: space-between; gap: 0 12px; max-width: 480px; }
-  .sand { position: static; flex: 1; min-height: 0; width: auto; margin: 16px 0; }
-  .sand img { object-fit: contain; }
+  .sand { position: static; order: -1; flex: 1; min-height: 0; margin: 0 calc(-1 * var(--pad)) clamp(16px, 3vh, 32px); }
 }
-@media (max-width: 759px) and (orientation: landscape) { :is(.sand, .landing .made) { display: none; } .landing p { margin-top: auto; } }
-@media (max-height: 480px), (max-width: 359px) { .landing .made { display: none; } }
+@media (max-width: 759px) and (orientation: landscape) { :is(.sand, .landing .made) { display: none; } .landing { padding-top: clamp(12px, 5vh, 24px); } .landing p { margin-top: auto; } }
+@media (max-height: 480px) { .landing .made { display: none; } }
 
 /* ---- lists of work */
 .list-head { padding: 56px var(--pad) 64px; }
@@ -136,8 +138,8 @@ main { min-height: 60vh; counter-reset: plate; }
 .rows h2 { margin: 0 0 28px; }
 .rows ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px; }
 .rows li { max-width: 760px; }
-.rows h3 { margin: 0 0 6px; font-size: 1.625rem; }
-.rows h3 a { text-decoration: none; }
+.rows :is(h3, .name) { margin: 0 0 6px; font-size: 1.625rem; }
+.rows :is(h3, .name) a { text-decoration: none; }
 .rows li p { margin: 0; }
 .rows .kind { margin-top: 4px; color: var(--text-3); }
 .other-lists { display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 88px var(--pad) 0; }
@@ -259,7 +261,6 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
 .panel .facts dt { font: var(--t-xs) var(--sans); color: var(--text-3); }
 .panel .facts dd { margin: 0; font-variant-numeric: tabular-nums; }
 
-.plate-pair { display: grid; column-gap: 24px; align-items: start; }
 .unit-row { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 2rem; gap: 12px; align-items: start; padding: 6px 0; animation: fade 200ms both; }
 .unit-label, .unit-count { font: var(--t-xs) / 1.4 var(--sans); color: var(--text-2); }
 .unit-count { text-align: right; font-variant-numeric: tabular-nums; }
@@ -272,7 +273,7 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
 @keyframes fade { from { opacity: 0; } }
 
 @media (min-width: 1100px) {
-  .column .prose > figure, .column .prose > .plate-pair, .column > #film, .column .prose > astro-island > figure { margin-inline: -60px; }
+  .column .prose > figure, .column > #film, .column .prose > astro-island > figure { margin-inline: -60px; }
 }
 @media (max-width: 599px) {
   .about-entry dl div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
@@ -285,7 +286,6 @@ button[aria-pressed='true'] { border-color: var(--text); background: var(--surfa
   .lede { font-size: 1.25rem; }
 }
 @media (min-width: 768px) {
-  .plate-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

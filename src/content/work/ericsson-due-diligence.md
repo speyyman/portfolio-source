@@ -5,7 +5,7 @@ group: "Desk reviews"
 kind: "Desk review"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "Fiscal 2015 to 2025, US cases 2019 to 2024", "short": "2015–2025"}
+period: {"label": "Covers", "value": "fiscal 2015 to 2025, US cases 2019 to 2024", "short": "2015–2025"}
 downloaded: "2026-12-14"
 code: ["ericsson-due-diligence", "ericsson-ratios", "ownership-screen", "ownership-control"]
 order: 1
@@ -13,7 +13,7 @@ see: ["sanctions-lag"]
 plates: 4
 sources: ["SEC XBRL company facts for Ericsson and Nokia", "SEC filing list", "Form 20-F for 2025", "US Department of Justice releases", "GLEIF LEI records", "OFAC SDN and alias files", "UK Sanctions List", "UN Security Council Consolidated List", "EU Consolidated Financial Sanctions List"]
 stats: [{"k": "additional US criminal penalty after the 2019 agreement was breached, 2023", "v": "$206,728,848"}, {"k": "matters the 2025 annual report lists as open", "v": "4"}, {"k": "shareholders suing in Sweden", "v": "93"}, {"k": "peak revenue, 2022 (SEK billion)", "v": "271.5"}]
-facts: [{"k":"Subject","v":"Telefonaktiebolaget LM Ericsson"},{"k":"Coverage","v":"Fiscal 2015 to 2025"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
+facts: [{"k":"Subject","v":"Telefonaktiebolaget LM Ericsson"},{"k":"Built with","v":"Python standard library, with charts drawn by the script"}]
 ---
 
 I picked Ericsson to see what public filings and press releases can tell you on their own. The company is Telefonaktiebolaget LM Ericsson, which the US Department of Justice describes as a multinational telecommunications company headquartered in Stockholm.<sup><a href="#s3">3</a></sup> Below is what its filing data, its latest annual report and the department's releases show.
@@ -53,7 +53,7 @@ Cash and cash equivalents were SEK 40.2 billion at the end of 2015. They reached
 <figure class="plate" id="figure-2">
 <p class="plate-label"><span>Cash and cash equivalents at year end (SEK bn)</span></p>
 <div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/ericsson-due-diligence/plate-2-narrow.svg" width="320" height="292" /><img src="/work/ericsson-due-diligence/plate-2.svg" alt="Chart of cash and cash equivalents at each year end from 2015 to 2025, in billions of kronor. The high point is 2021 and the low point 2023." width="520" height="280" /></picture></div>
-<figcaption>Year-end balances only. The line says nothing about movements within a year.</figcaption>
+<figcaption>Year-end balances only. The chart says nothing about movements within a year.</figcaption>
 <p class="source">Source: SEC XBRL company facts. Code: analysis/ericsson-due-diligence/.</p>
 </figure>
 

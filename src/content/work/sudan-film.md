@@ -24,7 +24,7 @@ It has no voice. Read the captions, or open the text under each chapter. The cha
 
 The war begins in the capital. The film follows the people who left Khartoum State, one dot for every 5,000, using the UN migration agency's counts of where they were living.
 
-<video controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/1-khartoum.jpg">
+<video aria-label="Sudan film, chapter 1: Khartoum" controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/1-khartoum.jpg">
 <source src="/work/sudan-film/1-khartoum.mp4" type="video/mp4" />
 <a href="/work/sudan-film/1-khartoum.mp4">Download the chapter</a>
 </video>
@@ -57,7 +57,7 @@ The war begins in the capital. The film follows the people who left Khartoum Sta
 
 Three and a half years of towns changing hands, from Darfur to Gezira, Kordofan and Blue Nile. It ends on five dated maps of who held what. Those maps follow the towns I could check, so read them as approximate.
 
-<video controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/2-war.jpg">
+<video aria-label="Sudan film, chapter 2: How the war moved" controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/2-war.jpg">
 <source src="/work/sudan-film/2-war.mp4" type="video/mp4" />
 <a href="/work/sudan-film/2-war.mp4">Download the chapter</a>
 </video>
@@ -96,7 +96,7 @@ Three and a half years of towns changing hands, from Darfur to Gezira, Kordofan 
 
 The siege of North Darfur's capital, the wall around it, and the day it fell. The two largest death records are shown with their ranges, because they are very uncertain. Then the view pulls out to the countries taking in refugees.
 
-<video controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/3-el-fasher.jpg">
+<video aria-label="Sudan film, chapter 3: El Fasher and the borders" controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/3-el-fasher.jpg">
 <source src="/work/sudan-film/3-el-fasher.mp4" type="video/mp4" />
 <a href="/work/sudan-film/3-el-fasher.mp4">Download the chapter</a>
 </video>
@@ -143,7 +143,7 @@ The siege of North Darfur's capital, the wall around it, and the day it fell. Th
 
 Aid first, which can be tracked in public. Then gold, weapons and sanctions, which mostly rest on reports and official claims. Each claim is named to whoever made it, with the reply where there is one. It closes on where things stood in December 2026.
 
-<video controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/4-money.jpg">
+<video aria-label="Sudan film, chapter 4: Follow the money" controls preload="none" playsinline width="1280" height="720" poster="/work/sudan-film/4-money.jpg">
 <source src="/work/sudan-film/4-money.mp4" type="video/mp4" />
 <a href="/work/sudan-film/4-money.mp4">Download the chapter</a>
 </video>

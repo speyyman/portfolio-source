@@ -5,7 +5,7 @@ group: "Desk reviews"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "Listings from 24 February 2022 to 14 December 2026", "short": "2022–2026"}
+period: {"label": "Covers", "value": "listings from 24 February 2022 to 14 December 2026", "short": "2022–2026"}
 downloaded: "2026-12-14"
 code: ["sanctions-lag", "name-matching", "name-matching-threshold", "ownership-control", "sanctions-years", "sanctions-list"]
 order: 2
@@ -13,7 +13,7 @@ see: ["ericsson-due-diligence"]
 plates: 6
 sources: ["OFAC Specially Designated Nationals list", "UK Sanctions List", "EU consolidated financial sanctions list", "GLEIF LEI records"]
 stats: [{"k": "Russian organisations with a tax number, on all three lists", "v": "29"}, {"k": "median days an EU listing came after the US one, for companies the EU did list", "v": "525"}, {"k": "Cyrillic names that found nothing", "v": "287 of 668"}, {"k": "listed companies found when every register name is used", "v": "161 of 177"}]
-facts: [{"k":"Coverage","v":"Listings from 24 February 2022"},{"k":"Matching","v":"By Russian tax number, then by name"},{"k":"Built with","v":"Python standard library; SVG written by the script"}]
+facts: [{"k":"Matching","v":"By Russian tax number, then by name"},{"k":"Built with","v":"Python standard library, with charts drawn by the script"}]
 ---
 
 A company that screens its partners often checks more than one sanctions list, and the lists don't move together. To compare them I first need to know which entry on one list is the same organisation as an entry on another. I match on the Russian tax number first, and the second half of this page tests how far names can do the same job.

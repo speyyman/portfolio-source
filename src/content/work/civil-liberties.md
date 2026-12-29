@@ -54,7 +54,7 @@ Nicaragua fell the most, from 0.676 to 0.077. The Gambia rose the most, from 0.3
 
 <figure class="plate" id="figure-3">
 <p class="plate-label"><span>Distribution of change, 2015 to 2025</span></p>
-<div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/civil-liberties/plate-3-narrow.svg" width="320" height="292" /><img src="/work/civil-liberties/plate-3.svg" alt="Dot strip of the change in the index for 179 countries and territories. Most dots sit close to zero; the tail of falls is larger than the tail of rises." width="520" height="238" /></picture></div>
+<div class="plate-area"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 859px)" srcset="/work/civil-liberties/plate-3-narrow.svg" width="320" height="292" /><img src="/work/civil-liberties/plate-3.svg" alt="Dot strip of the change in the index for 179 countries and territories. Most dots sit close to zero. The tail of falls is larger than the tail of rises." width="520" height="238" /></picture></div>
 <figcaption>One dot per country or territory, coloured by whether its ranges overlap.</figcaption>
 <p class="source">Source: <a href="https://v-dem.net/data/the-v-dem-dataset/">V-Dem dataset v16</a>, Licence: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Code: analysis/civil-liberties/.</p>
 </figure>

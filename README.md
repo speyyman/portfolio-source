@@ -1,6 +1,6 @@
 # speyyman.github.io
 
-Personal site: work samples, one figure each. Astro, with React islands for the interactive figures.
+Personal site: work samples in data, software, films and essays. Astro, with React islands for the interactive figures.
 
 ## Commands
 
@@ -27,7 +27,6 @@ kind: "Data analysis"        # shown above the title
 status: "done"               # only "done" is built and listed; also "wip", "planned"
 date: "2026-12-14"           # first published on this site (an ISO date)
 period: {"label":"Covers","value":"1989 to 2025","short":"1989–2025"}   # label is Covers, Built or Team project
-updated: "December 2026"     # optional: month of the last substantive change
 downloaded: "2026-12-14"     # optional: when the data was downloaded (US Central time), data pages only
 code: ["sudan-conflict"]     # optional: analysis folders behind the page, linked in the Code row
 sources: ["UCDP GED 25.1"]   # optional
@@ -42,7 +41,7 @@ The text, in Markdown (or `.mdx` to use components).
 Other optional fields are listed in `src/content.config.ts`. The home page, the sitemap and the
 previous/next links follow from the file.
 
-- **Dates.** Each page shows `period` (with its own label), "First published" from `date`, then `updated` and
+- **Dates.** Each page shows `period` (with its own label), "First published" from `date`, then
   `downloaded` where set. Only `date` is a publication date.
 - **Categories.** Defined in `src/site.ts` (`site.sections`), each with a page at `/<id>/`. A page's `group` is its
   category's title and `order` its place there. Films and essays from `src/content/pieces/` join theirs by `kind`.
@@ -65,15 +64,14 @@ links to it.
 
 A page merged into another is listed in `src/data/moved.ts`: its address, the page it went to, and a map from
 its old `#ids` to new addresses. Delete the page's file and its address becomes a stub that forwards the
-reader (the map is also in a `moved-anchors` meta tag, which `tools/check-urls.mjs` follows). The old
+reader (the map is also in a `moved-anchors` meta tag). The old
 `/media/` index redirects to `/films/` and `/writing/` to `/essays/`.
 
 ## Links to code
 
-`site.code` in `src/site.ts` is the public repository's address, empty while it is private. While it is empty,
-the Code row of the info box, the "Code: analysis/<name>/" lines under plates, the footer and the About page
-show plain text or nothing. Set it and they link to `<repo>/tree/main/analysis/<name>` on the next build
-(`src/lib/code-links.mjs`, run at the end of a build, does the plate lines).
+`site.code` in `src/site.ts` is the public repository's address. The Code row of the info box, the
+"Code: analysis/<name>/" lines under figures, the footer and the About page link to it, or to
+`<repo>/tree/main/analysis/<name>` (`src/lib/code-links.mjs`, run at the end of a build, does the lines under figures).
 
 Code in pages is highlighted with Shiki in a light and a dark theme (`astro.config.mjs`), chosen by the
 reader's colour scheme.
@@ -85,8 +83,7 @@ Pages with at least five headings and more than 900 words get a contents list on
 - Data work: `analysis/<name>/` holds `fetch.py`, `build.py` and `check.py`. Downloads go to `raw/`, which is
   not committed, and `out/provenance.json` records each one. Some folders read another folder's downloads;
   the script says which.
-- Share images and icons: `OG=1 npm run build`, `node ../tools/og.mjs`, build again. `node ../tools/favicon.mjs` makes the icons.
-
+- Share images: `OG=1 npm run build` adds the cards as pages under `/og-card/`, which are saved as pictures in `public/og/`.
 - Look: `src/styles/theme.css` and `src/layouts/Layout.astro`.
 - Name, one line, links: `src/site.ts`.
 - The video files of the films are left out of this public copy. They play at
@@ -96,9 +93,8 @@ Pages with at least five headings and more than 900 words get a contents list on
 
 ## Deploying
 
-`.github/workflows/deploy.yml` builds on every push to `main` and force-pushes the built files as one commit to
-the public `speyyman/speyyman.github.io` repo, which GitHub Pages serves. It needs the `DEPLOY_KEY` secret
-(a write deploy key on that repo).
+A push to `main` in the private working copy builds the site and publishes the result to `speyyman/speyyman.github.io`,
+which GitHub Pages serves. The public copy of the source is updated by hand after larger changes.
 
 ## Code and data
 

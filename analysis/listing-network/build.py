@@ -893,9 +893,12 @@ def plate_coefs(s, narrow):
                  k.dot(sx(r["value"]), y + 7, 3.5, colour)]
         desc.append(f"{label_of(r['feature'])}: {r['value']:.3f} ({r['lo']:.3f} to {r['hi']:.3f}).")
         y += 20
-    body += notes(["Gold: US-list attributes. Blue: graph features.", "Bars: 95% interval of refits."] if narrow else
-                  ["Gold: US-list attributes. Blue: graph features. Bars: 95% interval of refits."], y + 12)
-    k.svg(HERE, "coefs-narrow.svg" if narrow else "coefs.svg", w, y + (46 if narrow else 32), "Standardised coefficients of the headline model", " ".join(desc), body, PAGE)
+    for v in (-0.2, 0, 0.2):
+        body.append(k.text(sx(v), y + 8, f"{v:+.1f}" if v else "0", size=10, anchor="middle"))
+    y += 18
+    body += notes(["Right of 0 raises the score, left lowers it.", "Gold: US-list attributes. Blue: graph features.", "Bars: 95% interval of refits."] if narrow else
+                  ["Right of 0 raises the score, left lowers it. Gold: US-list attributes. Blue: graph features. Bars: 95% interval of refits."], y + 12)
+    k.svg(HERE, "coefs-narrow.svg" if narrow else "coefs.svg", w, y + (60 if narrow else 32), "Standardised coefficients of the headline model", " ".join(desc), body, PAGE)
 
 
 def poster(net, final):

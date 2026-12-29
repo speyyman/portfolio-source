@@ -6,7 +6,7 @@ subject: "Conflict and rights"
 kind: "Data analysis"
 status: "done"
 date: "2026-12-14"
-period: {"label": "Covers", "value": "Decisions from 2019 to 2025", "short": "2019–2025"}
+period: {"label": "Covers", "value": "decisions from 2019 to 2025", "short": "2019–2025"}
 downloaded: "2026-12-14"
 code: ["asylum-decisions"]
 order: 5
@@ -23,7 +23,7 @@ Two people can flee the same country and ask for protection for the same kind of
 
 <figure class="plate" id="figure-1">
 <p class="plate-label"><span>Protection rate at first decision in 2025</span></p>
-<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/asylum-decisions/latest-narrow.svg" width="320" height="480" /><img src="/work/asylum-decisions/latest.svg" alt="Bars of the share of first decisions granting protection in 2025, by host country, for people from Afghanistan and from Sudan. Afghan rates run from 38.3 percent in the United Kingdom to 100 percent in Pakistan. Sudanese rates run from 55.8 percent in France to 99.7 percent in Egypt." width="560" height="480" /></picture></div>
+<div class="plate-area"><picture><source media="(max-width: 599px)" srcset="/work/asylum-decisions/latest-narrow.svg" width="320" height="518" /><img src="/work/asylum-decisions/latest.svg" alt="Bars of the share of first decisions granting protection in 2025, by host country, for people from Afghanistan and from Sudan. Afghan rates run from 38.3 percent in the United Kingdom to 100 percent in Pakistan. Sudanese rates run from 55.8 percent in France to 99.7 percent in Egypt." width="560" height="518" /></picture></div>
 <figcaption>Gold is refugee status. Blue is another kind of protection. Countries with at least 1,000 decisions.</figcaption>
 <p class="source">Source: UNHCR Refugee Population Statistics Database. Licence: CC BY 4.0. Code: analysis/asylum-decisions/.</p>
 </figure>

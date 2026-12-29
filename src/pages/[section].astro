@@ -24,7 +24,7 @@ const subjects = [...new Set(shelf.items.map((i) => i.subject))].map((title) => 
           <ul>
             {s.items.map((i) => (
               <li>
-                <h3><a href={i.href}>{i.title}</a></h3>
+                {s.title ? <h3><a href={i.href}>{i.title}</a></h3> : <h2 class="name"><a href={i.href}>{i.title}</a></h2>}
                 <p>{i.blurb}</p>
                 {i.kind && <p class="kind">{i.kind}</p>}
               </li>

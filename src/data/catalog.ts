@@ -5,9 +5,9 @@ import { blurbs } from './blurbs'
 export type Item = { key: string; title: string; href: string; kind: string; blurb: string; subject?: string }
 export type Shelf = Section & { items: Item[] }
 
-const length = (s: number) => `${Math.floor(s / 60)} min ${Math.round(s % 60)} s, silent`
+const length = (s: number) => `${Math.floor(s / 60)} min ${Math.round(s % 60)} s`
 
-// The four chapters of the Sudan film add up to 822.5 seconds.
+// The four chapters of the Sudan film add up to 822.5 seconds. It has a soundtrack, the other films are silent.
 /** Every category with what is in it: projects, films and essays together. */
 export async function getShelves(): Promise<Shelf[]> {
   const work = (await getWork()).map((w) => ({ group: w.data.group, key: w.id, title: w.data.title, href: workPath(w), kind: w.id === 'sudan-film' ? length(823) : w.data.kind, subject: w.data.subject as string | undefined, blurb: w.data.summary }))
@@ -20,7 +20,7 @@ export async function getShelves(): Promise<Shelf[]> {
         key: `piece:${p.id}`,
         title: p.data.title,
         href: await pieceHref(p),
-        kind: p.data.video ? length(p.data.video.duration) : '',
+        kind: p.data.video ? `${length(p.data.video.duration)}, silent` : '',
         subject: undefined,
         blurb: p.data.lede,
       })),

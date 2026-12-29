@@ -39,6 +39,27 @@ function prepare(d: { note?: string; views: RawView[] }): Data {
 
 export const FIXED_NOTE = 'A ranking for review. It is not a finding about any organisation.'
 
+/** What the measures behind a score are called in the figure. Same names as the charts (analysis/listing-network/build.py). */
+const MEASURE: Record<string, string> = {
+  days_since_us: 'Days since US listing',
+  n_programmes: 'US programmes',
+  batch_mate: 'Same action as a seed',
+  has_lei: 'Has a company identifier (LEI)',
+  action_size: 'Size of its action',
+  degree: 'Links',
+  seed_nbrs_1: 'Seeds 1 link away',
+  seed_nbrs_2: 'Seeds 2 links away',
+  ppr: 'Personalised PageRank',
+  adamic_adar: 'Adamic-Adar to seeds',
+  addr_shares_seed: 'Address shared with a seed',
+  addr_shares_any: 'Address shared with anyone',
+  gleif_seed: 'Parent company is a seed',
+  wcc_has_seed: 'Its group holds a seed',
+  wcc_size: 'Size of its group',
+}
+const METHOD: Record<string, string> = { model: 'Model', recency: 'Most recent US listing first', attributes: 'Attributes rule' }
+const LIST = (pair: string) => pair.split('-').map((p) => p.toUpperCase()).join(' to ')
+
 const fmt = (v: number | null | undefined) => (v == null ? '–' : Number.isInteger(v) ? String(v) : v.toFixed(3))
 const short = (id: string) => (id.length > 10 ? `${id.slice(0, 4)}…${id.slice(-4)}` : id)
 
@@ -84,11 +105,12 @@ const CSS = `
 .nf-edge { stroke: var(--rule-strong); stroke-width: 0.35; }
 .nf-edge.link { stroke: var(--text-3); }
 .nf-node { fill: var(--surface-2); stroke: var(--text-2); stroke-width: 0.5; }
-.nf-node.candidate { fill: var(--link); stroke: var(--text); }
+.nf-node.candidate { fill: var(--accent); stroke: var(--text); cursor: pointer; }
 .nf-node.seed { fill: var(--text-3); }
 .nf-node.sel { stroke: var(--focus); stroke-width: 1.2; }
 .nf-ring { fill: none; stroke: var(--focus); stroke-width: 0.5; }
 .nf-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; padding: 0; list-style: none; font: var(--t-xs) / 1.4 var(--sans); color: var(--text-3); }
+.nf-dot { color: var(--accent); }
 .nf-facts { margin: 8px 0 0; font: var(--t-xs) / 1.5 var(--sans); }
 .nf-facts div { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--rule); padding: 3px 0; }
 .nf-facts dt { color: var(--text-3); overflow-wrap: anywhere; }
@@ -150,6 +172,16 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
     rowRefs.current[next]?.focus()
   }
 
+  /** A click on a dot selects its row, and brings the row into view inside the list. */
+  const choose = (key: string) => {
+    const i = view?.rows.findIndex((r) => r.id === key) ?? -1
+    if (i < 0) return
+    setSel(i)
+    const at = rowRefs.current[i]
+    const list = at?.closest('.nf-list')
+    if (at && list) list.scrollTop = at.offsetTop - list.clientHeight / 2
+  }
+
   const scene = useMemo(() => {
     if (!view || !row) return null
     const byId = new Map(view.nodes.map((nd) => [nd.id, nd]))
@@ -188,7 +220,7 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                 Lists
                 <select value={view.pair} onChange={(e) => pick(view.cutoff, view.method, e.currentTarget.value)}>
                   {pairs.map((p) => (
-                    <option key={p} value={p}>{p.replace('-', ' to ').toUpperCase()}</option>
+                    <option key={p} value={p}>{LIST(p)}</option>
                   ))}
                 </select>
               </label>
@@ -204,14 +236,14 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                 Method
                 <select value={view.method} onChange={(e) => pick(view.cutoff, e.currentTarget.value)}>
                   {methods.map((m) => (
-                    <option key={m} value={m}>{m}</option>
+                    <option key={m} value={m}>{METHOD[(m === view.method && view.method_used) || m] ?? m}</option>
                   ))}
                 </select>
               </label>
             </div>
             <p className="nf-msg" role="status">
               {VERDICT[view.backtest?.verdict ?? 'no_backtest']}
-              {view.method_line ? ` ${view.method_line}` : ''}
+              {view.method_used && view.method_used !== view.method ? ' So this list is in the order of that rule, the most recent US listing first, and has no scores.' : ''}
             </p>
             <div className="nf-grid">
               <div className="nf-list">
@@ -257,7 +289,7 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                           {kind === 'seed' ? (
                             <rect className={`nf-node seed${isSel ? ' sel' : ''}`} x={x - 1.6} y={y - 1.6} width={3.2} height={3.2} />
                           ) : (
-                            <circle className={`nf-node ${kind}${isSel ? ' sel' : ''}`} cx={x} cy={y} r={kind === 'candidate' ? 2.2 : 1.6} />
+                            <circle className={`nf-node ${kind}${isSel ? ' sel' : ''}`} cx={x} cy={y} r={kind === 'candidate' ? 2.2 : 1.6} onClick={kind === 'candidate' ? () => choose(nd.id) : undefined} />
                           )}
                           {later && <circle className="nf-ring" cx={x} cy={y} r={3.6} />}
                           {(isSel || kind === 'candidate') && <text x={x} y={y - 4.6} textAnchor="middle">{short(nd.id)}</text>}
@@ -266,8 +298,9 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                     })}
                   </svg>
                 )}
+                {scene && scene.nodes.length < 2 && <p className="nf-msg">No close link to a seed, so there is nothing to draw around it.</p>}
                 <ul className="nf-key" aria-label="Key">
-                  <li>● candidate</li>
+                  <li><span className="nf-dot">●</span> candidate</li>
                   <li>■ seed</li>
                   <li>○ other link</li>
                   <li>◎ listed later</li>
@@ -278,9 +311,10 @@ export default function NetworkFigure({ src, n: plate, alt, caption }: { src: st
                     <div><dt>Rank</dt><dd>{row.rank}</dd></div>
                     <div><dt>Score</dt><dd>{fmt(row.score)}</dd></div>
                     <div><dt>Listed later</dt><dd>{row.later ? 'yes' : 'no'}</dd></div>
+                    {row.contributions && <div><dt>In brackets: what each measure adds to the score</dt><dd /></div>}
                     {Object.entries(row.features ?? {}).map(([k, v]) => (
                       <div key={k}>
-                        <dt>{k}</dt>
+                        <dt>{MEASURE[k] ?? k}</dt>
                         <dd>{fmt(v)}{row.contributions && k in row.contributions ? ` (${row.contributions[k]! >= 0 ? '+' : ''}${fmt(row.contributions[k]!)})` : ''}</dd>
                       </div>
                     ))}
